@@ -12,6 +12,7 @@ Follow PROCESS.md (agreed by Ant, 21 Nov 2026): interview only when needed; outl
 - Every fact and number comes from a source: a store record, a run report, a decision, an ADR or Ant's own words in an interview. Keep the source in a comment beside it: `<!-- src: r2jimmy decision local-first-routing-2026-11-21 -->`.
 - Interview notes stay in the store (`r2antbooks`), never in this repo. A chapter only uses what Ant has agreed to print.
 - Name guardrail: Charlie is Charlie Doll. Her real surname never appears anywhere in this repo.
+- Dan, the former colleague and reviewer, is only ever "Dan": no surname anywhere in this repo (Ant, 29 Nov 2026).
 - Never: ring 0 content, Forge client names or work detail, other people's private stories without their say-so, money figures, secrets.
 - The study guides Ant publishes are never named in print: no series name, no pen name (Ant, 22 Nov 2026). Describe them as "a series of technical study guides".
 - Nothing goes to KDP or anywhere public without Ant agreeing it.
