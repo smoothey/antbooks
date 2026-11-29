@@ -1,58 +1,58 @@
-# Chapter 16: What experience knows that nobody writes down
+# Chapter 17: What experience knows that nobody writes down
 
 <!--
-First draft, 27 Nov 2026 (Ant's pick from the content brainstorm, 17:25; working title). Sources: store r2antbooks notes/source-material/build-the-thing/2026-11-27-deploy-without-pull.md, 2026-11-25-pushing-to-merged-branches.md, 2026-11-27-draft-prs-and-version-9.md, 2026-11-26-key-off-disk.md (the key story is told in ch 14, 14-13; point to it here).
+First draft, 27 Nov 2026 (Ant's pick from the content brainstorm, 17:25; working title). Sources: store r2antbooks notes/source-material/build-the-thing/2026-11-27-deploy-without-pull.md, 2026-11-25-pushing-to-merged-branches.md, 2026-11-27-draft-prs-and-version-9.md, 2026-11-26-key-off-disk.md (the key story is told in ch 15, 15-13; point to it here).
 -->
 
-<!-- p: 16-01 | draft 2026-11-27 -->
+<!-- p: 17-01 | draft 2026-11-27 -->
 Some of the AI's mistakes aren't about what it knows. They're about what it doesn't do. An experienced person carries dozens of small habits that never get written down, because nobody thinks to. You just do them. The AI has read everything that was written down, so it has every rule and none of those habits. And it copies the silence perfectly.
 <!-- src: deploy-without-pull note ("The gap between the two is a step a senior person does without thinking, so nobody writes it down, and the AI copies that silence"). Drafter's framing: Ant to agree -->
 
-<!-- p: 16-02 | draft 2026-11-27 -->
+<!-- p: 17-02 | draft 2026-11-27 -->
 Here's the one that caught me most recently. On the night of 26 November, we were fixing the merge page, the one I use to approve changes from my phone. Four fixes went in over about three hours, late at night. Each one ended the same way: merge it, then run the deploy script. Not one of them said to fetch the latest code first. Just after midnight, I reported that the page still wasn't working. It turned out the live page was running the fix from two changes earlier. The bug I was looking at had already been fixed, twenty-two minutes before.
 <!-- src: deploy-without-pull note (four broker fixes, jimmy#1445, #1449, #1452, #1455, "in about three hours, late at night"; every "your steps" list said merge, then merge/infra/deploy.ps1, none said git pull; 27 Nov 00:01 "still isn't playing"; live broker serving #1449's panel script although #1452 had been merged 22 minutes before). jimmy#1445: https://github.com/smoothey/jimmy/pull/1445; jimmy#1452: https://github.com/smoothey/jimmy/pull/1452. "the merge page" stands in for the merge broker's panel: Ant to check -->
 
-<!-- p: 16-03 | draft 2026-11-27 -->
+<!-- p: 17-03 | draft 2026-11-27 -->
 The reason is simple once you see it. The merge happens on GitHub, where the code lives. The script runs from the copy on my own computer. If nobody updates that copy, the script deploys the old code, and it reports success. Nothing fails loudly. Anyone who has done this for a while pulls first without thinking. When I flagged it, I put it like this: a less experienced developer, or me when I'm tired, might not realise.
 <!-- src: deploy-without-pull note ("The merge happens on GitHub. The script runs from the copy on Ant's computer. If that copy wasn't updated, the script deploys the old code and reports success. Nothing fails loudly"; Ant, 27 Nov 00:29: "you often don't tell me to git pull, a less experienced dev (or me when I'm tired) might not realise to pull the latest version of the code when running deployment scripts") -->
 
-<!-- p: 16-04 | draft 2026-11-27 -->
+<!-- p: 17-04 | draft 2026-11-27 -->
 The second habit is about time. I often merge a change from my phone in the middle of a conversation with a chat. The chat doesn't know. It still remembers the pull request as open from twenty minutes ago, so it carries on and adds more work to it. But the branch has gone, and the extra work quietly lands somewhere that never reaches the live site. Of one run of ninety-seven merged pull requests, three had work added after they'd been merged. One had a change pushed to it fifty-eight seconds after I merged it.
 <!-- src: pushing-to-merged-branches note (Ant, 25 Nov 19:32; "Of the last 97 merged pull requests, three branches had new commits after their merge"; wall-pods-merged-land: #1327 merged 25 Nov 15:34, "pushed to it 58 seconds later"; "the push quietly makes it again, with no pull request. The work sits there and never reaches main"). jimmy#1327: https://github.com/smoothey/jimmy/pull/1327 -->
 
-<!-- p: 16-05 | draft 2026-11-27 -->
+<!-- p: 17-05 | draft 2026-11-27 -->
 That's a habit any developer on a team has: check whether something has changed before you build on it. The AI's picture of the world goes stale inside a single conversation, and nothing tells it so. And it gets worse the better the method works. The faster I move, the more often I'm ahead of the chat.
 <!-- src: pushing-to-merged-branches note ("The AI's picture of the world goes stale inside one conversation ... nothing tells it things changed"; "The person moving faster than the AI expects ... is exactly what working this way encourages, so the failure grows with success"); chapter 11, 11-06 (draft: pull before you build) -->
 
-<!-- p: 16-06 | draft 2026-11-27 -->
+<!-- p: 17-06 | draft 2026-11-27 -->
 The third is about cost. While we were trying fixes on 3D Jimmy, the chat opened its pull request as ready for review and then pushed to it about ten times, one try after another. Every push started the full set of checks, including one that takes screenshots of every page of the Hub. That came to twenty-five runs and about two and a half hours of machine time, for results nobody needed until the end. Marking it as a draft, the way you would while you're still trying things, would have cost nothing. The checks already skip drafts.
-<!-- src: draft-prs-and-version-9 note (jimmy#1454 "pushed to about ten times"; "Every push ran the Hub preview check (7 to 18 minutes on the runner each time) and the summary check: 25 runs, about 2.4 hours of machine time"; "The check already skips drafts. Opening the pull request as a draft would have cost nothing"; Ant, 27 Nov 14:49). jimmy#1454: https://github.com/smoothey/jimmy/pull/1454. The screenshot check is told in ch 21 -->
+<!-- src: draft-prs-and-version-9 note (jimmy#1454 "pushed to about ten times"; "Every push ran the Hub preview check (7 to 18 minutes on the runner each time) and the summary check: 25 runs, about 2.4 hours of machine time"; "The check already skips drafts. Opening the pull request as a draft would have cost nothing"; Ant, 27 Nov 14:49). jimmy#1454: https://github.com/smoothey/jimmy/pull/1454. The screenshot check is told in ch 22 -->
 
-<!-- p: 16-07 | draft 2026-11-27 -->
-And the fourth, in chapter 14, was a security key. My instinct was right, to keep it off the disk. The easy-looking way to do that quietly wrote it to the disk anyway. Knowing where that hidden copy lands is experience too.
-<!-- src: chapter 14, 14-13 (draft: the key-off-disk story); key-off-disk note ("Ant's instinct (keep it off disk) was right, and the easy-looking way quietly defeated it. The assistant earns its place by knowing where the hidden copy lands") -->
+<!-- p: 17-07 | draft 2026-11-27 -->
+And the fourth, in chapter 15, was a security key. My instinct was right, to keep it off the disk. The easy-looking way to do that quietly wrote it to the disk anyway. Knowing where that hidden copy lands is experience too.
+<!-- src: chapter 15, 15-13 (draft: the key-off-disk story); key-off-disk note ("Ant's instinct (keep it off disk) was right, and the easy-looking way quietly defeated it. The assistant earns its place by knowing where the hidden copy lands") -->
 
-<!-- p: 16-08 | draft 2026-11-27 -->
+<!-- p: 17-08 | draft 2026-11-27 -->
 That last one cuts the other way, and it matters. There, the AI knew the habit and I didn't. Habits aren't a human thing or an AI thing. They're whatever the person, or the model, has been bitten by before. So the useful question isn't who's more experienced. It's which habits are missing from this particular piece of work, and who's going to notice.
-<!-- src: drafter's synthesis from 16-02 to 16-07. Ant to agree -->
+<!-- src: drafter's synthesis from 17-02 to 17-07. Ant to agree -->
 
-<!-- p: 16-11 | draft 2026-11-28 -->
+<!-- p: 17-11 | draft 2026-11-28 -->
 Habits come from somewhere, and mostly they come from getting it wrong. I think it's perfectly good to explore all the wrong ways of doing something, because that's how you truly understand the right way. When we call someone experienced, that's what we're valuing. Not that they've never made the mistakes, but that they've already made most of them, and remember.
-<!-- src: Ant, 27 Nov 23:55 (store notes/plans/build-the-thing/2026-11-27-theme-learning-from-failure.md): "it is perfectly good to explore all the wrong ways of doing something to truly understand the right way. For me it's literally what we are valuing when we say someone is 'experienced'". New 28 Nov, placed after 16-08 ("whatever the person, or the model, has been bitten by before"). "and remember" is the drafter's -->
+<!-- src: Ant, 27 Nov 23:55 (store notes/plans/build-the-thing/2026-11-27-theme-learning-from-failure.md): "it is perfectly good to explore all the wrong ways of doing something to truly understand the right way. For me it's literally what we are valuing when we say someone is 'experienced'". New 28 Nov, placed after 17-08 ("whatever the person, or the model, has been bitten by before"). "and remember" is the drafter's -->
 
-<!-- p: 16-12 | draft 2026-11-28 -->
+<!-- p: 17-12 | draft 2026-11-28 -->
 Even the best-built systems fail. My years as a consultant taught me that, and the biggest providers show it too. On 12 November, Microsoft 365 went down around the world for just under a day: email, Teams and more. Microsoft's own early report said no single thing caused it. Three things lined up at once: a hidden fault in a fix that had been rolling out since July, extra load from a failover that was meant to keep things running, and less capacity than usual. That's a system designed by some of the best engineers there are. Outages like that don't prove the design was bad. They're how the next one gets more rigour.
 <!-- src: Ant, 27 Nov 23:55 (store notes/plans/build-the-thing/2026-11-27-theme-learning-from-failure.md) ("mistakes and outages for even the most well architected of systems (quote the recent Microsoft outage as an example). They actually teach us how to have more rigour, build it better"); Microsoft, Preliminary Post Incident Report for Microsoft 365, 15 Nov 2026 (incident 12 Nov 16:20 UTC to 13 Nov 16:10 UTC; three factors together caused a global outage of the networking gateway in front of many Microsoft 365 services; a latent defect from a gateway fix deployed from July; extra load from normal failover; reduced capacity). Cite Microsoft's report, the final PIR if published, never news write-ups; check every detail against it before print. Ant to confirm this is the outage he meant. No client names from consulting -->
 
-<!-- p: 16-13 | draft 2026-11-28 -->
+<!-- p: 17-13 | draft 2026-11-28 -->
 But only if you look at them the right way. Get stuck on who to blame, and people hide their mistakes, and the same ones come back. Get into a learning mindset instead, as a person and as an organisation, and each mistake becomes one of those habits nobody needs to write down. Chapter 6 put it as the night runs taught me: the bad nights are where the rules come from.
 <!-- src: Ant, 27 Nov 23:55 (store notes/plans/build-the-thing/2026-11-27-theme-learning-from-failure.md) ("you have to get out of a blame mindset and into a learning one, both as individuals and organisations"); chapter 6, 06-14 (agreed: "The bad nights are where the rules come from"). "people hide their mistakes, and the same ones come back" is the drafter's -->
 
-<!-- p: 16-09 | draft 2026-11-27 -->
+<!-- p: 17-09 | draft 2026-11-27 -->
 Each time, the fix that worked wasn't a longer list of instructions. A list is just another thing to forget at midnight. The fix was to put the habit into the tools. Chats now check a pull request's state live, on GitHub, before they touch it, never from what they remember. The Hub notices work left on a branch that's already merged. And any steps that end in running a script on my computer now say to fetch the latest code first.
 <!-- src: smoothey/jimmy CLAUDE.md ("Never add to a merged pull request (Ant, 25 Nov 2026, JM-533). Before pushing to an existing branch ... check its state on GitHub now, never from memory"); pushing-to-merged-branches note (the Jimmy chat's follow-up: "the Hub noticing work left on a merged branch"); lesson lesson-2026-11-26-guard-never-switched-on (the merge watch, jimmy#1361, "only notices and tells ... and stays"); Ant's standing preference, 27 Nov ("Steps that end in running a local script (e.g. deploy.ps1) should say to git pull the latest main first"); deploy-without-pull note ("The better fix is in the tool, not the instructions: a deploy script that checks it is running on the latest main"). JM-533: https://hub.smoothey.co.uk/dashboard#ref/JM-533 -->
-<!-- q: SB-6 16-09: does the deploy script now check it's running on the latest code, and stop if not? If so, say so here; if not, is it worth building? -->
+<!-- q: SB-6 17-09: does the deploy script now check it's running on the latest code, and stop if not? If so, say so here; if not, is it worth building? -->
 
-<!-- p: 16-10 | draft 2026-11-27 -->
+<!-- p: 17-10 | draft 2026-11-27 -->
 There's a lesson in this for anyone who's been doing their job a long time. The habits you never wrote down are part of what you bring. They're exactly the things the AI won't have, and the things you'll notice missing first. Chapter 3 said my value had moved from writing code to vision and judgement. This is the small, daily version of the same thing: noticing the step that isn't there.
 <!-- src: chapter 3 (agreed: comparative advantage; value moves to vision, architecture and design); drafter's closing. Ant to agree -->
