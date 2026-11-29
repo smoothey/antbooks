@@ -8,7 +8,7 @@ Tracked on the Jimmy Hub: https://hub.smoothey.co.uk/dashboard (project `antbook
 
 | Folder | Title | State |
 | --- | --- | --- |
-| `books/build-the-thing/` | Build the Thing That Builds the Things: Go Exponential | Outline. Aiming for late December 2026. |
+| `books/build-the-thing/` | Build the Thing That Builds the Things: Go Exponential with AI | Outline. Aiming for late December 2026. |
 
 ## How we write
 

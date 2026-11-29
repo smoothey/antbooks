@@ -103,7 +103,7 @@ const cover = [new Paragraph({ children: [new ImageRun({ type: 'png', data: fs.r
 
 const front = [
   new Paragraph({ alignment: AlignmentType.CENTER, spacing: { before: 2400 }, children: [new TextRun({ text: 'Build the Thing That Builds the Things', font: SANS, size: 40, bold: true })] }),
-  new Paragraph({ alignment: AlignmentType.CENTER, spacing: { before: 240 }, children: [new TextRun({ text: 'Go Exponential: From Incremental Progress to Compound Growth', font: SANS, size: 22, color: '444444' })] }),
+  new Paragraph({ alignment: AlignmentType.CENTER, spacing: { before: 240 }, children: [new TextRun({ text: 'Go Exponential with AI: From Incremental Progress to Compound Growth', font: SANS, size: 22, color: '444444' })] }),
   new Paragraph({ alignment: AlignmentType.CENTER, spacing: { before: 960 }, children: [new TextRun({ text: 'ANT SMOOTHEY', font: SANS, size: 20, characterSpacing: 60 })] }),
   new Paragraph({ pageBreakBefore: true, spacing: { before: 6000 }, children: [new TextRun({ text: `Review copy, ${DATE}.`, font: SANS, size: 17, bold: true })] }),
   new Paragraph({ spacing: { before: 120 }, children: [new TextRun({ text: 'This is a work in progress. It holds the chapters agreed so far, before the final polish. Chapters marked \u201Cto come\u201D on the contents page are still being written.', font: SANS, size: 17, color: '444444' })] }),
