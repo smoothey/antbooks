@@ -68,7 +68,7 @@ The detectors are biased in a way you can measure. A Stanford study ran essays w
 <!-- p: 24-27 | draft -->
 This isn't only research to me. Both my partners have had essays for their university courses flagged by Turnitin, as written by AI or copied. Both had to fight their case, and both won. The rules say the university has to prove it. In practice, it was on them to prove the tool wrong.
 <!-- src: Ant, 29 Nov 21:56 ("both my partners got essays in their University courses as flagged as AI/plagerised by Turn it in and had to fight their case (and won)"); OIA casework note, 15 Jul 2025 (see 24-19). Store note notes/interviews/build-the-thing/2026-11-29-turnitin-partners.md -->
-<!-- q: SB-6 24-27: (a) ask both partners before print (Ant agreed, 29 Nov 21:58). (b) "both my partners": waits on Ant's conversation with Echo, which also decides whether she is in the dedication (Ant wants her to be); Charlie has approved a dedication. (c) TO EXPAND: which essay was flagged as AI and which as copied, how long each fight took, what cleared them -->
+<!-- q: SB-6 24-27: (a) Echo said yes to being mentioned, as Echo or as "my partner" (WhatsApp to Ant, 29 Nov 23:56); Ant will send her the wider context when it's more polished. Charlie: confirm she's happy with this story before print. (b) "both my partners" can stand on Echo's yes. (c) TO EXPAND: which essay was flagged as AI and which as copied, how long each fight took, what cleared them -->
 
 <!-- p: 24-07 | draft -->
 It's chapter 14 again, from the other side. Before you accuse someone, check your own work. A score from a tool that can't explain itself isn't evidence, and the cost of being wrong lands on a student, not on the tool.
