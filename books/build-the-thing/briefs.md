@@ -134,6 +134,7 @@ Sources live in the store (`r2antbooks` `notes/interviews/build-the-thing/`, `no
 - Gaps: interview on a) wanting to understand, b) trying not to be wrong, c) being wrong anyway and bouncing back, d) does he check more now it costs nothing, and does he check the AI's claims the same way as his own. Circle back (Ant, 29 Nov 02:21).
 - Store: `notes/interviews/build-the-thing/2026-11-29-check-your-own-work.md`.
 
+- Closing line candidate (Ant, 29 Nov 02:33): "If you believe your own bullshit and are not prepared to challenge your own assumptions, what you build with AI will suffer from the echo chamber of your ego."
 ## 15. When the machine says no
 - Split with ch 13 (agreed by Ant, 23 Nov): this chapter is the AI refusing and what stays a human's job. "Challenge goes both ways" stays here; the echo chamber and the "do things for reasons" motto live in ch 13, referred back to in a line.
 - Job: safety checks, trust, and what stays a human's job.
@@ -187,12 +188,14 @@ Sources live in the store (`r2antbooks` `notes/interviews/build-the-thing/`, `no
 - Job: one loop, one record, one rule. Written fresh for the reader.
 - Gaps: Ant's own advice to someone starting (SB-6).
 
+- Automation-first, and when it's worth it (Ant, 29 Nov 02:33), proposed for this chapter as the reader's decision rule: a) it's fun: programming is making things happen without a human doing every step; the satisfaction of a chain reaction of dominoes (wording to polish); b) will automating take longer than doing it? c) if so, is it still worth it: c1 will I learn something (ch 20), c2 will the code be reusable (a case for building in modules), c3 will I run it again, for this or something like it (ch 3, what compounds). Ant has pre-AI anecdotes still to give. store `notes/interviews/build-the-thing/2026-11-29-right-tools-and-automation-first.md`.
 ## 24. Ways of working with AI
 - Job: a menu of working patterns the reader can copy. For each: when to use it, what it's good for, how it goes wrong, and where the book shows it. Agreed as a new chapter (Ant, 24 Nov 12:36).
 - Patterns: loops (ch 5, 6); interview me (this book, PROCESS.md step 1); a paragraph at a time with the paragraphs before and after in view (PROCESS.md step 3); a separate reviewer that didn't write the draft (ch 1 polish; independent reviews before merges); walk me through and "what needs my attention" (ch 2, 7); chats leaving each other messages (ch 4); research, then propose (the word-count research for this book); ask it to challenge you (ch 12, 13).
 - A pattern Ant doesn't use yet, to try before the book is finished: the pre-mortem (see the store note). If he adopts it, the chapter reports how it went.
 - Source: store `notes/interviews/build-the-thing/2026-11-24-ways-of-working.md`.
 
+- Pattern from Ant (29 Nov 02:33): if the AI doesn't know how you want it done, have it interview you on your expectations; then ask it to make suggestions: "is there anything I haven't thought of, can we improve this". store `notes/interviews/build-the-thing/2026-11-29-right-tools-and-automation-first.md`.
 ## 25. Many projects from one hub
 - Job: tiers, onboarding, saying no.
 - Known: project-tiers and project-onboarding decisions; this book's own onboarding on 21 Nov (proposed, approved, repo, backlog, all in one evening) is a ready-made example.
@@ -210,6 +213,7 @@ Sources live in the store (`r2antbooks` `notes/interviews/build-the-thing/`, `no
 - Job: not everything needs the biggest model.
 - Known: Drive Image Pro (ch 1) as the early example; ADR 0014, 0017, 0018; local models and small helpers.
 
+- Braindump (Ant, 29 Nov 02:33), proposed for this chapter: the human sometimes has to notice a better tool. The AI said paste a script into Blender while the Blender MCP was linked; Ant: "Just use the blender mcp please!" (29 Nov). Also Claude in Chrome (22 Oct), computer use on Balrog (25 Nov). Not because the AI is dumb: his skills, instructions and governance don't yet make the efficient route the default. store `notes/interviews/build-the-thing/2026-11-29-right-tools-and-automation-first.md`.
 ## Closing chapter
 - Ant, 22 Nov: the words-in, words-out ledger across the whole book could become a closing paragraph. Chapter 1: about 2,080 words typed by Ant, about 2,220 in the approved chapter, about 3.5 hours. The honest reading so far: about one to one on words; the leverage is time, quality and scaffolding. Use the final totals from `state/words-ledger-build-the-thing`.
 - Figure: a screenshot of the Hub's Wall page ("The story so far"), projects relabelled with the book's names, sits beside the ledger as the final "look what came out" picture; it replaces the redrawn chart `figclose-lines-to-date` (Ant, 23 Nov; changed 24 Nov 20:15). Take it at the files and proof step (SB-12) so the numbers are as late as possible. Refresh its data from r2jimmy `state/output-stats` just before publishing, and say in the text that it's a rough activity count, not a measure of value.
