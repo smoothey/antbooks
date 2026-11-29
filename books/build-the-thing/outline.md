@@ -45,6 +45,7 @@ Each chapter lists what it draws on: L = the logs (store records, run reports, d
 30. **What comes next.** The Cockpit, own models, and where this goes. *L: own-photo-models, Cockpit plans; I.*
 
 ## Front and back
+- **Dedication.** Charlie has approved a dedication. Ant wants Echo in it too; that waits on his conversation with her (29 Nov 21:58), which also decides whether 24-27 says "both my partners". Not yet written.
 - A short opening story.
 - A closing chapter.
 - **Appendix: starter kit.** Templates a reader can copy: a contract page, a backlog record, a lesson record, a night run, a "never" list. First draft 27 Nov: `chapters/90-appendix-starter-kit.md`.
