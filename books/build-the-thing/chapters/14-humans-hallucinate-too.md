@@ -52,6 +52,11 @@ Then I handed it over. I emailed our cloud support team, then rang them and talk
 The same goes when the AI is the one I want to blame. Often, when it's taken the long way round, the cause has been on my side: a tool I hadn't told it to use, or a rule I hadn't written where it would read it. Chapter 29 has an example from the night I wrote this.
 <!-- src: Ant, 29 Nov 02:33 ("This stuff isn't because my AI is dumb, it's because I've yet to set up my skills, project instructions, governance etc to ensure it happens the most efficient way"); chapter 29, 29-18 (draft: the Blender MCP, 29 Nov) -->
 
+<!-- p: 14-14 | draft -->
+Hallucinations don't care where they come from. A confident claim that's wrong does the same damage whether a chatbot made it up or a person did, and people swallow both. I'd go further. People accepting confident nonsense, whoever it comes from, is the only explanation I have for Donald Trump still being in power as this book comes out.
+<!-- src: Ant, 29 Nov 21:46 ("a wry point on people mistakingly accepting hallucinations regardless of whether they come from a human or AI is the only reason Trump is still in power at the time of publishing"). Ant's opinion, in his voice. Check at publish time that it's still true (SB-17) -->
+<!-- q: SB-6 14-14: Ant to confirm placement (here, before the closing line, or in ch 16 next to 16-11) and that he's happy with a political point that some readers will dislike -->
+
 <!-- p: 14-13 | draft -->
 If you believe your own bullshit, and you're not prepared to challenge your own assumptions, what you build with AI will suffer from the echo chamber of your ego. The AI will agree with you. Make sure you don't always agree with yourself.
 <!-- src: Ant, 29 Nov 02:33 ("If you believe your own bullshit and are not prepared to challenge your own assumptions, what you build with AI will suffer from the echo chamber of your ego"); last two sentences the drafter's, linking back to ch 13 -->
