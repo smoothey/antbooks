@@ -1,14 +1,14 @@
 # Appendix: a starter kit
 
 <!--
-First draft, 27 Nov 2026 (Ant's pick, 18:29: "Starter kit"). Outline: "Templates a reader can copy: a contract page, a backlog record, a lesson record, a night run, a 'never' list." Chapter 23 promises one template each for a record, a night run, a lesson and a never list.
-Every template is a plain-words version of a real file or record in Ant's system, with names, codes, paths and products taken out (chapter 23: "Deliberately names no product"). Sources: smoothey/jimmy governance/loops/CONTRACT.md (Your night; What every run writes; Backlogs; Sizing: a share of a night; Failure, and learning from it; Standing limits); r2jimmy record kinds backlog and lesson; the antbooks project register's "never" list.
+First draft, 27 Nov 2026 (Ant's pick, 18:29: "Starter kit"). Outline: "Templates a reader can copy: a contract page, a backlog record, a lesson record, a night run, a 'never' list." Chapter 25 promises one template each for a record, a night run, a lesson and a never list.
+Every template is a plain-words version of a real file or record in Ant's system, with names, codes, paths and products taken out (chapter 25: "Deliberately names no product"). Sources: smoothey/jimmy governance/loops/CONTRACT.md (Your night; What every run writes; Backlogs; Sizing: a share of a night; Failure, and learning from it; Standing limits); r2jimmy record kinds backlog and lesson; the antbooks project register's "never" list.
 Code blocks are for the reader to copy. Ant to agree the field names and wording; polish may plain them further.
 -->
 
 <!-- p: 90-01 | draft 2026-11-27 -->
-Chapter 23 promised you templates. Here they are. Each one is a simplified version of something that runs my own system every night, with my names and tools taken out. Copy them into whatever you use: a folder of text files is plenty to start with. Change the words to suit you. The shape is the part that matters.
-<!-- src: chapter 23 (draft: "The appendix has a template for each one, ready to copy: a record, a night run, a lesson, and a never list"); outline, appendix -->
+Chapter 25 promised you templates. Here they are. Each one is a simplified version of something that runs my own system every night, with my names and tools taken out. Copy them into whatever you use: a folder of text files is plenty to start with. Change the words to suit you. The shape is the part that matters.
+<!-- src: chapter 25 (draft: "The appendix has a template for each one, ready to copy: a record, a night run, a lesson, and a never list"); outline, appendix -->
 
 <!-- p: 90-02 | draft 2026-11-27 -->
 **1. The contract.** One page that every run reads before it does anything. It's the rules that apply to every job, so each job's own instructions can stay short.
@@ -114,5 +114,5 @@ AND NEVER, WITHOUT ME
 ```
 
 <!-- p: 90-10 | draft 2026-11-27 -->
-That's all of it: a contract, a record, a lesson, a night run and a never list. Start with one project and one run, as chapter 23 says, and add the rest when something tells you it's needed.
-<!-- src: chapter 23 (draft: start small: one loop, one record, one rule) -->
+That's all of it: a contract, a record, a lesson, a night run and a never list. Start with one project and one run, as chapter 25 says, and add the rest when something tells you it's needed.
+<!-- src: chapter 25 (draft: start small: one loop, one record, one rule) -->
