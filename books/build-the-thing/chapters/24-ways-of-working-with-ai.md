@@ -45,6 +45,14 @@ The seventh is research, then propose. When I ask a big question, I don't want t
 The eighth is to ask it to challenge you. AI is built to agree, and chapter 13 explained why that can quietly cap you. So when I propose something, I ask for the case against it. And when the AI proposes something, I ask why. Chapter 13 tells the story of the rule nobody questioned until I did. It's good for every decision that's hard to undo. It goes wrong when you ask for a challenge and then argue with every point, because then you've only asked it to lose.
 <!-- src: chapter 13 (agreed: the echo chamber; 26 Oct, the rule nobody questioned; "Smootheys do things for reasons"; he invites a dissenting opinion); interview 3, Q3 ("challenging what AI is proposing and why"). Last sentence is the drafter's -->
 
+<!-- p: 24-17 | draft -->
+Two follow-ups make both of those work better. If the AI doesn't know how you want something done, don't explain it in a paragraph; have it interview you on what you expect and how you think it should work. Then, once it has a plan, ask it the question I ask most: "Is there anything I haven't thought of? Can we improve this?" If you actually ask, it's good at working out what's right. It just won't always volunteer it.
+<!-- src: Ant, 29 Nov 02:33 ("If you actually ask the AI it'll be good at working out at whats right - if it's not there, get it to interview on what your expectations are, and how you think it should work. But then follow up with, make suggestions, is there anything I haven't thought of, can we improve this and similar"). "the question I ask most" is the drafter's; Ant to confirm -->
+
+<!-- p: 24-18 | draft -->
+And before you decide the AI got something wrong, check your own work first. Was the question clear? Did it have what it needed? Chapter 14 is about why I start there.
+<!-- src: Ant, 29 Nov 02:06; chapter 14 (draft) -->
+
 <!-- p: 24-10 | draft 2026-11-25 -->
 Those are the patterns I found I was already using. When I listed them, I asked the AI for one I didn't use yet, something worth trying before this book was finished. It suggested the pre-mortem. Before starting something big, you tell the AI it's some months later and the thing has failed, and you ask it to write why. It's different from a review, which looks at what's already been built. A pre-mortem looks at what hasn't happened yet.
 <!-- src: ways-of-working note (Ant, 24 Nov: "if there is one you think I should try that I don't use suggest it (we've got time to adopt it before we finish the book!)"; "Suggested to try: the pre-mortem. Before starting something big, tell the AI it's some months later and the thing has failed, and ask it to write why. Different from the nightly critical review, which looks at what's already built"). The pre-mortem is Gary Klein's technique: add a note in 99-notes.md, checked against a real source -->
