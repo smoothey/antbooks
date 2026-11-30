@@ -22,3 +22,6 @@ Made by `charts.py` and `diagrams.py` (SVG and PNG). The admin renders come from
 | fig10-lesson-seven-times | 10 | The one-off reminder lesson, logged 19, 23, 27, 31 Oct, 12, 19, 21 Nov | r2jimmy lesson records |
 | fig11-best-practice-by-accident | 11 | What I did against its formal name | DRAFT until chapter 11 is agreed |
 | fig16-production-line | 28 (A production line, end to end) | Idea to published, one approval | Ultra Transcenders process, never named in print |
+
+## Editions (Ant, 30 Nov 2026; [SB-20](https://hub.smoothey.co.uk/dashboard#ref/SB-20))
+The hardcover prints in premium colour; the paperback stays black and white. Every figure must still read in greys (labels and patterns, not colour alone), and the colour versions are the hardcover's draw.
