@@ -24,8 +24,8 @@ Summary: The prose is in good shape: plain, first person, with a strong voice an
 20. **01-12** — Before: "Where it did help was in writing the scripts." → After: "Where it did help was in writing scripts." — Why: "the scripts" points back to nothing.
 21. **01-13** — Before: "I was called in on one customer's firewall changes" → After: "I was called in on one client's firewall changes" — Why: the chapter says "client" everywhere else (01-12).
 22. **01-13** — Before: "a place to keep what it learned about that customer" → After: "a place to keep what it learnt about that client" — Why: consistent "learnt" and "client".
-23. **01-14** — Before: "It could just as easily have been PowerShell," → After: "It could just as easily have been PowerShell, Microsoft's own scripting language," — Why: explains a tool name on first use.
-24. **01-14** — Before: "It was run very formally in Azure DevOps, broken" → After: "It was run very formally in Azure DevOps (Microsoft's tool for planning and tracking software work), broken" — Why: explains a tool name on first use.
+24. **01-14** — Before: "It could just as easily have been PowerShell," → After: "It could just as easily have been PowerShell, Microsoft's own scripting language," — Why: explains a tool name on first use.
+25. **01-14** — Before: "It was run very formally in Azure DevOps, broken" → After: "It was run very formally in Azure DevOps (Microsoft's tool for planning and tracking software work), broken" — Why: explains a tool name on first use.
 
 ## Needs Ant (not polish)
 - 01-24: The comparative advantage paragraph sits between the GCSE homework (01-18) and bridge (01-19). Those two both lead into 01-20 ("I've worked that way ever since"), so 01-24 breaks that thread and jumps decades ahead before we go back to age seventeen. Consider moving it to after 01-20, or after 01-19.

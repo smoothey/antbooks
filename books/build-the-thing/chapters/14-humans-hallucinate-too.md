@@ -49,8 +49,8 @@ Then I handed it over. I emailed our cloud support team, then rang them and talk
 <!-- src: Ant, 29 Nov 02:09 ("I called our Cloud Support team after emailing them and explained it in person, they agreed with the assessment and ran with both challenging the client and the network team with the evidence and content we provided with minimal additional support from myself"); 02:06 ("but we helped anyway because it was the right thing to do!") -->
 
 <!-- p: 14-12 | draft -->
-The same goes when the AI is the one I want to blame. Often, when it's taken the long way round, the cause has been on my side: a tool I hadn't told it to use, or a rule I hadn't written where it would read it. Chapter 29 has an example from the night I wrote this.
-<!-- src: Ant, 29 Nov 02:33 ("This stuff isn't because my AI is dumb, it's because I've yet to set up my skills, project instructions, governance etc to ensure it happens the most efficient way"); chapter 29, 29-18 (draft: the Blender MCP, 29 Nov) -->
+The same goes when the AI is the one I want to blame. Often, when it's taken the long way round, the cause has been on my side: a tool I hadn't told it to use, or a rule I hadn't written where it would read it. Chapter 30 has an example from the night I wrote this.
+<!-- src: Ant, 29 Nov 02:33 ("This stuff isn't because my AI is dumb, it's because I've yet to set up my skills, project instructions, governance etc to ensure it happens the most efficient way"); chapter 30, 30-18 (draft: the Blender MCP, 29 Nov) -->
 
 <!-- p: 14-14 | draft -->
 Hallucinations don't care where they come from. A confident claim that's wrong does the same damage whether a chatbot made it up or a person did, and people swallow both. I'd go further. People accepting confident nonsense, whoever it comes from, is the only explanation I have for Donald Trump still being in power as this book comes out.

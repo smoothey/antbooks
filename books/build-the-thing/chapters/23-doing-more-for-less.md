@@ -1,100 +1,100 @@
-# Chapter 22b: Doing more for less
+# Chapter 23: Doing more for less
 
 <!--
 First draft, 28 Nov 2026. Ant's theme (27 Nov 23:47): "techniques for managing token useage (including caveman prompting ...) ... how prompt cacheing works, how to choose a model etc"; agreed as a chapter of its own (23:48), placed after ch 15. Store note r2antbooks notes/plans/build-the-thing/2026-11-27-theme-token-use.md.
-WIDENED 30 Nov 2026 (Ant, 08:39: "cost management how to do more for less ... probably enough for a chapter in itself"; chose to widen this chapter rather than add one, 30 Nov). Retitled from "Spending tokens well"; new paragraphs 22b-17 to 22b-22 cover the four things Ant pays for. Store note r2antbooks notes/interviews/build-the-thing/2026-11-30-cost-management.md. Still between ch 22 and 23 as 22b; renumber when Ant agrees.
+WIDENED 30 Nov 2026 (Ant, 08:39: "cost management how to do more for less ... probably enough for a chapter in itself"; chose to widen this chapter rather than add one, 30 Nov). Retitled from "Spending tokens well"; new paragraphs 22b-17 to 22b-22 cover the four things Ant pays for. Store note r2antbooks notes/interviews/build-the-thing/2026-11-30-cost-management.md. Placed as ch 23 (Ant, 30 Nov 08:43); was 22b, old 23 to 30 became 24 to 31.
 PLACEMENT (older note): filed as 20b so it sits after ch 22 (Measuring the right thing) and before ch 23 (What it costs), the drafter's suggestion. Paragraph ids 22b-nn are provisional; renumber the file, the ids and later cross-references once Ant agrees where it goes.
-Ch 22 already has the 88% caching rate and "tokens measure spend, not value"; ch 29 has routing between models; ch 4 has what context is; ch 5 (05-14) has lanes and the 85% brake. Point back; don't retell. No money figures, ours or a price list's: prices as fractions only.
+Ch 22 already has the 88% caching rate and "tokens measure spend, not value"; ch 30 has routing between models; ch 4 has what context is; ch 5 (05-14) has lanes and the 85% brake. Point back; don't retell. No money figures, ours or a price list's: prices as fractions only.
 Outside sources (cite the originals, not news write-ups): Anthropic's prompt caching documentation (platform.claude.com/docs/en/build-with-claude/prompt-caching, read 28 Nov 2026); JetBrains AI blog, Denis Shiryaev, "Does Speaking to Agents Like Cavemen Really Save 65% of Tokens? We Test" (July 2026, blog.jetbrains.com/ai/2026/07/speak-to-ai-agents-like-cavemen-tosave-tokens/). Check both again before print.
 -->
 
-<!-- p: 22b-01 | draft 2026-11-28 -->
+<!-- p: 23-01 | draft 2026-11-28 -->
 Chapter 22 said that tokens measure spend, not value. This chapter is about spending them well. A token is a piece of a word, and it's how an AI counts its work: every word you send it, and every word it sends back, is counted in tokens. Plans and price lists are set in them, and so are the limits. So it's worth knowing where they go, and which habits waste them.
 <!-- src: chapter 22, 22-05 and 22-08 (draft: tokens measure spend and pace, not value); Ant, 27 Nov 23:47 (the theme). Definition of a token: general; Anthropic's documentation counts input, output and cache use in tokens -->
 
-<!-- p: 22b-17 | draft 2026-11-30 -->
+<!-- p: 23-17 | draft 2026-11-30 -->
 Tokens are only part of it, though. Doing more for less starts with knowing everything you pay for. I pay for four things. A flat monthly plan, which my own chats and the night runs share. A monthly allowance of credit for the API, the route programs use to talk to the AI directly, paid for by the run. A little rented computing in Azure, for the checks that run on every change. And my own computers, which are already paid for. Each has its own catch, so each needs its own habit. Tokens come first, because all four come back to them.
 <!-- src: r2jimmy decision credit-plan-balance-2026-11-22 and Jimmy Hub project doc claude/credit-plan-balance.md (plan for night tasks and Ant's chats; Console API credit for the backup runner); claude/azure-runner-cost.md (Azure runners for CI); scheduling-off-desktop-2026-11-29 (local compute first). No money figures -->
 
-<!-- p: 22b-02 | draft 2026-11-28 -->
+<!-- p: 23-02 | draft 2026-11-28 -->
 I'm terse by nature, and it turns out that suits AI. Most of my messages are a few words long. When the AI has laid out what it's about to do, I say "crack on", or "make it so", or "proceed", and it does. When we reviewed chapter 9 of this book, a paragraph at a time, most of my replies were one word: "approve". The night I write this, a whole chapter was agreed that way in half an hour.
 <!-- src: Ant, 27 Nov 23:47 ("i tend to be on the terse side anyone and we are set up so if I say "make it so", "proceed", "crack on" etc you understand the intent"); the ch 9 review in the Jimmy Hub chat, 27 Nov 21:38 to 22:07 (most replies "approve" or "approved"); store notes/interviews/build-the-thing/2026-11-27-ch9-confidences.md -->
 
-<!-- p: 22b-03 | draft 2026-11-28 -->
-A short word only works because of everything that came before it. "Crack on" isn't an instruction. It's a hand-over. The AI already has the plan, the record, the rules and the reasons, because chapter 4's store put them in front of it. What it's waiting for isn't more detail. It's my go-ahead. So the real work of a short message is done long before I type it: in the context, and in the way the AI sets up the choice. When it offers me two options and a third, "answer later", from chapter 26, my reply can be one word because the thinking is already on the screen.
-<!-- src: Ant, 27 Nov 23:47 ("because you have the context already you just need the handoff"); chapter 4, 04-03c and 04-12 (agreed: what context is; the right context in one place); chapter 26 (draft: two suggested answers and "answer later") -->
+<!-- p: 23-03 | draft 2026-11-28 -->
+A short word only works because of everything that came before it. "Crack on" isn't an instruction. It's a hand-over. The AI already has the plan, the record, the rules and the reasons, because chapter 4's store put them in front of it. What it's waiting for isn't more detail. It's my go-ahead. So the real work of a short message is done long before I type it: in the context, and in the way the AI sets up the choice. When it offers me two options and a third, "answer later", from chapter 27, my reply can be one word because the thinking is already on the screen.
+<!-- src: Ant, 27 Nov 23:47 ("because you have the context already you just need the handoff"); chapter 4, 04-03c and 04-12 (agreed: what context is; the right context in one place); chapter 27 (draft: two suggested answers and "answer later") -->
 
-<!-- p: 22b-04 | draft 2026-11-28 -->
+<!-- p: 23-04 | draft 2026-11-28 -->
 That's also how it goes wrong. In a brand new chat with nothing behind it, "crack on" means nothing, and the AI will guess. And a short question can get a confident answer from stale context. The same night we reviewed chapter 9, I asked which chapter was the earliest with paragraphs still to agree. The answer came back as chapter 9, taken from the book's plan. It was wrong. Chapters 5 to 8 had each gained a paragraph or two that day, and the plan hadn't caught up. We only found out because I asked a second short question, how many paragraphs were written, and that one was counted from the chapters themselves. A short question is fine. The answer still has to come from the live source, not a note about it.
 <!-- src: Jimmy Hub chat, 27 Nov 20:58 (Ant: "what is the earliest chapter that needs paragraphs still approving"; answer ch 9 from claude/ant-smoothey-books.md) and 23:42 ("how many paragraphs are written"; count from the chapter files found 05-14, 06-15, 07-13, 07-14, 08-14, 08-15 still drafts); the plan doc now says to check the markers, not the doc. The last two sentences are the drafter's -->
 
-<!-- p: 22b-05 | draft 2026-11-28 -->
+<!-- p: 23-05 | draft 2026-11-28 -->
 There's a fashion for this, and it has a name: caveman prompting. The idea is to make the AI talk like a caveman, dropping the little words, the politeness and the padding, so there are fewer tokens to pay for. One popular add-on that does it claimed to cut the AI's output by about two thirds. In July, JetBrains, a company that makes tools for programmers, tested that claim properly, on eighty-six real coding tasks. With the add-on forced on every time, the saving was about eight and a half per cent, and nothing got worse. Most of what an AI produces in real work is code and commands, which the add-on leaves alone. The big saving only showed up in chatty answers.
 <!-- src: JetBrains AI blog, Denis Shiryaev, July 2026 ("Advertised saving: 65%. Measured saving: 8.5%"; 86 of 87 SkillsBench tasks, Claude Code, paired; forced activation is the ceiling; no quality loss). Check the wording and figures against the post before print -->
 
-<!-- p: 22b-06 | draft 2026-11-28 -->
+<!-- p: 23-06 | draft 2026-11-28 -->
 I like that test, because it's chapter 22 in miniature: a striking number that didn't hold up once someone measured it on real work. And it points at the bigger truth. My short messages save a little, but that isn't really why I write them. They save my time. The tokens that matter are somewhere else.
 <!-- src: chapter 22 (draft: measure on real work; pace against value); drafter's framing from Ant's 23:47 theme: Ant to agree that his terseness is about time more than tokens -->
 <!-- q: is that right? Is being terse mostly about your time, or do you do it to save tokens too? -->
 
-<!-- p: 22b-07 | draft 2026-11-28 -->
+<!-- p: 23-07 | draft 2026-11-28 -->
 Here's where they go. Each time I send a message, the AI doesn't just get my message. It gets everything again: its instructions, the tools it can use, the files it has read, and the whole conversation so far. My "approve" might be one token. What goes with it might be a hundred thousand. So the length of my message barely matters. The length of the conversation, and how much is loaded into it, matters a lot.
 <!-- src: Anthropic prompt caching documentation (a request carries tools, system and messages, in that order; input counted as cache reads, cache writes and uncached input). "A hundred thousand" is illustrative, not a measured figure: Ant to agree, or swap for a real one from the console -->
 
-<!-- p: 22b-08 | draft 2026-11-28 -->
+<!-- p: 23-08 | draft 2026-11-28 -->
 That would be ruinous if it were sent fresh every time. It isn't, because of prompt caching. When a request starts exactly the same way as one sent a few minutes earlier, the service can keep that opening part and read it back instead of working through it again. Reading it back costs about a tenth of sending it fresh, and less than that on some models. The first time costs a little more, to store it. The cache lasts five minutes by default, and each use resets the clock. There's an hour-long option too, which costs more to store.
 <!-- src: Anthropic prompt caching documentation, read 28 Nov 2026 (caches the prefix; "Cache hits require 100 percent identical prompt segments"; cache read 0.1x base input, 0.05x on Opus 5.5 and Sonnet 5.5; 5-minute write 1.25x, 1-hour write 2x; default 5 minutes, "refreshed for no additional cost each time the cached content is used"). Prices as fractions only -->
 
-<!-- p: 22b-09 | draft 2026-11-28 -->
+<!-- p: 23-09 | draft 2026-11-28 -->
 The catch is in the word "exactly". The cache only matches from the start, in order: first the tools, then the instructions, then the conversation. Change something near the start, and everything after it has to be sent fresh again. So the things that never change go first, and the things that do go last. A time stamp at the top of the instructions sounds harmless. It means nothing after it ever matches.
 <!-- src: Anthropic prompt caching documentation (order tools, system, messages; "a change at one level invalidates that level and everything after it"; "Put static content ... first, and varying content ... last"; a breakpoint on content that changes every request, "such as a timestamp", never hits) -->
 
-<!-- p: 22b-10 | draft 2026-11-28 -->
+<!-- p: 23-10 | draft 2026-11-28 -->
 That's most of the reason for the caching rate in chapter 22. My night runs all start the same way. Each one reads the same rules, then its own project's record, then gets to work, and the rules don't change during the night. Changes to the rules happen in the daytime, and I merge them. A run that reads the same long opening as the one before it pays for most of it at the cheap rate. Nobody designed the rules for the cache. It came from wanting every run to start from the same agreed place, and the cache rewarded it.
 <!-- src: chapter 22, 22-07 (draft: 88% read from cache last week); smoothey/jimmy governance/loops/nightly-common.md (1. Set up and take stock: every run reads the rules and its record first); CLAUDE.md in the Jimmy Hub project: changes that touch governance are Ant's to merge. "Nobody designed the rules for the cache" is the drafter's reading: Ant to agree -->
 
-<!-- p: 22b-11 | draft 2026-11-28 -->
-Long sessions are the other drain. Every message in a long conversation carries the whole conversation with it, so the hundredth message costs far more than the first, even when it says less. And chapter 4 explained that an AI can only hold so much at once. Near the limit, it gets worse as well as dearer: older details start to drop out. So a fresh session with a good hand-over is often both cheaper and sharper than carrying on. That's why the night shifts on Charlie's site run as a relay, each one picking up the last one's notes, as chapter 23 tells.
-<!-- src: chapter 4, 04-03c (agreed: the limit on what it can hold; older details drop out); chapter 23, 23-04 and 23-05 (draft: shifts stopped on context; relay shifts with hand-overs); Anthropic prompt caching documentation (each request carries the conversation so far) -->
+<!-- p: 23-11 | draft 2026-11-28 -->
+Long sessions are the other drain. Every message in a long conversation carries the whole conversation with it, so the hundredth message costs far more than the first, even when it says less. And chapter 4 explained that an AI can only hold so much at once. Near the limit, it gets worse as well as dearer: older details start to drop out. So a fresh session with a good hand-over is often both cheaper and sharper than carrying on. That's why the night shifts on Charlie's site run as a relay, each one picking up the last one's notes, as chapter 24 tells.
+<!-- src: chapter 4, 04-03c (agreed: the limit on what it can hold; older details drop out); chapter 24, 24-04 and 24-05 (draft: shifts stopped on context; relay shifts with hand-overs); Anthropic prompt caching documentation (each request carries the conversation so far) -->
 
-<!-- p: 22b-12 | draft 2026-11-28 -->
+<!-- p: 23-12 | draft 2026-11-28 -->
 The cheapest token is the one you never need to send. Every time I re-explain something, I pay for it twice: once in tokens, and once in my own time. Write it down once, in one place, and every chat and every run can read it without me. That's the store again, and it's the same habit as being terse. Say it properly once, then say very little.
 <!-- src: chapter 4, 04-12 (agreed: the right context kept in one place helps every time); Ant, 27 Nov 23:47 (context already there; just the hand-over). The closing two sentences are the drafter's -->
 
-<!-- p: 22b-13 | draft 2026-11-28 -->
-Then there's choosing a model. Chapter 29 tells how work is routed between models and my own computers. In day-to-day use the choice is simpler. The most capable models are for judgement, and for long, careful work on code. Small, quick models are for looking things up, sorting and tidying. And how hard a model thinks is a choice too. Thinking costs tokens, so a quick tidy-up doesn't need the AI to deliberate. That's what the lanes from chapter 5 are: each piece of work says which model should do it and how hard it should think, set by the chat that knows the work best.
-<!-- src: chapter 29 (draft: routing; the cheapest capacity that's allowed; helper models under a stronger lead); chapter 5, 05-14 (agreed: lanes, model and effort, set item by item); r2jimmy decision model-lanes-2026-11-26 -->
+<!-- p: 23-13 | draft 2026-11-28 -->
+Then there's choosing a model. Chapter 30 tells how work is routed between models and my own computers. In day-to-day use the choice is simpler. The most capable models are for judgement, and for long, careful work on code. Small, quick models are for looking things up, sorting and tidying. And how hard a model thinks is a choice too. Thinking costs tokens, so a quick tidy-up doesn't need the AI to deliberate. That's what the lanes from chapter 5 are: each piece of work says which model should do it and how hard it should think, set by the chat that knows the work best.
+<!-- src: chapter 30 (draft: routing; the cheapest capacity that's allowed; helper models under a stronger lead); chapter 5, 05-14 (agreed: lanes, model and effort, set item by item); r2jimmy decision model-lanes-2026-11-26 -->
 <!-- q: do you ever pick a model by hand in a chat, and when? A line from you would make this paragraph yours -->
 
-<!-- p: 22b-20 | draft 2026-11-30 -->
+<!-- p: 23-20 | draft 2026-11-30 -->
 Inside each pot, the obvious dial isn't always the cheapest. What the AI writes back costs five times as much as what you send it, and thinking harder means writing more, most of it unseen. So turning down how hard a model thinks often saves more than switching to a smaller model. Since late November, most of my credit runs have also dropped a second, bigger model that used to look over every one. That second opinion now only joins the bigger jobs. If a cheap attempt fails, the next try steps up: more thinking first, then the second opinion, then a bigger model.
 <!-- src: Jimmy Hub project doc claude/model-lanes.md ("Output tokens cost five times input"; "So effort is a cheaper dial than the model"; "most credit runs lose the Opus adviser (only '1/4' or more keep it)"; "Step up after a failed try: effort, then the adviser, then the model"); r2jimmy decision model-lanes-2026-11-26; smoothey/jimmy#1441, merged 26 Nov 2026. Price ratio only, no prices -->
 
-<!-- p: 22b-14 | draft 2026-11-28 -->
+<!-- p: 23-14 | draft 2026-11-28 -->
 The output can be managed as well as the input. I don't need a page when a line will do, so I ask for the short version. Reviewing a paragraph at a time keeps every turn small: three paragraphs on the screen, one word back. And a question with suggested answers gets a reply in seconds, where an open one could take a page from either of us.
-<!-- src: chapter 26 (draft: a paragraph at a time, with the one before and after; two suggested answers and "answer later"); PROCESS.md step 3. Drafter's paragraph: Ant to agree -->
+<!-- src: chapter 27 (draft: a paragraph at a time, with the one before and after; two suggested answers and "answer later"); PROCESS.md step 3. Drafter's paragraph: Ant to agree -->
 
-<!-- p: 22b-15 | draft 2026-11-28 -->
+<!-- p: 23-15 | draft 2026-11-28 -->
 And if all that fails, there's the brake. When the week's use passes eighty-five per cent of my plan's limit, the night runs take only light work. I'd rather never reach it. The habits in this chapter are what keep me below it, and the brake is there for the weeks they don't.
 <!-- src: chapter 5, 05-14 (agreed: the 85% brake); r2jimmy decision model-lanes-2026-11-26. The wrong 90% reading is told in ch 22 (22-12): don't retell -->
 
-<!-- p: 22b-18 | draft 2026-11-30 -->
+<!-- p: 23-18 | draft 2026-11-30 -->
 A flat fee changes the question. On the plan, a token doesn't cost money; it costs limit, and whatever I haven't used by the weekly reset is gone. So the waste isn't only using too much. It's leaving it unused. One week in November I had about half the week's allowance left, a day before the reset. I set five extra runs going for that one night. One drafted chapters of this book. Another went through two hundred waiting items across my projects and gave me a recommendation on each, in about thirteen minutes. Other weeks it's the opposite, and the brake does its job. Either way, the habit is the same: look at the reading before you decide.
 <!-- src: Jimmy Hub project doc claude/night-utilisation-plan.md, "Burn-the-plan night, 24 to 25 Nov" (about 50% of the weekly plan left, reset about 14:40 on 25 Nov; four of five options picked, five one-off tasks; the unblock pack: "200 items in about 13 minutes, 104 to agree, 32 recs"; own-name book drafting); r2jimmy decision burn-plan-2026-11-24; claude/model-lanes.md (recent runs beating 90%) -->
-<!-- q: SB-6 22b-18: Ant to add how it felt to burn a plan on purpose, if he wants -->
+<!-- q: SB-6 23-18: Ant to add how it felt to burn a plan on purpose, if he wants -->
 
-<!-- p: 22b-19 | draft 2026-11-30 -->
+<!-- p: 23-19 | draft 2026-11-30 -->
 The credit works the other way round. It's paid by the run, so I pace it evenly through the month and it never runs dry before the next lot arrives. It's spent in full every day by design, so the saving isn't money back. It's more finished work for the same day's allowance. The two pots also suit different work. Long, deep sessions on my biggest projects go on the plan, at night. The small projects and daytime jobs go on the credit. Before I split them like that, some small projects were running out of work part way through their night slot, and the rest of the slot was wasted.
 <!-- src: Jimmy Hub project doc claude/credit-plan-balance.md (paced "at about $6 a day", spent in full; "Credit takes the small projects and daytime work. The plan takes long, deep work at night"; small projects' second shifts "stopped on empty (Togmatic 8 minutes, Robyn's Roblox 4)"; those shifts turned off 22 Nov); r2jimmy decision credit-plan-balance-2026-11-22. Daily figure left out (money) -->
 
-<!-- p: 22b-21 | draft 2026-11-30 -->
+<!-- p: 23-21 | draft 2026-11-30 -->
 Then the computers. Mine are already paid for, so they go first; I'd rather use what's sitting on my desk than rent something. Every change to a project runs automatic checks, and until November most of them ran on rented machines in Azure. Now my computers take those checks first, several at once, and Azure only gets what they can't take. In three days, my busiest project's time in Azure fell by about three-quarters. Over the same weekend, my computers did about two-thirds of the work.
 <!-- src: Ant, 29 Nov ("I want to have a general principle of leveraging what local compute is available and only using Azure/github where necessary"; store decision scheduling-off-desktop-2026-11-29); Jimmy Hub project doc claude/azure-runner-cost.md (Poseroll Azure job minutes 471 on 20 Nov, 126 on 21 Nov, 105 on 22 Nov after the move to the shared label; since 21 Nov 08:00 "the computers took about two thirds"); smoothey/jimmy#1145 (job slots), merged 23 Nov 2026 -->
 
-<!-- p: 22b-22 | draft 2026-11-30 -->
+<!-- p: 23-22 | draft 2026-11-30 -->
 Even then, Azure kept picking up jobs, so we looked at why. Almost every one had started while my computers were busy for a minute or two, finishing a job or tidying up after one. So now the Azure machine waits. If one of my computers is about to be free, it holds back for up to two and a half minutes before taking the job itself. A short wait costs less than a rented machine. None of these fixes came from a hunch. Each started with a reading: the bill, the list of jobs, the record of each run.
 <!-- src: Jimmy Hub project doc claude/azure-runner-cost.md ("120 of its 125 jobs started while one or both computers were busy"; hold when a computer has a free slot, is putting its clean copy back, or runs a job that usually ends soon; takes the job after 150 s); Ant, 25 Nov 00:16 (don't take jobs when a computer is likely to be free within 2 minutes); smoothey/jimmy#1238, merged 25 Nov 2026 -->
 
-<!-- p: 22b-16 | draft 2026-11-28, widened 2026-11-30 -->
+<!-- p: 23-16 | draft 2026-11-28, widened 2026-11-30 -->
 So here's what I'd pass on. Put the effort into the context, not the message. Keep what never changes at the start, so the cache can do its job. Start fresh sessions with a good hand-over rather than letting one grow forever. Match the model, and how hard it thinks, to the job. Know what you pay for, and which pot each job should come from. Use what's already paid for first, and use what you've paid for before it resets. And then say as little as you need. When everything else is right, "crack on" is all it takes.
-<!-- src: summary of 22b-03 to 22b-15; Ant's words (23:47). Drafter's closing: Ant to agree -->
+<!-- src: summary of 23-03 to 23-15; Ant's words (23:47). Drafter's closing: Ant to agree -->

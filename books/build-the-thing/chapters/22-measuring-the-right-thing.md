@@ -1,7 +1,7 @@
 # Chapter 22: Measuring the right thing
 
 <!--
-First draft, 27 Nov 2026. Ant's theme (27 Nov 17:56), agreed as a chapter before "What it costs" (17:58). Source: store r2antbooks notes/interviews/build-the-thing/2026-11-27-theme-measurement.md (Ant's words; Claude's survey of the measures in the system; Ant's console screenshot). Ties together ch 3, 5, 12, 13 and 23: point back, don't retell. No money figures.
+First draft, 27 Nov 2026. Ant's theme (27 Nov 17:56), agreed as a chapter before "What it costs" (17:58). Source: store r2antbooks notes/interviews/build-the-thing/2026-11-27-theme-measurement.md (Ant's words; Claude's survey of the measures in the system; Ant's console screenshot). Ties together ch 3, 5, 12, 13 and 24: point back, don't retell. No money figures.
 The quantum gravity preprint (22-06) is outside news: cite the paper itself before print, and check its title and arXiv number (news reports differ on the title).
 -->
 
@@ -19,7 +19,7 @@ The condition is that it never becomes the goal. The day "more lines" is what su
 
 <!-- p: 22-04 | draft 2026-11-27 -->
 That's the distinction I've come to rely on. Some measures are for pace: how fast is the work moving? Share of a night, minutes used, lines and changes per week are all pace. Other measures are for value: did it make anything better? Those are fewer, and harder. A user story that's no longer a gap, from chapter 11. A home model that gets the answer right often enough to be trusted on its own. A lesson that stops repeating. The trouble starts when a pace measure is read as a value measure.
-<!-- src: theme-measurement note (survey; the Ant-agreed distinction is "a pacing metric" against "a measure of progress"/"value"); chapter 11 (draft: stories with gaps); chapter 29, 29-14 (draft: the safe share); chapter 10 (draft: a lesson logged seven times). The grouping into pace and value is the drafter's framing of Ant's words: Ant to agree -->
+<!-- src: theme-measurement note (survey; the Ant-agreed distinction is "a pacing metric" against "a measure of progress"/"value"); chapter 11 (draft: stories with gaps); chapter 30, 30-14 (draft: the safe share); chapter 10 (draft: a lesson logged seven times). The grouping into pace and value is the drafter's framing of Ant's words: Ant to agree -->
 
 <!-- p: 22-05 | draft 2026-11-27 -->
 Which brings me to tokens. It has become normal to brag about them: how many you've used, how many your tools have produced. I don't, because I think token counts are a worse rehash of lines of code. Lines at least leave something behind that you can read. You can burn through a great many tokens and produce nothing of value at all.
@@ -46,8 +46,8 @@ Value needs a person. For this book, the most honest number is the ledger. For c
 <!-- src: briefs.md, Closing chapter (Ant, 22 Nov: chapter 1, "about 2,080 words typed by Ant, about 2,220 in the approved chapter, about 3.5 hours. The honest reading so far: about one to one on words; the leverage is time, quality and scaffolding"); PROCESS.md, Words in, words out. The closing chapter plans to use the final ledger: keep these two from repeating each other -->
 
 <!-- p: 22-10 | draft 2026-11-27 -->
-And every measure goes stale. Chapter 12 showed how changing the way you work changes what you should measure. Chapter 23 has a check that never failed, so its green light only ever meant "it ran". A number that was right last month can be quietly wrong today. So every so often I ask of each one: what is this actually telling me now?
-<!-- src: chapter 12, 12-06 (draft: changing the method changes the metric); chapter 23, 23-16 (draft: a check that never fails stops being a check). The habit in the last sentence is the drafter's: Ant to confirm he does this, or cut -->
+And every measure goes stale. Chapter 12 showed how changing the way you work changes what you should measure. Chapter 24 has a check that never failed, so its green light only ever meant "it ran". A number that was right last month can be quietly wrong today. So every so often I ask of each one: what is this actually telling me now?
+<!-- src: chapter 12, 12-06 (draft: changing the method changes the metric); chapter 24, 24-16 (draft: a check that never fails stops being a check). The habit in the last sentence is the drafter's: Ant to confirm he does this, or cut -->
 
 <!-- p: 22-11 | draft 2026-11-27 -->
 Count whatever helps you see the pace. Trust only a few numbers to tell you about value, and expect a person to be behind most of them. And never let a measure of how fast you're going become the thing you're aiming for.
