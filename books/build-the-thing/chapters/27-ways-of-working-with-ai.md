@@ -59,7 +59,7 @@ Another habit of mine: often I don't say what I want done, or how. I just say ho
 
 <!-- p: 27-23 | draft 2026-12-06 -->
 It works because of everything behind it. The AI already knows my computers, my tools and my rules, so saying what's wrong is enough. And it leaves room for a better answer than the one I'd have asked for. If I'd said "hide Balrog's warnings", I'd have got exactly that, and nothing that would help the next time a computer broke. In a brand new chat with nothing behind it, the same message would just get a guess.
-<!-- src: drafter's reading of Ant's point ("it often illicits useful responses in my setup": "in my setup" = the context behind it); echoes ch 23, 23-05 and 23-06 (draft: "crack on" works only because of the context behind it) and ch 4 (agreed). Ant to agree -->
+<!-- src: drafter's reading of Ant's point ("it often illicits useful responses in my setup": "in my setup" = the context behind it); echoes ch 23, 23-02 to 23-04 (draft: terse asks and "crack on" work only because of the context behind them) and ch 4 (agreed). Ant to agree -->
 
 <!-- p: 27-10 | draft 2026-11-25 -->
 Those are the patterns I found I was already using. When I listed them, I asked the AI for one I didn't use yet, something worth trying before this book was finished. It suggested the pre-mortem. Before starting something big, you tell the AI it's some months later and the thing has failed, and you ask it to write why. It's different from a review, which looks at what's already been built. A pre-mortem looks at what hasn't happened yet.
