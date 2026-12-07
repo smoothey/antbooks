@@ -31,9 +31,9 @@ Here are the differences that have cost me most. It doesn't remember. Unless it'
 It has no feel for its own speed. Left to itself, it plans as though a team of people were doing the work, until it's shown its own pace, as chapter 3 described. It agrees too easily, and the more it knows about you, the more it agrees, as chapter 13 showed. And it sounds just as sure when it's wrong as when it's right. In chapter 15 it reported a job as failed with total confidence, and the job was fine.
 <!-- src: chapter 3 (agreed: the borrowed pace); chapter 13 (agreed: AI built to fit your preferences; memory makes it agree more); chapter 15, 15-09 (draft: the false FAILED report) -->
 
-<!-- p: 17-07 | draft 2026-11-27 -->
+<!-- p: 17-07 | agreed 2026-12-07 -->
 None of that makes it less useful. It means the person working with it has to fill the gaps a human colleague would fill without being asked. A colleague would say "hang on, has that been merged?" A colleague would know what day it is. The AI won't, unless you build that into how you work with it.
-<!-- src: drafter's synthesis from 17-05 and 17-06; ties to chapter 18 (draft: the habits nobody writes down). Ant to agree -->
+<!-- src: drafter's synthesis from 17-05 and 17-06; ties to chapter 18 (draft: the habits nobody writes down). Agreed by Ant, 7 Dec -->
 
 <!-- p: 17-13 | draft 2026-12-02 -->
 There's a second limit, and it catches people out the other way. The AI can only hold so much at once. That space is called its context window, and it's big, but it isn't endless. Well before it's full, things start to slip. An instruction from early in the session gets less weight. A detail you settled an hour ago gets buried under everything since. I call it the context ceiling.
