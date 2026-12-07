@@ -21,13 +21,13 @@ Then something I hadn't planned happened. The Wall stopped being a toy. It's bec
 3D Jimmy taught me more. I now know what a rig is, the bones and controls that move a model, and why it needs one closed skin before it will bend. I know that real-time fur is usually a trick: layers of shells drawn one over another. I know what a range-of-motion test is, because version nine has to pass one before anything pretty goes on. None of those were on my list of things to learn. I learnt them because I needed the words to steer.
 <!-- src: claude/jimmy-9.md (one closed skin; Rigify's cat skeleton; "soft layered fur drawn by the web viewer (shell fur, a well-known cheap trick for real-time fur)"; the range of motion test); chapter 20 (draft: version nine). "I learnt them because I needed the words to steer" agreed (Ant, 7 Dec) -->
 
+<!-- p: 21-04 | agreed 2026-12-07 -->
+That's how the learning happens. You ask for something. It comes back wrong. To say why it's wrong, you need a word you didn't have, and the AI gives you that word along with the fix. Chapter 12 was about steering. This is what steering teaches you. The next time, you can ask for the right thing first.
+<!-- src: chapter 12 (draft: driving, or being driven; the test anyone can apply). Drafter's synthesis agreed; moved to follow 21-03 (Ant, 7 Dec) -->
+
 <!-- p: 21-10 | agreed 2026-12-07 -->
 What I learn in one place turns up in another. On the Roblox game, I learnt how to connect the AI to a program on my own computer, through an MCP server like the one in chapter 2, so it could work that program directly. We took that set-up across to the 3D work on Jimmy. Then I noticed that several chats could be using it at once and treading on each other's work, so we added a lock: one chat at a time. Next we copied the whole set-up onto my second PC. That raised the next problem. The models and files couldn't just live on one computer, and they needed keeping safe. None of it was planned. Each step came out of the one before.
 <!-- src: store notes/interviews/build-the-thing/2026-11-27-learning-by-building-and-dan.md (Ant, 17:43: "Some of what I learnt from Robyn's Roblox graphics and AI fed into my 3d work"; 17:47: "the setup how to set up an MCP server, we took that and developed a lock idea when I identified I could have multiple chats interfering with each other, we then duplicated the setup on Balrog, we then realised the assets couldn't just live on one computer (and also needed to be preserved)").  The MCP server was for Blender (Ant, 27 Nov 17:48). "MCP server" is explained in chapter 2; points back to it (Ant, 7 Dec). PC name left out. Last two sentences agreed (Ant, 7 Dec) -->
-
-<!-- p: 21-04 | draft 2026-11-27 -->
-That's how the learning happens. You ask for something. It comes back wrong. To say why it's wrong, you need a word you didn't have, and the AI gives you that word along with the fix. Chapter 12 was about steering. This is what steering teaches you. The next time, you can ask for the right thing first.
-<!-- src: chapter 12 (draft: driving, or being driven; the test anyone can apply). Drafter's synthesis: Ant to agree -->
 
 <!-- p: 21-11 | draft 2026-11-27 -->
 The way I work with the tools grew up too. At first, the AI wrote the prompts and I pasted them into the image tool myself. Now it drives the image tool directly, in my browser, while I watch and step in. That's chapter 20's idea of one AI driving another. I only got there because I'd done it the slow way first, and learnt what good looked like.
