@@ -50,8 +50,8 @@ Large language models are the newest branch, and the one this book runs on. They
 Underneath, it's the same learning as before, only about words. Text is chopped into pieces called tokens, a word or part of a word each. Given some text, the model gives each possible next token a chance of coming next. In training, it compares its guess with the real next token and nudges its numbers to do better next time. Those numbers are called parameters, and the big models have billions of them. Nobody wrote them, just as nobody wrote the cat detector's. Chapter 17 is about what that means in practice.
 <!-- src: Burtell and Toner, CSET Georgetown, 8 Mar 2024, "The Surprising Power of Next Word Prediction" (cset.georgetown.edu/article/the-surprising-power-of-next-word-prediction-large-language-models-explained-part-1/): "words are chunked into parts, called tokens"; "the model generates probabilities for possible next words"; training "adjusts the numbers inside the model". "Billions": general knowledge, fact-check at SB-17 -->
 
-<!-- p: 16-06 | draft -->
-The lines between these get blurry fast, and an example shows how. Say I write a program that blurs a photo, by hand. Each dot in the picture becomes the average of the dots around it, and one setting decides how far around to look. Every step is a rule I wrote. Nothing is learnt.
+<!-- p: 16-06 | agreed 2026-12-07 -->
+The lines between these get blurry fast, and an example shows how. Say I write, by hand, a program that blurs a photo. Each dot in the picture becomes the average of the dots around it, and one setting decides how far around to look. Every step is a rule I wrote. Nothing is learnt.
 <!-- src: Ant, 29 Nov 21:27 ("making an algorithm that blurs a photo by hand"); the blur described is a simple box blur -->
 
 <!-- p: 16-07 | draft -->
