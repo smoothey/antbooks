@@ -44,7 +44,7 @@ Because the scripts had been built for exactly that one problem, I had evidence,
 The AI did more than gather the evidence. It turned raw network logs, which almost nobody can read, into diagrams and plain explanations. It helped me draft the emails, and it suggested checks the network specialists could run to test what we thought was happening. Without it, I'd have spent weeks going back and forth, gathering the evidence and writing the scripts by hand.
 <!-- src: Ant, 29 Nov 02:09 ("taken information that a human would struggle to understand (raw network logs) and using AI to generate diagrams and content to explain it directly. We cut through weeks of two and fro"); 02:19 (drafted emails, explainers, suggested avenues for the network SMEs; "this could have taken weeks mainly in two and from and me having to manually gather evidence to support my case, or making scripts by hand") -->
 
-<!-- p: 14-11 | draft -->
+<!-- p: 14-11 | agreed 2026-12-07 -->
 Then I handed it over. I emailed our cloud support team, then rang them and talked it through. They agreed with what we'd found, and took it to the client and the network team with the evidence and explanations we'd made, needing very little more from me. Strictly, the outage wasn't ours to fix. We helped anyway, because it was the right thing to do.
 <!-- src: Ant, 29 Nov 02:09 ("I called our Cloud Support team after emailing them and explained it in person, they agreed with the assessment and ran with both challenging the client and the network team with the evidence and content we provided with minimal additional support from myself"); 02:06 ("but we helped anyway because it was the right thing to do!") -->
 
