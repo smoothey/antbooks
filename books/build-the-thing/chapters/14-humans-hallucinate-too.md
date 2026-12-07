@@ -16,9 +16,9 @@ It isn't a habit I picked up from AI. I've worked this way for as long as I can 
 <!-- SB-6 14 a to c dropped by Ant, 7 Dec: paragraph stands as is -->
 
 <!-- p: 14-04 | draft -->
-What AI has changed is the cost of checking. It used to take time, so it was tempting to skip it. Now, with an AI and permission to use it, checking my own work is close to free. There's no longer a good excuse not to.
+What AI has changed is the cost of checking. It used to take time, so it was tempting to skip it. Now, with an AI and permission to use it, checking my own work is close to free. There's no longer a good excuse not to. So I check more than I used to. My default now is to get the AI to write a discovery script first: a small script that looks at how things really are, to confirm the current state and to test my theory, before anyone changes anything.
 <!-- src: Ant, 29 Nov 02:06 ("if you have AI and the consents to use it available - it's truly trivial to check you own work") -->
-<!-- q: SB-6 14 d: now checking costs almost nothing, do you check more than you used to? And do you check the AI's claims the same way as your own? -->
+<!-- src: Ant, 7 Dec 15:05, answering SB-6 14 d ("Yes I will check with AI, and often default to getting AI to write discovery scripts to both confirm the current state and test my hypothesis") -->
 
 <!-- p: 14-05 | draft -->
 The clearest time I did this was for a client of a company I used to work for. My team had built them a service that checks sign-ins to their network: two servers in the cloud that let each device prove who it is with a certificate, a kind of digital ID card. It worked. Then it stopped. First the servers lost their way out to the internet, then sign-ins started failing. A colleague suspected our servers.
