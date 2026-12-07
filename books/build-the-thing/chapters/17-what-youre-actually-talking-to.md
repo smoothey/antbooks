@@ -27,8 +27,8 @@ Sentience is the hardest of the three: whether there's anything it feels like to
 Here are the differences that have cost me most. It doesn't remember. Unless it's given the context, every new conversation starts from nothing, however friendly the last one was. Chapter 4 asked whether the AI is stupid or just missing context, and most of the time it's the context. It doesn't know what time it is, either. Its picture of the world goes stale inside a single conversation: it doesn't know I've just merged something from my phone, as chapter 18 tells.
 <!-- src: chapter 4 (agreed: "Is the AI stupid, or missing context?"); store notes/interviews/build-the-thing/2026-11-22-theme-context.md; chapter 18, 18-04 and 18-05 (draft: the AI's picture goes stale; merging from a phone). "nine times out of ten" replaced by ch 4's own "most of the time" (Ant, 7 Dec) -->
 
-<!-- p: 17-06 | draft 2026-11-27 -->
-It has no feel for its own speed. Left to itself, it plans as though a team of people were doing the work, until it's shown its own pace, as chapter 3 described. It agrees too easily, and the more it knows about you, the more it agrees, which was chapter 13. And it sounds just as sure when it's wrong as when it's right. In chapter 15 it reported a job as failed with total confidence, and the job was fine.
+<!-- p: 17-06 | agreed 2026-12-07 -->
+It has no feel for its own speed. Left to itself, it plans as though a team of people were doing the work, until it's shown its own pace, as chapter 3 described. It agrees too easily, and the more it knows about you, the more it agrees, as chapter 13 showed. And it sounds just as sure when it's wrong as when it's right. In chapter 15 it reported a job as failed with total confidence, and the job was fine.
 <!-- src: chapter 3 (agreed: the borrowed pace); chapter 13 (agreed: AI built to fit your preferences; memory makes it agree more); chapter 15, 15-09 (draft: the false FAILED report) -->
 
 <!-- p: 17-07 | draft 2026-11-27 -->
