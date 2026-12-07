@@ -1,4 +1,4 @@
-# Polish: Chapter 11 (proposed 7 Dec 2026, for Ant to agree)
+# Polish: Chapter 11 (applied 7 Dec 2026: Ant agreed all twelve; the three Needs Ant points are still open)
 Summary: The chapter reads well. It is plain, in Ant's voice, and the thread is clear: practices arrived to fix real problems, and got their textbook names later. Most of the proposals explain terms a general reader meets here for the first time ("DevOps", the night run's "helpers", "pushes"). The rest fix three unclear "it" or "that" references (one made unclear when 11-14 moved in after 11-02), one tense slip, one odd phrase, and two table rows. Numbers already follow the house style. No "learnt"/"learned" or "client"/"customer" clashes.
 
 ## Proposed changes
