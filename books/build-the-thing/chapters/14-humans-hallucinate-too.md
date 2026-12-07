@@ -20,7 +20,7 @@ What AI has changed is the cost of checking. It used to take time, so it was tem
 <!-- src: Ant, 29 Nov 02:06 ("if you have AI and the consents to use it available - it's truly trivial to check you own work") -->
 <!-- src: Ant, 7 Dec 15:05, answering SB-6 14 d ("Yes I will check with AI, and often default to getting AI to write discovery scripts to both confirm the current state and test my hypothesis") -->
 
-<!-- p: 14-05 | draft -->
+<!-- p: 14-05 | agreed 2026-12-07 -->
 The clearest time I did this was for a client of a company I used to work for. My team had built them a service that checks sign-ins to their network: two servers in the cloud that let each device prove who it is with a certificate, a kind of digital ID card. It worked. Then it stopped. First the servers lost their way out to the internet, then sign-ins started failing. A colleague suspected our servers.
 <!-- src: store note 2026-11-29-check-your-own-work.md (Ant's own notes from the time, Aug to Sept 2026: RADIUS servers in Azure, certificate sign-in, outbound loss, then failing sign-ins, a colleague suspected the servers). Anonymised -->
 
