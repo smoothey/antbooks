@@ -52,8 +52,8 @@ ax.text(0,-5.3,'Ring 0: only me.  Ring 1: me and Charlie.  Ring 2: a project and
 save(fig,'fig08-privacy-rings')
 
 # fig11 best practice by accident
-rows=[('What I did','What it\'s called'),('A stopgap, then a push for the real fix (the Jade crash)','Problem management'),('An audit tool that listed everything we ran','A configuration management database (CMDB)'),('User stories written after the work was done','User stories (usually written first)'),('No releases in the week before a reveal','A change freeze'),('A one-page brief every morning','A daily stand-up'),('Writing down what went wrong and what we changed','A retrospective'),('Recording what we decided and why','Architecture decision records')]
-fig,ax=plt.subplots(figsize=(10,5.2)); ax.set_xlim(0,10); ax.set_ylim(0,len(rows)+0.5); ax.axis('off')
+rows=[('What I did','What it\'s called'),('An audit tool that listed everything we ran','A configuration management database (CMDB)'),('A stopgap, then a push for the real fix (the Jade crash)','Problem management'),('Two brokers, each able to do only its own job','Separation of duties'),('Checking what\'s live before changing anything','Pull before you push'),('Scripts split into a safe half and a cutover','A rollback plan'),('User stories written after the work was done','User stories (usually written first)'),('No releases in the week before a reveal','A change freeze'),('A one-page brief every morning','A daily stand-up'),('Writing down what went wrong and what we changed','A retrospective'),('Recording what we decided and why','Architecture decision records')]
+fig,ax=plt.subplots(figsize=(10,6.8)); ax.set_xlim(0,10); ax.set_ylim(0,len(rows)+0.5); ax.axis('off')
 for i,(a,b) in enumerate(rows):
     y=len(rows)-i-0.5
     bold=i==0

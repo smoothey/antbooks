@@ -13,7 +13,7 @@ One piece didn't arrive by accident. In my day job I'm an architect, and archite
 <!-- src: notes/interviews/build-the-thing/2026-11-27-sb6-answers.md (11-02: "It's a model that exists in my day job - I'm an architect we record ADRs. With AI they become incredibly valuable context that can be used to anchor AI responses to desired outcomes"; follow-up: added later, picked "once chats drifted from what had been decided", Claude's wording chosen by Ant); chapter 4 (agreed: context); chapter 13 (agreed: anchoring); chapter 20 (ADRs revised). Paragraph id 11-14 is new; it sits after 11-02 -->
 
 <!-- p: 11-03 | agreed 2026-12-07 -->
-Adding practices as the need shows up isn't how it's normally done. The textbook way is to pick a method first, set it up, and then do the work inside it. The team in chapter 1 did exactly that, and moved slowly. I've come to think the order matters more than the method. As I put it to Jimmy one evening: "I think we'd be slower if we started with them, but layering them on as we see the need is really keeping momentum."
+Adding practices as the need shows up isn't how it's normally done. The textbook way is to pick your methods first, set them up, and then do the work inside them. The team in chapter 1 did exactly that, and moved slowly. I've come to think the order matters more than the methods. As I put it to Jimmy one evening: "I think we'd be slower if we started with them, but layering them on as we see the need is really keeping momentum."
 <!-- src: interview 2, follow-up 23:09 (quote, lightly tidied in the store note; wording agreed by Ant with the paragraph, 7 Dec); chapter 1 (agreed: tiny tasks, slow pace). Keep this telling of the team short: brief says ch 1, intro, ch 3 and ch 11 each tell it differently -->
 
 <!-- p: 11-04 | agreed 2026-12-07 -->
@@ -22,7 +22,7 @@ It isn't new for me, either. Earlier chapters have already shown it three times.
 
 <!-- p: 11-05 | agreed 2026-12-07 -->
 Here's what that list looks like now, set against the names the textbooks use.
-<!-- figure: fig11-best-practice-by-accident goes after this paragraph. Rows agreed by Ant as they are, 7 Dec, decision-records row kept -->
+<!-- figure: fig11-best-practice-by-accident goes after this paragraph. Rows agreed by Ant, 7 Dec: decision-records row kept; then (after polish) three rows added for 11-04, 11-06 and 11-07 and rows put in chapter order. "Pull before you push" is the developer's rule for 11-06's habit: Ant to confirm the label -->
 
 <!-- p: 11-06 | agreed 2026-12-07 -->
 Two of the habits I value most came from the firewall work, before Jimmy existed. The first is to pull before you build: check what's already there before you change anything. Twice, a request arrived for a change the client had already half made themselves, in parallel, without telling anyone. Because the AI always read what was live before designing anything, the work got smaller instead of colliding. The night runs follow the same rule today. A run starts by taking stock, and it fetches the latest copy of anything it depends on before it saves a change to GitHub.

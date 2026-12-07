@@ -1,4 +1,4 @@
-# Polish: Chapter 11 (applied 7 Dec 2026: Ant agreed all twelve; the three Needs Ant points are still open)
+# Polish: Chapter 11 (applied 7 Dec 2026: Ant agreed all twelve; and all three Needs Ant points: rows added for separation of duties, pull before you build and the two-part scripts; rows put in chapter order; 11-03 says "methods")
 Summary: The chapter reads well. It is plain, in Ant's voice, and the thread is clear: practices arrived to fix real problems, and got their textbook names later. Most of the proposals explain terms a general reader meets here for the first time ("DevOps", the night run's "helpers", "pushes"). The rest fix three unclear "it" or "that" references (one made unclear when 11-14 moved in after 11-02), one tense slip, one odd phrase, and two table rows. Numbers already follow the house style. No "learnt"/"learned" or "client"/"customer" clashes.
 
 ## Proposed changes
