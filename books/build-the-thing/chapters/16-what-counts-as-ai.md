@@ -54,7 +54,7 @@ Underneath, it's the same learning as before, only about words. Text is chopped 
 The lines between these get blurry fast, and an example shows how. Say I write, by hand, a program that blurs a photo. Each dot in the picture becomes the average of the dots around it, and one setting decides how far around to look. Every step is a rule I wrote. Nothing is learnt.
 <!-- src: Ant, 29 Nov 21:27 ("making an algorithm that blurs a photo by hand"); the blur described is a simple box blur -->
 
-<!-- p: 16-07 | draft -->
+<!-- p: 16-07 | agreed 2026-12-07 -->
 Now say I ask an AI to help choose that setting. It tries a few values on some test photos and suggests the one that looks best. I change one number in my program. Then I use it to blur a photo of my own. Was that photo edited by AI?
 <!-- src: Ant, 29 Nov 21:27 ("if you later use AI to help you tune the default parameters and then use the updated algorithm to edit a picture - is that picture editted by AI?") -->
 
