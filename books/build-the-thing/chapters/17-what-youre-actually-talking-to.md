@@ -7,9 +7,9 @@ Sentience (17-04): say it's an open question; don't settle it.
 Gap: a moment Ant was fooled into treating the AI as a person (17-11, answer later).
 -->
 
-<!-- p: 17-01 | draft 2026-11-27 -->
+<!-- p: 17-01 | agreed 2026-12-07 -->
 It's very easy to forget what you're talking to. The AI writes like a person. It says "I think". It apologises when it gets something wrong, makes the odd joke, and thanks me for a good idea. It has learnt from an enormous amount of human writing, so of course it sounds human. That's what makes it so pleasant to work with. It's also what makes it so easy to misjudge. One of the most useful things I've learnt is to keep three words apart: language model, intelligence and sentience.
-<!-- src: theme note (Ant, 27 Nov 18:11: "AI mimics human traits so closely, it is easy to be fooled that you are dealing with a human"). The examples of human manner are the drafter's: Ant to agree -->
+<!-- src: theme note (Ant, 27 Nov 18:11: "AI mimics human traits so closely, it is easy to be fooled that you are dealing with a human"). The examples of human manner are the drafter's: agreed by Ant, 7 Dec -->
 
 <!-- p: 17-02 | draft 2026-11-27 -->
 A large language model is the thing itself. It has been trained on a vast amount of text to predict, again and again, what comes next. That sounds too simple to matter. But done at enormous scale, it turns into something that can explain, reason through a problem, write code and hold a conversation. Nothing in that description says it remembers you, knows what day it is, or wants anything.
