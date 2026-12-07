@@ -55,6 +55,6 @@ This book is written the same way. An agreed paragraph stays set, unless new inf
 None of this feels like a grind, because each try is cheap now. A version of Jimmy that once would have taken me a week of evenings takes an afternoon. A decision record takes minutes to change. That's the real gift of AI to persistence. It doesn't keep going for you. It makes going round again so cheap that you can afford to do it as many times as it takes.
 <!-- src: drafter's synthesis. "a week of evenings" against "an afternoon" agreed as Ant's own estimate (Ant, 7 Dec: "leave as is"). Ties to chapter 3 (agreed: what compounds) -->
 
-<!-- p: 20-13 | draft 2026-11-27 -->
-So yes, the machine does a great deal of the work. But the loop is still mine: the guess, the test, the honest look, and the choice to go round again or to start from somewhere better. That's the work that's left. It's also the part I enjoy most. And as the next chapter shows, it isn't the only cost.
-<!-- src: drafter's closing; leads into chapter 24, What it costs. "the part I enjoy most" is the drafter's: Ant to confirm -->
+<!-- p: 20-13 | agreed 2026-12-07 -->
+So yes, the machine does a great deal of the work. But the cycle is still mine: the guess, the test, the honest look, and the choice to go round again or to start from somewhere better. That's the work that's left. It's also the part I enjoy most. And as chapter 24 tells, it isn't the only cost.
+<!-- src: drafter's closing; points to chapter 24, What it costs (renumbered 30 Nov). "the part I enjoy most" agreed (Ant, 7 Dec) -->
