@@ -40,7 +40,7 @@ That's a habit any developer on a team has: check whether something has changed 
 The third is about cost. While we were trying fixes on 3D Jimmy, the chat opened its pull request as ready for review and then sent it about ten updates, one try after another. Every update started the full set of checks, including one that takes screenshots of every page of the Hub. That came to twenty-five runs and about two and a half hours of machine time, for results nobody needed until the end. Marking it as a draft, the way you would while you're still trying things, would have cost nothing. The checks already skip drafts.
 <!-- src: draft-prs-and-version-9 note (jimmy#1454 "pushed to about ten times"; "Every push ran the Hub preview check (7 to 18 minutes on the runner each time) and the summary check: 25 runs, about 2.4 hours of machine time"; "The check already skips drafts. Opening the pull request as a draft would have cost nothing"; Ant, 27 Nov 14:49). jimmy#1454: https://github.com/smoothey/jimmy/pull/1454. The screenshot check is told in ch 24 -->
 
-<!-- p: 18-07 | draft 2026-11-27 -->
+<!-- p: 18-07 | agreed 2026-12-07 -->
 And the fourth, in chapter 15, was a security key. My instinct was right, to keep it off the disk. The easy-looking way to do that quietly wrote it to the disk anyway. Knowing where that hidden copy lands is experience too.
 <!-- src: chapter 15, 15-13 (draft: the key-off-disk story); key-off-disk note ("Ant's instinct (keep it off disk) was right, and the easy-looking way quietly defeated it. The assistant earns its place by knowing where the hidden copy lands") -->
 
