@@ -15,7 +15,7 @@ It isn't a habit I picked up from AI. I've worked this way for as long as I can 
 <!-- src: Ant, 29 Nov 02:06 ("this has always been my approach even before AI came along, fundamentally it is a combination of a) I always want to understand. b) I try not to be wrong (though it is inevitable and being resilient to that is a skill in itself)") -->
 <!-- SB-6 14 a to c dropped by Ant, 7 Dec: paragraph stands as is -->
 
-<!-- p: 14-04 | draft -->
+<!-- p: 14-04 | agreed 2026-12-07 -->
 What AI has changed is the cost of checking. It used to take time, so it was tempting to skip it. Now, with an AI and permission to use it, checking my own work is close to free. There's no longer a good excuse not to. So I check more than I used to. My default now is to get the AI to write a discovery script first: a small script that looks at how things really are, to confirm the current state and to test my theory, before anyone changes anything.
 <!-- src: Ant, 29 Nov 02:06 ("if you have AI and the consents to use it available - it's truly trivial to check you own work") -->
 <!-- src: Ant, 7 Dec 15:05, answering SB-6 14 d ("Yes I will check with AI, and often default to getting AI to write discovery scripts to both confirm the current state and test my hypothesis") -->
