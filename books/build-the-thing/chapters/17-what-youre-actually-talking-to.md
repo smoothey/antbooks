@@ -66,6 +66,6 @@ The best tailoring I've done is telling the AI what good looks like, in a form i
 
 <!-- 17-11 (a placeholder for Ant's own story) dropped by Ant, 7 Dec -->
 
-<!-- p: 17-12 | draft 2026-11-27 -->
+<!-- p: 17-12 | agreed 2026-12-07 -->
 So I try to treat it as what it is. Not a person, and not a calculator either. Something new, that's brilliant at some things, blind to others, and very good at sounding like one of us. The better I know where the differences are, the less they trip me up, and the more of its real ability I get to use.
-<!-- src: drafter's closing. Ant to agree -->
+<!-- src: drafter's closing. Agreed by Ant, 7 Dec -->
