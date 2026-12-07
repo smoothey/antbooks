@@ -48,8 +48,8 @@ The AI did more than gather the evidence. It turned raw network logs, which almo
 Then I handed it over. I emailed our cloud support team, then rang them and talked it through. They agreed with what we'd found, and took it to the client and the network team with the evidence and explanations we'd made, needing very little more from me. Strictly, the outage wasn't ours to fix. We helped anyway, because it was the right thing to do.
 <!-- src: Ant, 29 Nov 02:09 ("I called our Cloud Support team after emailing them and explained it in person, they agreed with the assessment and ran with both challenging the client and the network team with the evidence and content we provided with minimal additional support from myself"); 02:06 ("but we helped anyway because it was the right thing to do!") -->
 
-<!-- p: 14-12 | draft -->
-The same goes when the AI is the one I want to blame. Often, when it's taken the long way round, the cause has been on my side: a tool I hadn't told it to use, or a rule I hadn't written where it would read it. Chapter 30 has an example from the night I wrote this.
+<!-- p: 14-12 | agreed 2026-12-07 -->
+The same goes when the AI is the one I want to blame. Often, when it's taken the long way round, the cause has been on my side: a tool I hadn't told it to use, or a rule I hadn't written where it would read it. Chapter 30 has an example, from the same night I wrote this chapter.
 <!-- src: Ant, 29 Nov 02:33 ("This stuff isn't because my AI is dumb, it's because I've yet to set up my skills, project instructions, governance etc to ensure it happens the most efficient way"); chapter 30, 30-18 (draft: the Blender MCP, 29 Nov) -->
 
 <!-- p: 14-14 | draft -->
