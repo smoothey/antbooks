@@ -32,7 +32,7 @@ That's also why every script that changes something live goes on a list. Each on
 The second habit nobody writes down is about time. I often merge a change from my phone in the middle of a conversation with a chat. The chat doesn't know. It still remembers the pull request as open from twenty minutes ago, so it carries on and adds more work to it. But the branch has gone, and the extra work quietly lands somewhere that never reaches the live site. Of ninety-seven pull requests I merged in a row, three had work added after they'd been merged. One had more work sent to it fifty-eight seconds after I merged it.
 <!-- src: pushing-to-merged-branches note (Ant, 25 Nov 19:32; "Of the last 97 merged pull requests, three branches had new commits after their merge"; wall-pods-merged-land: #1327 merged 25 Nov 15:34, "pushed to it 58 seconds later"; "the push quietly makes it again, with no pull request. The work sits there and never reaches main"). jimmy#1327: https://github.com/smoothey/jimmy/pull/1327 -->
 
-<!-- p: 18-05 | draft 2026-11-27 -->
+<!-- p: 18-05 | agreed 2026-12-07 -->
 That's a habit any developer on a team has: check whether something has changed before you build on it. The AI's picture of the world goes stale inside a single conversation, and nothing tells it so. And it gets worse the better the method works. The faster I move, the more often I'm ahead of the chat.
 <!-- src: pushing-to-merged-branches note ("The AI's picture of the world goes stale inside one conversation ... nothing tells it things changed"; "The person moving faster than the AI expects ... is exactly what working this way encourages, so the failure grows with success"); chapter 11, 11-06 (draft: pull before you build) -->
 
