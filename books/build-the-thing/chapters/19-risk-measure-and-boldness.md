@@ -13,7 +13,7 @@ I should say something about myself before this chapter goes any further. I have
 In my working life, risk has always been part of the job. As consultants, we're often chosen precisely because our appetite for risk differs from our client's. It can be different in either direction. A gung-ho client needs measure. An over-cautious one benefits from boldness. Part of being good at the job is reading which one is in front of you.
 <!-- src: parked note (Ant: "As consultants we are often chosen to have a different (in either direction) risk profile to the people commissioning us"; "A gung ho client, needs measure, an overcautious one benefits from boldness"). The last sentence is the drafter's: agreed by Ant, 7 Dec -->
 
-<!-- p: 19-03 | draft 2026-11-27 -->
+<!-- p: 19-03 | agreed 2026-12-07 -->
 Most of the time, though, a client is handing you their risk. That's what they're paying for. We learn from what goes wrong, even if we sometimes get hauled over the coals for it. The good consultants can turn that round, and help the client see the value of learning from it together.
 <!-- src: parked note (Ant: "But most commonly clients are outsourcing risk, but as consultants we learn (even if we are hauled over the coals sometimes) from what goes wrong, but good consultants can navigate that and make the client see the value of the joint learning") -->
 
