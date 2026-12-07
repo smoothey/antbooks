@@ -52,6 +52,6 @@ Then I handed it over. I emailed our cloud support team, then rang them and talk
 The same goes when the AI is the one I want to blame. Often, when it's taken the long way round, the cause has been on my side: a tool I hadn't told it to use, or a rule I hadn't written where it would read it. Chapter 30 has an example, from the same night I wrote this chapter.
 <!-- src: Ant, 29 Nov 02:33 ("This stuff isn't because my AI is dumb, it's because I've yet to set up my skills, project instructions, governance etc to ensure it happens the most efficient way"); chapter 30, 30-18 (draft: the Blender MCP, 29 Nov) -->
 
-<!-- p: 14-13 | draft -->
+<!-- p: 14-13 | agreed 2026-12-07 -->
 If you believe your own bullshit, and you're not prepared to challenge your own assumptions, what you build with AI will suffer from the echo chamber of your ego. The AI will agree with you. Make sure you don't always agree with yourself.
 <!-- src: Ant, 29 Nov 02:33 ("If you believe your own bullshit and are not prepared to challenge your own assumptions, what you build with AI will suffer from the echo chamber of your ego"); last two sentences the drafter's, linking back to ch 13 -->
