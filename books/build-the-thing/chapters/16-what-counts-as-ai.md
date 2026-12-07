@@ -59,8 +59,8 @@ Now say I ask an AI to help choose that setting. It tries a few values on some t
 <!-- src: Ant, 29 Nov 21:27 ("if you later use AI to help you tune the default parameters and then use the updated algorithm to edit a picture - is that picture editted by AI?") -->
 
 <!-- p: 16-08 | draft -->
-You can argue it either way. No: every step that touched the photo was a rule a person wrote, and the AI never saw the picture. Yes: a choice that shaped the result came from an AI. Which answer feels right depends on what you're worried about. If it's who made it, the person did. If it's whether a machine shaped what you see, one did, a little.
-<!-- src: drafter's framing of Ant's question; Ant to add his own answer (q below) -->
+You can argue it either way. No: every step that touched the photo was a rule a person wrote, and the AI never saw the picture. Yes: a choice that shaped the result came from an AI. Which answer feels right depends on what you're worried about. If it's who made it, the person did. If it's whether a machine shaped what you see, one did, a little. My own answer is no. I used AI to improve my tool, not to make the picture.
+<!-- src: drafter's framing of Ant's question; Ant's answer, 7 Dec 16:08 ("I'd argue it isn't, you've used AI to improve your tooling, not to make the output") -->
 
 <!-- p: 16-20 | draft -->
 The people who label news photos have had to answer my question for real. Photos can carry a standard tag saying how they were made. One tag covers a change made by ordinary maths, such as sharpening or reducing noise, that doesn't change what the picture shows. Another covers a photo a phone builds by merging several shots, the way night mode does. Only a third tag says generative AI made it. By those rules, my blurred photo was enhanced by an algorithm, not made by AI.
