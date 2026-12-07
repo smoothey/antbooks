@@ -40,7 +40,7 @@ Then came the part nobody had told us. The client had had an outage, switched ov
 Because the scripts had been built for exactly that one problem, I had evidence, not a hunch. So I could go to the client and say it flatly: something has changed, and it isn't our service. What changed around the time this started?
 <!-- src: Ant, 29 Nov 02:19 ("by being able to approach and evidence with the scripts AI had built -specific to this exactly one problem, I was able to approach the customer and flatly say - something must have changed and it wasn't the PKI conflict - what changes have occured in the timeframe of this issue"); "PKI conflict" read as "our service": confirmed by Ant, 7 Dec -->
 
-<!-- p: 14-10 | draft -->
+<!-- p: 14-10 | agreed 2026-12-07 -->
 The AI did more than gather the evidence. It turned raw network logs, which almost nobody can read, into diagrams and plain explanations. It helped me draft the emails, and it suggested checks the network specialists could run to test what we thought was happening. Without it, I'd have spent weeks going back and forth, gathering the evidence and writing the scripts by hand.
 <!-- src: Ant, 29 Nov 02:09 ("taken information that a human would struggle to understand (raw network logs) and using AI to generate diagrams and content to explain it directly. We cut through weeks of two and fro"); 02:19 (drafted emails, explainers, suggested avenues for the network SMEs; "this could have taken weeks mainly in two and from and me having to manually gather evidence to support my case, or making scripts by hand") -->
 
