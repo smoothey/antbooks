@@ -93,7 +93,7 @@ Which brings me back to chapter 14. Hallucinations don't care where they come fr
 The best test I've found comes from the people who write the rules. The EU and the OECD, a group of mostly wealthy countries, define an AI system in much the same way: one that works out, from what it's given, how to produce its output. Not whether it's clever. Not what it's called. Did it work out its own rules, or did a person write them? That's a better question than "is it AI?", and it's one you can actually answer.
 <!-- src: EU AI Act, Regulation (EU) 2024/1689, Article 3(1): a system that "infers, from the input it receives, how to generate outputs" (wording read at artificialintelligenceact.eu; cite EUR-Lex before print); OECD.AI, 29 Nov 2023 (revised definition; aims to "foster broad alignment") -->
 
-<!-- p: 16-10 | draft -->
-So when someone says "AI", it's worth asking which kind. The answer tells you what to expect. Hand-written rules do exactly what they were told, no more. Machine learning is as good as its examples. A genetic algorithm can find answers nobody designed. And a language model sounds just as sure when it's wrong as when it's right, which is where the next chapter starts.
+<!-- p: 16-10 | agreed 2026-12-07 -->
+So when someone says "AI", it's worth asking which kind. The answer tells you what to expect. Hand-written rules do exactly what they were told, no more. Machine learning is as good as its examples. A genetic algorithm can find answers nobody designed. And a language model sounds just as sure when it's wrong as when it's right, and it sounds human while it does it. That's where the next chapter starts.
 <!-- src: summary of 16-02 to 16-05; ch 15 (confidently wrong) and ch 17 (draft) -->
-<!-- q: SB-6 16: Ant to expand after this draft ("I'll expand after we generated some content for those chapters - I have a lot to say myself", 29 Nov 21:30). In particular: his own answer to the blur question; anything he's built that uses machine learning or a genetic algorithm (the photo masks? Snappier?) -->
+<!-- SB-6 16 closed 7 Dec: Ant answered the blur question (16-08); chose not to add his own ML/GA builds for now -->
