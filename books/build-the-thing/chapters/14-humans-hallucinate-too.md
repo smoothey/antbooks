@@ -10,10 +10,10 @@ Chapter 13 was about the AI agreeing with you too easily. This chapter is the ot
 When something breaks, the first question I ask isn't whose fault it is. It's whether it was mine. Check your own work before you blame someone else's. That goes for people, and it goes for the AI. When an answer comes back wrong, I ask whether the AI got it wrong, or whether I asked the wrong question, or didn't give it enough to go on.
 <!-- src: Ant, 29 Nov 02:06 ("check your own work before you blame someone elses - it applies to AI too. Is it the AI's mistake or is it yours. Also in Human to Human interaction") -->
 
-<!-- p: 14-03 | draft -->
+<!-- p: 14-03 | agreed 2026-12-07 -->
 It isn't a habit I picked up from AI. I've worked this way for as long as I can remember, and it comes down to two things. I always want to understand. And I try not to be wrong, knowing full well that sometimes I will be. Being able to take that, and carry on, is a skill in its own right.
 <!-- src: Ant, 29 Nov 02:06 ("this has always been my approach even before AI came along, fundamentally it is a combination of a) I always want to understand. b) I try not to be wrong (though it is inevitable and being resilient to that is a skill in itself)") -->
-<!-- q: SB-6 14 a to c: an example of not moving on until you understood; what you check before telling someone they're wrong; a time you were sure and wrong, and how you bounced back. The answers deepen this paragraph and may add one after it -->
+<!-- SB-6 14 a to c dropped by Ant, 7 Dec: paragraph stands as is -->
 
 <!-- p: 14-04 | draft -->
 What AI has changed is the cost of checking. It used to take time, so it was tempting to skip it. Now, with an AI and permission to use it, checking my own work is close to free. There's no longer a good excuse not to.
