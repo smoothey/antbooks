@@ -2,7 +2,7 @@
 
 <!-- Drafted 29 Nov 2026 from Ant's notes of 29 Nov (02:06 to 02:33). Store: notes/interviews/build-the-thing/2026-11-29-check-your-own-work.md and 2026-11-29-right-tools-and-automation-first.md. The client story is anonymised: no client, colleague or employer names, no addresses. Interview questions a to d are on SB-6; their answers will deepen 14-03 and may add a paragraph after it. -->
 
-<!-- p: 14-01 | draft -->
+<!-- p: 14-01 | agreed 2026-12-07 -->
 Chapter 13 was about the AI agreeing with you too easily. This chapter is the other half of that. You can be just as wrong, and you're harder to catch, because you believe yourself. My rule of thumb is blunt: other people's bullshit is dangerous, but believing your own is deadly. This is where that comes from.
 <!-- src: Ant, 23 Nov ("other peoples bullshit is dangerous, believing your own is deadly"); Ant, 28 Nov ("bullshit" can go in, the line to be expanded on); Ant, 29 Nov 02:19 (chapter idea: "Don't believe your own bullshit - humans can hallicinate too!"). Overlap: the closing chapter's c-05 also uses the rule; keep it in full here and let c-05 point back -->
 
