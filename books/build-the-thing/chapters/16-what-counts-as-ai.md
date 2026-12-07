@@ -18,8 +18,8 @@ Since then, the word has kept moving. The computer scientist Larry Tesler put it
 The oldest member is a set of rules written by hand. Someone decides exactly what the program should do in each case, and it does that, every time. A chess program that searches through moves, or an old spam filter that bins anything with certain words in the subject: plenty of what was once called AI worked like this. Nothing is learnt. If the rules are wrong, the program is wrong the same way forever.
 <!-- src: general knowledge (rule-based systems); fact-check at SB-17 -->
 
-<!-- p: 16-14 | draft -->
-The law now agrees that this kind doesn't count. The European Commission's guidance on the EU's AI law says systems that only follow rules written by people aren't AI. One of its examples of something that falls outside is a chess program that searches through moves. So are spreadsheets and database filters.
+<!-- p: 16-14 | agreed 2026-12-07 -->
+Europe's regulators now agree that this kind doesn't count. The European Commission's guidance on the EU's AI law says systems that only follow rules written by people aren't AI. Its examples of things that fall outside include a chess program that searches through moves, spreadsheets and database filters.
 <!-- src: European Commission, Guidelines on the definition of an AI system, C(2025) 5053 final, 29 Jul 2025 (ai-act-service-desk.ec.europa.eu, PDF): not binding; excludes "systems that are based on the rules defined solely by natural persons"; a "chess program using a minimax algorithm" is named as outside; basic data processing (spreadsheets, database filters) excluded -->
 
 <!-- p: 16-03 | draft -->
