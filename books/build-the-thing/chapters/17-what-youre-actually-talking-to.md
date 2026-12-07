@@ -60,9 +60,9 @@ So when do I just talk to it, and when do I change how I ask? My rule has two ha
 The second half is about who's listening. I talk normally to the main assistant I work with every day. When it's another AI, or a tool, the ask gets short and literal. Chapter 20 tells how the image tool refused long, careful prompts, and did what it was asked with one line. That isn't rudeness. It's speaking the language the listener actually understands.
 <!-- src: Ant, 27 Nov 18:11 (picked "Talk normally to the main assistant; tailor short and literal when it's another AI or a tool", Claude's wording chosen by Ant); chapter 20, 20-08 (draft: Gemini refused long prompts; one-liners went through). "That isn't rudeness" is the drafter's -->
 
-<!-- p: 17-10 | draft 2026-11-27 -->
+<!-- p: 17-10 | agreed 2026-12-07 -->
 The best tailoring I've done is telling the AI what good looks like, in a form it can check. In chapter 12, version one of 3D Jimmy ticked every box I'd asked for and still looked wrong. The fix was a test anyone could apply: in a still, could you take him for the drawing at a glance? Once that test was written down, the AI had something to aim at that wasn't my mood.
-<!-- src: chapter 12, 12-04 and 12-05 (draft: the test; the goal as first phrased). "that wasn't my mood" is the drafter's: Ant to agree -->
+<!-- src: chapter 12, 12-04 and 12-05 (draft: the test; the goal as first phrased). "that wasn't my mood" is the drafter's: agreed by Ant, 7 Dec -->
 
 <!-- p: 17-11 | draft 2026-11-27 -->
 [A moment you treated the AI like a person and it cost you, in your words.]
