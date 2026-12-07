@@ -8,6 +8,15 @@ Plain meanings of the technical words in the book, one or two lines each. Add a 
 
 **Context**: everything an AI can see when it answers: your message, the conversation so far, and any files, notes or instructions it has been given. It starts empty in each new chat, and it has a limit, so older details drop out of a long piece of work. (Chapter 4.)
 
+**Context ceiling**: my name for the point, well before the context window is full, where things start to slip: early instructions get less weight and settled details get buried. (Chapter 17.)
+<!-- added 7 Dec 2026 on Ant's word, from the chapter 17 polish -->
+
+**Context window**: how much an AI can hold in mind at once in a single conversation: your messages, its replies and anything it has read. Big, but not endless. (Chapter 17.)
+<!-- added 7 Dec 2026 on Ant's word, from the chapter 17 polish -->
+
+**Deploy**: put a new version of something live, where people use it. (Chapters 17 and 18.)
+<!-- added 7 Dec 2026 on Ant's word, from the chapter 17 polish -->
+
 **Hallucinate**: when an AI makes something up and states it as fact, sounding just as sure as when it's right. People do it too. (Chapters 14 and 16.)
 <!-- added 7 Dec 2026 on Ant's word, from the chapter 14 polish -->
 
@@ -24,6 +33,9 @@ Plain meanings of the technical words in the book, one or two lines each. Add a 
 **Pull request**: a proposed change to a project's code, waiting for someone to look at it and accept it. Accepting it is called merging. (Chapter 5.)
 
 **Ring**: how private a part of the store is. Ring 0 is me alone; ring 1 is me and people I name; ring 2 is a project's people; ring 3 is the public. The store checks the ring on every request, whatever the AI has been told. (Chapters 4 and 8.)
+
+**Sentience**: whether there is anything it feels like to be something. For AI, nobody knows for certain. (Chapter 17.)
+<!-- added 7 Dec 2026 on Ant's word, from the chapter 17 polish -->
 
 **User story**: one line, in a user's own words, saying what they want and why: "I want to..., so that...". Usually written before the work; on Charlie's site we wrote them afterwards, as a check. (Chapter 11.)
 <!-- draft 2026-11-25: added with chapter 11 -->
