@@ -32,8 +32,8 @@ Before pointing anywhere else, we checked our own work. With me steering, the AI
 The recording told the story. Our servers answered everything they received, within milliseconds. Every sign-in stopped at the same step: the moment the device sends its certificate. That message was too big to travel in one piece, and the pieces never arrived. Not one. Our servers weren't dropping it. Something on the way was.
 <!-- src: store note (capture: every attempt stops before the client's certificate packet, about 1,936 bytes, needing fragmentation; zero fragments in the capture; the server answers everything it receives within milliseconds) -->
 
-<!-- p: 14-08 | draft -->
-Then came the part nobody had told us. The client had had an outage, switched over to a backup connection, and was still running on it. Nobody had passed that on: not to me, not to our support team, not to the network specialists who looked after them. Just like an AI without the right context, all of us were troubleshooting with one hand tied behind our backs. It's chapter 4's question again: is it stupid, or has nobody given it the right context?
+<!-- p: 14-08 | agreed 2026-12-07 -->
+Then came the part nobody had told us. The client had had an outage, switched over to a backup connection, and was still running on it. Nobody had passed that on: not to me, not to our support team, not to the network specialists who looked after them. Just like an AI without the right context, all of us were troubleshooting with one hand tied behind our backs. It's chapter 4's question again, turned round: were we being stupid, or had nobody given us the right context?
 <!-- src: Ant, 29 Nov 02:19 ("they'd failed over to a backup connection after an outage and were still running on it - this context hadn't been provided to me, nor our Cloud Support Team, nor our Networking SMEs that supported the client. Just like AI it severely hampered our ability to effectively troubleshoot"); chapter 4, 04-01 (agreed) -->
 
 <!-- p: 14-09 | draft -->
