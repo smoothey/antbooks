@@ -1,7 +1,7 @@
 # Chapter 11: Best practice by accident
 
-<!-- p: 11-01 | draft 2026-11-25 -->
-A few weeks in, I looked at what Jimmy had become and recognised it. There was a backlog with codes, sizes and due dates. There were sprints. There were pull requests, reviews and a list of things that always wait for me. There was a daily report, a log of what went wrong, and a record of every decision and why we made it. It looked a lot like Azure DevOps, the tool the formal team in chapter 1 had run its work in. Only better, more targeted and more usable. None of that was the plan.
+<!-- p: 11-01 | agreed 2026-12-07 -->
+A few weeks in, I looked at what Jimmy had become and recognised it. There was a backlog with codes, sizes and due dates. There were sprints. There were pull requests, reviews and a list of things that always wait for me. There was a daily report, a log of what went wrong, and a record of every decision and why we made it. It looked a lot like Azure DevOps, the tool the formal team in chapter 1 ran its work in. Only better, more targeted and more usable. None of that was the plan.
 <!-- src: interview 2, follow-up 23:09 ("Jimmy resembles Azure DevOps, but better, more targeted and more usable. That was never an aim"); r2jimmy decisions backlog-dates (21 Oct), sizing-night-share (20 Oct), sprint-2026-10-20 and later sprint decisions; smoothey/jimmy governance/loops/merging.md (hold list); chapter 1 (agreed: the team run "very formally in Azure DevOps") -->
 
 <!-- p: 11-02 | draft 2026-11-27 -->
