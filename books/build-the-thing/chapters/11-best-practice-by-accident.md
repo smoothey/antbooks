@@ -44,9 +44,9 @@ Written that way, a user story stops being a plan and becomes a check. It asks a
 Arriving at a practice this way has one real advantage. You know why it exists, because you felt the pain it removes before you had it. Nobody had to persuade me that a run should check an item just before it builds it. I'd seen a night's work thrown away because the same thing had been built twice. It's the difference between being told a stove is hot and having touched it. You don't forget, and you don't follow the rule for its own sake.
 <!-- src: drafter's synthesis; notes/interviews/build-the-thing/2026-11-27-sb6-answers.md (11-10: keep this example; Ant saw it happen); the 25 Oct report (helper branches dropped, about 45 minutes lost). "a night's work" kept by Ant (7 Dec), though the report shows about 45 minutes of helper time -->
 
-<!-- p: 11-11 | draft 2026-11-25 -->
+<!-- p: 11-11 | agreed 2026-12-07 -->
 It has a cost too. Some wheels get reinvented. A few times we've built something by hand and found out later that it was a solved problem with a well-known shape. Now, when the same kind of trouble turns up twice, I ask what IT calls it, and read how other people solved it. Not to adopt their whole method. Just to borrow the part that fits.
-<!-- src: drafter's reading; Ant to confirm the "ask what IT calls it" habit is his -->
+<!-- src: drafter's reading; Ant confirmed the "ask what IT calls it" habit is his (7 Dec) -->
 <!-- q: SB-6 11-11: do you now look up the formal name when a problem repeats? An example would help (a wheel you reinvented, then found had a name) -->
 
 <!-- p: 11-12 | draft 2026-11-25 -->
