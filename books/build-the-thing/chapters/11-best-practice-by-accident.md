@@ -16,7 +16,7 @@ One piece didn't arrive by accident. In my day job I'm an architect, and archite
 That isn't how it's normally done. The textbook way is to pick a method first, set it up, and then do the work inside it. The team in chapter 1 did exactly that, and moved slowly. I've come to think the order matters more than the method. As I put it to Jimmy one evening: "I think we'd be slower if we started with them, but layering them on as we see the need is really keeping momentum."
 <!-- src: interview 2, follow-up 23:09 (quote, lightly tidied in the store note; wording agreed by Ant with the paragraph, 7 Dec); chapter 1 (agreed: tiny tasks, slow pace). Keep this telling of the team short: brief says ch 1, intro, ch 3 and ch 11 each tell it differently -->
 
-<!-- p: 11-04 | draft 2026-11-25 -->
+<!-- p: 11-04 | agreed 2026-12-07 -->
 It isn't new for me, either. Earlier chapters have already shown it three times. In chapter 1 I built an audit tool that listed everything we ran, before I'd heard of a configuration management database. In chapter 3 I built a stopgap for a crash and pushed for the real fix, which IT calls problem management. And in chapter 8 the brokers ended up as separation of duties, which I didn't set out to copy. Each time I solved the problem in front of me, and found the textbook name afterwards.
 <!-- src: chapter 1, 01 audit tool paragraph (agreed: "before I'd even heard of ITIL or a configuration management database"); chapter 3, 03-05b and 03-05c (agreed: the Jade stopgap); chapter 8, 08-12 (agreed: "In IT this is called separation of duties. I didn't set out to copy it."); briefs.md ch 11 (refer back, don't retell) -->
 
