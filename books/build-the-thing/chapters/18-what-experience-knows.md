@@ -48,7 +48,7 @@ And the fourth, in chapter 15, was a security key. My instinct was right, to kee
 That last one cuts the other way, and it matters. There, the AI knew the habit and I didn't. Habits aren't a human thing or an AI thing. They're whatever the person, or the model, has been bitten by before. So the useful question isn't who's more experienced. It's which habits are missing from this particular piece of work, and who's going to notice.
 <!-- src: drafter's synthesis from 18-02 to 18-07. Agreed by Ant, 7 Dec -->
 
-<!-- p: 18-11 | draft 2026-11-28 -->
+<!-- p: 18-11 | agreed 2026-12-07 -->
 Habits come from somewhere, and mostly they come from getting it wrong. I think it's perfectly good to explore all the wrong ways of doing something, because that's how you truly understand the right way. When we call someone experienced, that's what we're valuing. Not that they've never made the mistakes, but that they've already made most of them, and remember.
 <!-- src: Ant, 27 Nov 23:55 (store notes/plans/build-the-thing/2026-11-27-theme-learning-from-failure.md): "it is perfectly good to explore all the wrong ways of doing something to truly understand the right way. For me it's literally what we are valuing when we say someone is 'experienced'". New 28 Nov, placed after 18-08 ("whatever the person, or the model, has been bitten by before"). "and remember" is the drafter's -->
 
