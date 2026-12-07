@@ -6,7 +6,7 @@
 Most of this book uses one kind of AI. But the word covers a whole family, and most of the family has nothing to do with chatbots. Before the next chapter looks at what you're actually talking to in a chat, it's worth a step back to see the rest of it.
 <!-- src: Ant, 29 Nov 21:27 ("A discussion about what is AI (LLMs, machine learning, genetic algorithms are overdue some attention)"); ch 17 (draft) -->
 
-<!-- p: 16-12 | draft -->
+<!-- p: 16-12 | agreed 2026-12-07 -->
 The name is younger than you might think. In the summer of 1955, four researchers wrote a proposal for a two-month study at Dartmouth College the following year, and it's where the phrase "artificial intelligence" first appears. Their bet was that every part of learning, or anything else we call intelligence, could be described precisely enough for a machine to copy it. Seventy years on, we're still finding out how right they were.
 <!-- src: McCarthy, Minsky, Rochester and Shannon, "A Proposal for the Dartmouth Summer Research Project on Artificial Intelligence", 31 Aug 1955 (jmc.stanford.edu/articles/dartmouth/dartmouth.pdf): "every aspect of learning or any other feature of intelligence" can in principle be described so a machine can simulate it; Dartmouth, home.dartmouth.edu/about/artificial-intelligence-ai-coined-dartmouth (term coined at Dartmouth). Who coined it isn't confirmed from McCarthy's own words, so the paragraph doesn't say. Researcher brief 29 Nov -->
 
