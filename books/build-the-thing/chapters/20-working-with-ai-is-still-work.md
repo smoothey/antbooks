@@ -38,10 +38,10 @@ Using one AI to drive another is one of the most useful habits I've picked up. C
 But each AI has its own habits, and the one doing the driving has to learn them. On the day we started version nine, Gemini couldn't open Jimmy's pictures when they were linked from a folder, so it drew a generic cat instead. Uploaded directly, it kept his face. Long, careful prompts were refused. One-line prompts went straight through, and small changes asked as "the same picture, but" worked best. None of that was in any instructions. It was found the way everything in this chapter is found: try it, look, change it.
 <!-- src: claude/jimmy-9.md section 8, "First test" ("References must be uploaded, not added from Drive. From Drive, Gemini said it couldn't open them and drew a generic 3D black cat. Uploaded directly, it kept his face and style"; "Long prompts get refused ... Short ones go through") and "Build chosen" ("a long, careful prompt errored; a one-line prompt worked. Small fixes ('same picture, but…') work well") -->
 
-<!-- p: 20-09 | draft 2026-11-27 -->
+<!-- p: 20-09 | agreed 2026-12-07 -->
 Experiments change decisions, too, and that's meant to happen. My architecture decision records, the notes from chapter 11 of what we decided and why, get revised more often than they would in a traditional project. I think that's right. A decision is only as good as what you knew when you made it. When new information turns up, the correct thing to do is to challenge the old decision, not to defend it.
 <!-- src: theme note 2026-11-27-theme-adrs-revised.md (Ant, 15:16: "My ADRs get revised more often than they would with a traditional approach, but I'd argue it is the correct thing to challenge previous decisions especially in light of new information"); chapter 11, 11-14 (draft: ADRs) -->
-<!-- q: SB-6 20-09: one real example of a decision reopened by new information would help here (ADR 0018 started the thought, but you didn't think it a good example). Or leave it general -->
+<!-- kept general, no example (Ant, 7 Dec) -->
 
 <!-- p: 20-10 | draft 2026-11-27 -->
 That raises a fair worry. If every decision can be reopened, how is it different from changing your mind every week? My rule of thumb is this. Respect the original intent of a decision. In some cases the intent can't change at all. But the detail is always fair game. The goal for Jimmy in 3D hasn't moved since the first evening: a Jimmy you'd take for the drawing at a glance, who can do everything the flat one can. The route to it has changed many times.
