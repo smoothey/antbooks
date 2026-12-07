@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="no"?>
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
   "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="600.709687pt" height="391.392pt" viewBox="0 0 600.709687 391.392" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="628.2pt" height="391.392pt" viewBox="0 0 628.2 391.392" xmlns="http://www.w3.org/2000/svg" version="1.1">
  <metadata>
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-07T12:15:07.918979</dc:date>
+    <dc:date>2026-12-07T12:15:22.829093</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -22,8 +22,8 @@
  <g id="figure_1">
   <g id="patch_1">
    <path d="M 0 391.392 
-L 600.709687 391.392 
-L 600.709687 0 
+L 628.2 391.392 
+L 628.2 0 
 L 0 0 
 z
 " style="fill: #ffffff"/>
@@ -31,133 +31,133 @@ z
   <g id="axes_1">
    <g id="patch_2">
     <path d="M 7.2 53.094678 
-L 565.2 53.094678 
-L 565.2 26.869148 
+L 621 53.094678 
+L 621 26.869148 
 L 7.2 26.869148 
 z
-" clip-path="url(#pf66bbdf56f)" style="fill: #efefef"/>
+" clip-path="url(#pbb5527e4b3)" style="fill: #efefef"/>
    </g>
    <g id="line2d_1">
     <path d="M 7.2 89.154783 
-L 565.2 89.154783 
-" clip-path="url(#pf66bbdf56f)" style="fill: none; stroke: #bdbdbd; stroke-width: 0.8; stroke-linecap: square"/>
+L 621 89.154783 
+" clip-path="url(#pbb5527e4b3)" style="fill: none; stroke: #bdbdbd; stroke-width: 0.8; stroke-linecap: square"/>
    </g>
    <g id="line2d_2">
     <path d="M 7.2 121.936696 
-L 565.2 121.936696 
-" clip-path="url(#pf66bbdf56f)" style="fill: none; stroke: #bdbdbd; stroke-width: 0.8; stroke-linecap: square"/>
+L 621 121.936696 
+" clip-path="url(#pbb5527e4b3)" style="fill: none; stroke: #bdbdbd; stroke-width: 0.8; stroke-linecap: square"/>
    </g>
    <g id="line2d_3">
     <path d="M 7.2 154.718609 
-L 565.2 154.718609 
-" clip-path="url(#pf66bbdf56f)" style="fill: none; stroke: #bdbdbd; stroke-width: 0.8; stroke-linecap: square"/>
+L 621 154.718609 
+" clip-path="url(#pbb5527e4b3)" style="fill: none; stroke: #bdbdbd; stroke-width: 0.8; stroke-linecap: square"/>
    </g>
    <g id="line2d_4">
     <path d="M 7.2 187.500522 
-L 565.2 187.500522 
-" clip-path="url(#pf66bbdf56f)" style="fill: none; stroke: #bdbdbd; stroke-width: 0.8; stroke-linecap: square"/>
+L 621 187.500522 
+" clip-path="url(#pbb5527e4b3)" style="fill: none; stroke: #bdbdbd; stroke-width: 0.8; stroke-linecap: square"/>
    </g>
    <g id="line2d_5">
     <path d="M 7.2 220.282435 
-L 565.2 220.282435 
-" clip-path="url(#pf66bbdf56f)" style="fill: none; stroke: #bdbdbd; stroke-width: 0.8; stroke-linecap: square"/>
+L 621 220.282435 
+" clip-path="url(#pbb5527e4b3)" style="fill: none; stroke: #bdbdbd; stroke-width: 0.8; stroke-linecap: square"/>
    </g>
    <g id="line2d_6">
     <path d="M 7.2 253.064348 
-L 565.2 253.064348 
-" clip-path="url(#pf66bbdf56f)" style="fill: none; stroke: #bdbdbd; stroke-width: 0.8; stroke-linecap: square"/>
+L 621 253.064348 
+" clip-path="url(#pbb5527e4b3)" style="fill: none; stroke: #bdbdbd; stroke-width: 0.8; stroke-linecap: square"/>
    </g>
    <g id="line2d_7">
     <path d="M 7.2 285.846261 
-L 565.2 285.846261 
-" clip-path="url(#pf66bbdf56f)" style="fill: none; stroke: #bdbdbd; stroke-width: 0.8; stroke-linecap: square"/>
+L 621 285.846261 
+" clip-path="url(#pbb5527e4b3)" style="fill: none; stroke: #bdbdbd; stroke-width: 0.8; stroke-linecap: square"/>
    </g>
    <g id="line2d_8">
     <path d="M 7.2 318.628174 
-L 565.2 318.628174 
-" clip-path="url(#pf66bbdf56f)" style="fill: none; stroke: #bdbdbd; stroke-width: 0.8; stroke-linecap: square"/>
+L 621 318.628174 
+" clip-path="url(#pbb5527e4b3)" style="fill: none; stroke: #bdbdbd; stroke-width: 0.8; stroke-linecap: square"/>
    </g>
    <g id="line2d_9">
     <path d="M 7.2 351.410087 
-L 565.2 351.410087 
-" clip-path="url(#pf66bbdf56f)" style="fill: none; stroke: #bdbdbd; stroke-width: 0.8; stroke-linecap: square"/>
+L 621 351.410087 
+" clip-path="url(#pbb5527e4b3)" style="fill: none; stroke: #bdbdbd; stroke-width: 0.8; stroke-linecap: square"/>
    </g>
    <g id="line2d_10">
     <path d="M 7.2 384.192 
-L 565.2 384.192 
-" clip-path="url(#pf66bbdf56f)" style="fill: none; stroke: #bdbdbd; stroke-width: 0.8; stroke-linecap: square"/>
+L 621 384.192 
+" clip-path="url(#pbb5527e4b3)" style="fill: none; stroke: #bdbdbd; stroke-width: 0.8; stroke-linecap: square"/>
    </g>
    <g id="text_1">
     <text style="font-weight: 700; font-size: 11.5px; font-family: 'Inter'; text-anchor: start; fill: #1e1e1e" x="15.57" y="44.165263" transform="rotate(-0 15.57 44.165263)">What I did</text>
    </g>
    <g id="text_2">
-    <text style="font-weight: 700; font-size: 11.5px; font-family: 'Inter'; text-anchor: start; fill: #1e1e1e" x="336.42" y="44.165263" transform="rotate(-0 336.42 44.165263)">What it's called</text>
+    <text style="font-weight: 700; font-size: 11.5px; font-family: 'Inter'; text-anchor: start; fill: #1e1e1e" x="325.26" y="44.165263" transform="rotate(-0 325.26 44.165263)">What it's called</text>
    </g>
    <g id="text_3">
     <text style="font-size: 11.5px; font-family: 'Inter'; text-anchor: start; fill: #1e1e1e" x="15.57" y="76.947176" transform="rotate(-0 15.57 76.947176)">An audit tool that listed everything we ran</text>
    </g>
    <g id="text_4">
-    <text style="font-size: 11.5px; font-family: 'Inter'; text-anchor: start; fill: #e07a1f" x="336.42" y="76.947176" transform="rotate(-0 336.42 76.947176)">A configuration management database (CMDB)</text>
+    <text style="font-size: 11.5px; font-family: 'Inter'; text-anchor: start; fill: #e07a1f" x="325.26" y="76.947176" transform="rotate(-0 325.26 76.947176)">A configuration management database (CMDB)</text>
    </g>
    <g id="text_5">
     <text style="font-size: 11.5px; font-family: 'Inter'; text-anchor: start; fill: #1e1e1e" x="15.57" y="109.729089" transform="rotate(-0 15.57 109.729089)">A stopgap, then a push for the real fix (the Jade crash)</text>
    </g>
    <g id="text_6">
-    <text style="font-size: 11.5px; font-family: 'Inter'; text-anchor: start; fill: #e07a1f" x="336.42" y="109.729089" transform="rotate(-0 336.42 109.729089)">Problem management</text>
+    <text style="font-size: 11.5px; font-family: 'Inter'; text-anchor: start; fill: #e07a1f" x="325.26" y="109.729089" transform="rotate(-0 325.26 109.729089)">Problem management</text>
    </g>
    <g id="text_7">
     <text style="font-size: 11.5px; font-family: 'Inter'; text-anchor: start; fill: #1e1e1e" x="15.57" y="142.511002" transform="rotate(-0 15.57 142.511002)">Two brokers, each able to do only its own job</text>
    </g>
    <g id="text_8">
-    <text style="font-size: 11.5px; font-family: 'Inter'; text-anchor: start; fill: #e07a1f" x="336.42" y="142.511002" transform="rotate(-0 336.42 142.511002)">Separation of duties</text>
+    <text style="font-size: 11.5px; font-family: 'Inter'; text-anchor: start; fill: #e07a1f" x="325.26" y="142.511002" transform="rotate(-0 325.26 142.511002)">Separation of duties</text>
    </g>
    <g id="text_9">
     <text style="font-size: 11.5px; font-family: 'Inter'; text-anchor: start; fill: #1e1e1e" x="15.57" y="175.292915" transform="rotate(-0 15.57 175.292915)">Checking what's live before changing anything</text>
    </g>
    <g id="text_10">
-    <text style="font-size: 11.5px; font-family: 'Inter'; text-anchor: start; fill: #e07a1f" x="336.42" y="175.292915" transform="rotate(-0 336.42 175.292915)">Pull before you push</text>
+    <text style="font-size: 11.5px; font-family: 'Inter'; text-anchor: start; fill: #e07a1f" x="325.26" y="175.292915" transform="rotate(-0 325.26 175.292915)">Pull before you push</text>
    </g>
    <g id="text_11">
     <text style="font-size: 11.5px; font-family: 'Inter'; text-anchor: start; fill: #1e1e1e" x="15.57" y="208.074828" transform="rotate(-0 15.57 208.074828)">Scripts split into a safe half and a cutover</text>
    </g>
    <g id="text_12">
-    <text style="font-size: 11.5px; font-family: 'Inter'; text-anchor: start; fill: #e07a1f" x="336.42" y="208.074828" transform="rotate(-0 336.42 208.074828)">A rollback plan</text>
+    <text style="font-size: 11.5px; font-family: 'Inter'; text-anchor: start; fill: #e07a1f" x="325.26" y="208.074828" transform="rotate(-0 325.26 208.074828)">A rollback plan</text>
    </g>
    <g id="text_13">
     <text style="font-size: 11.5px; font-family: 'Inter'; text-anchor: start; fill: #1e1e1e" x="15.57" y="240.856741" transform="rotate(-0 15.57 240.856741)">User stories written after the work was done</text>
    </g>
    <g id="text_14">
-    <text style="font-size: 11.5px; font-family: 'Inter'; text-anchor: start; fill: #e07a1f" x="336.42" y="240.856741" transform="rotate(-0 336.42 240.856741)">User stories (usually written first)</text>
+    <text style="font-size: 11.5px; font-family: 'Inter'; text-anchor: start; fill: #e07a1f" x="325.26" y="240.856741" transform="rotate(-0 325.26 240.856741)">User stories (usually written first)</text>
    </g>
    <g id="text_15">
     <text style="font-size: 11.5px; font-family: 'Inter'; text-anchor: start; fill: #1e1e1e" x="15.57" y="273.638654" transform="rotate(-0 15.57 273.638654)">No releases in the week before a reveal</text>
    </g>
    <g id="text_16">
-    <text style="font-size: 11.5px; font-family: 'Inter'; text-anchor: start; fill: #e07a1f" x="336.42" y="273.638654" transform="rotate(-0 336.42 273.638654)">A change freeze</text>
+    <text style="font-size: 11.5px; font-family: 'Inter'; text-anchor: start; fill: #e07a1f" x="325.26" y="273.638654" transform="rotate(-0 325.26 273.638654)">A change freeze</text>
    </g>
    <g id="text_17">
     <text style="font-size: 11.5px; font-family: 'Inter'; text-anchor: start; fill: #1e1e1e" x="15.57" y="306.420567" transform="rotate(-0 15.57 306.420567)">A one-page brief every morning</text>
    </g>
    <g id="text_18">
-    <text style="font-size: 11.5px; font-family: 'Inter'; text-anchor: start; fill: #e07a1f" x="336.42" y="306.420567" transform="rotate(-0 336.42 306.420567)">A daily stand-up</text>
+    <text style="font-size: 11.5px; font-family: 'Inter'; text-anchor: start; fill: #e07a1f" x="325.26" y="306.420567" transform="rotate(-0 325.26 306.420567)">A daily stand-up</text>
    </g>
    <g id="text_19">
     <text style="font-size: 11.5px; font-family: 'Inter'; text-anchor: start; fill: #1e1e1e" x="15.57" y="339.20248" transform="rotate(-0 15.57 339.20248)">Writing down what went wrong and what we changed</text>
    </g>
    <g id="text_20">
-    <text style="font-size: 11.5px; font-family: 'Inter'; text-anchor: start; fill: #e07a1f" x="336.42" y="339.20248" transform="rotate(-0 336.42 339.20248)">A retrospective</text>
+    <text style="font-size: 11.5px; font-family: 'Inter'; text-anchor: start; fill: #e07a1f" x="325.26" y="339.20248" transform="rotate(-0 325.26 339.20248)">A retrospective</text>
    </g>
    <g id="text_21">
     <text style="font-size: 11.5px; font-family: 'Inter'; text-anchor: start; fill: #1e1e1e" x="15.57" y="371.984393" transform="rotate(-0 15.57 371.984393)">Recording what we decided and why</text>
    </g>
    <g id="text_22">
-    <text style="font-size: 11.5px; font-family: 'Inter'; text-anchor: start; fill: #e07a1f" x="336.42" y="371.984393" transform="rotate(-0 336.42 371.984393)">Architecture decision records</text>
+    <text style="font-size: 11.5px; font-family: 'Inter'; text-anchor: start; fill: #e07a1f" x="325.26" y="371.984393" transform="rotate(-0 325.26 371.984393)">Architecture decision records</text>
    </g>
   </g>
  </g>
  <defs>
-  <clipPath id="pf66bbdf56f">
-   <rect x="7.2" y="7.2" width="558" height="376.992"/>
+  <clipPath id="pbb5527e4b3">
+   <rect x="7.2" y="7.2" width="613.8" height="376.992"/>
   </clipPath>
  </defs>
 </svg>

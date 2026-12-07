@@ -53,14 +53,14 @@ save(fig,'fig08-privacy-rings')
 
 # fig11 best practice by accident
 rows=[('What I did','What it\'s called'),('An audit tool that listed everything we ran','A configuration management database (CMDB)'),('A stopgap, then a push for the real fix (the Jade crash)','Problem management'),('Two brokers, each able to do only its own job','Separation of duties'),('Checking what\'s live before changing anything','Pull before you push'),('Scripts split into a safe half and a cutover','A rollback plan'),('User stories written after the work was done','User stories (usually written first)'),('No releases in the week before a reveal','A change freeze'),('A one-page brief every morning','A daily stand-up'),('Writing down what went wrong and what we changed','A retrospective'),('Recording what we decided and why','Architecture decision records')]
-fig,ax=plt.subplots(figsize=(10,6.8)); ax.set_xlim(0,10); ax.set_ylim(0,len(rows)+0.5); ax.axis('off')
+fig,ax=plt.subplots(figsize=(11,6.8)); ax.set_xlim(0,11); ax.set_ylim(0,len(rows)+0.5); ax.axis('off')
 for i,(a,b) in enumerate(rows):
     y=len(rows)-i-0.5
     bold=i==0
-    if i==0: ax.add_patch(FancyBboxPatch((0,y-0.4),10,0.8,boxstyle='square,pad=0',fc=FAINT,ec='none'))
+    if i==0: ax.add_patch(FancyBboxPatch((0,y-0.4),11,0.8,boxstyle='square,pad=0',fc=FAINT,ec='none'))
     ax.text(0.15,y,a,va='center',fontsize=11.5,fontweight='bold' if bold else 'normal',color=INK)
-    ax.text(5.9,y,b,va='center',fontsize=11.5,fontweight='bold' if bold else 'normal',color=ACC if not bold else INK)
-    if i>0: ax.plot([0,10],[y-0.5,y-0.5],color=LIGHT,lw=0.8)
+    ax.text(5.7,y,b,va='center',fontsize=11.5,fontweight='bold' if bold else 'normal',color=ACC if not bold else INK)
+    if i>0: ax.plot([0,11],[y-0.5,y-0.5],color=LIGHT,lw=0.8)
 save(fig,'fig11-best-practice-by-accident')
 
 # fig16 a production line
