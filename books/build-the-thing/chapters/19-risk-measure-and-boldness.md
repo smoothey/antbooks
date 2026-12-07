@@ -41,9 +41,9 @@ What I find most useful is this. Knowing I'm at times under-cautious, I don't ha
 And when something does go wrong, it gets written down. Chapter 10 showed why writing it down isn't enough on its own. But it's where the joint learning starts: the AI and I both know what happened, and the next run reads it before it begins.
 <!-- src: chapter 10 (draft: logging a lesson isn't learning it); parked note ("joint learning"); r2jimmy lesson records -->
 
-<!-- p: 19-09 | draft 2026-11-27 -->
+<!-- p: 19-09 | agreed 2026-12-07 -->
 Boldness can outlast the moment, too. Years ago, a former colleague was hesitating over a production change, and I told him to just go ahead. It was calculated and it was considered, but it was a push. He told me recently that the moment stuck with him. When he catches himself hesitating now, it comes to mind, and it helps him get on with it. I hadn't known that. A bold call isn't only about the change in front of you. It can shift how someone else weighs their next one.
-<!-- src: store notes/interviews/build-the-thing/2026-11-23-parked-risk-and-why-not.md (Ant, on a past production change he told Dan to just go ahead with: "It was calculated but also considered"; Dan's words: the "go ahead" moment stuck with him and comes to mind when he's hesitating; it helps with procrastination); Ant's pick, 27 Nov 18:29 ("Dan's go-ahead, ch 19"). Dan agreed to be in the book (27 Nov); this is his story about himself, and Dan has confirmed it (Ant, 27 Nov 18:40). No client or employer named. "Years ago" is the drafter's: check when it was -->
+<!-- src: store notes/interviews/build-the-thing/2026-11-23-parked-risk-and-why-not.md (Ant, on a past production change he told Dan to just go ahead with: "It was calculated but also considered"; Dan's words: the "go ahead" moment stuck with him and comes to mind when he's hesitating; it helps with procrastination); Ant's pick, 27 Nov 18:29 ("Dan's go-ahead, ch 19"). Dan agreed to be in the book (27 Nov); this is his story about himself, and Dan has confirmed it (Ant, 27 Nov 18:40). No client or employer named. "Years ago" kept (Ant, 7 Dec) -->
 
 <!-- p: 19-11 | draft 2026-11-27 -->
 [A time measure saved you, in your words.]
