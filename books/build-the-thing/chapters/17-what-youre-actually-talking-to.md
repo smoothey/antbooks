@@ -35,8 +35,8 @@ It has no feel for its own speed. Left to itself, it plans as though a team of p
 None of that makes it less useful. It means the person working with it has to fill the gaps a human colleague would fill without being asked. A colleague would say "hang on, has that been merged?" A colleague would know what day it is. The AI won't, unless you build that into how you work with it.
 <!-- src: drafter's synthesis from 17-05 and 17-06; ties to chapter 18 (draft: the habits nobody writes down). Agreed by Ant, 7 Dec -->
 
-<!-- p: 17-13 | draft 2026-12-02 -->
-There's a second limit, and it catches people out the other way. The AI can only hold so much at once. That space is called its context window, and it's big, but it isn't endless. Well before it's full, things start to slip. An instruction from early in the session gets less weight. A detail you settled an hour ago gets buried under everything since. I call it the context ceiling.
+<!-- p: 17-13 | agreed 2026-12-07 -->
+There's a limit at the other end too. It forgets everything between conversations, but within one, it can only hold so much at once. That space is called its context window, and it's big, but it isn't endless. Well before it's full, things start to slip. An instruction from early in the session gets less weight. A detail you settled an hour ago gets buried under everything since. I call it the context ceiling.
 <!-- src: Ant, 2 Dec 11:23 ("note for the book, the context ceiling, how to manage context better"). That quality slips before the window is full: general knowledge, fact-check at SB-17. Context explained in ch 4 (agreed) and the glossary. Store note r2antbooks notes/interviews/build-the-thing/2026-12-02-context-ceiling.md -->
 
 <!-- p: 17-14 | draft 2026-12-02 -->
