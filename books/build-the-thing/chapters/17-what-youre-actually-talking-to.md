@@ -64,9 +64,7 @@ The second half is about who's listening. I talk normally to the main assistant 
 The best tailoring I've done is telling the AI what good looks like, in a form it can check. In chapter 12, version one of 3D Jimmy ticked every box I'd asked for and still looked wrong. The fix was a test anyone could apply: in a still, could you take him for the drawing at a glance? Once that test was written down, the AI had something to aim at that wasn't my mood.
 <!-- src: chapter 12, 12-04 and 12-05 (draft: the test; the goal as first phrased). "that wasn't my mood" is the drafter's: agreed by Ant, 7 Dec -->
 
-<!-- p: 17-11 | draft 2026-11-27 -->
-[A moment you treated the AI like a person and it cost you, in your words.]
-<!-- q: SB-6 17-11: a time you caught yourself treating the AI as if it were a person (assuming it remembered, trusting its tone, being polite instead of precise) and it cost you something -->
+<!-- 17-11 (a placeholder for Ant's own story) dropped by Ant, 7 Dec -->
 
 <!-- p: 17-12 | draft 2026-11-27 -->
 So I try to treat it as what it is. Not a person, and not a calculator either. Something new, that's brilliant at some things, blind to others, and very good at sounding like one of us. The better I know where the differences are, the less they trip me up, and the more of its real ability I get to use.
