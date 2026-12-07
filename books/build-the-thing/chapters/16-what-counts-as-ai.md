@@ -14,8 +14,8 @@ The name is younger than you might think. In the summer of 1955, four researcher
 Since then, the word has kept moving. The computer scientist Larry Tesler put it neatly around 1970: intelligence is whatever machines haven't done yet. Once a machine can do something, it stops counting. When a computer beat the world chess champion in 1997, it was front-page news. Now nobody calls a chess program clever. Keep that moving line in mind for the rest of this chapter.
 <!-- src: Larry Tesler's own CV page (nomodes.com/larry-tesler-consulting/adages-and-coinages): "Intelligence is whatever machines haven't done yet." (about 1970; he notes it's usually misquoted as "AI is whatever hasn't been done yet"). Don't attribute "as soon as it works, no one calls it AI" to McCarthy: unconfirmed (Quote Investigator, 20 Jun 2024). Chess (Ant chose the concrete version, 7 Dec): IBM's Deep Blue beat world champion Garry Kasparov, 11 May 1997 (IBM history page ibm.com/history/deep-blue); front page of the Los Angeles Times, 12 May 1997 (rarenewspapers.com item 725941); New York Times, 12 May 1997, "IBM Chess Machine Beats Humanity's Champ" -->
 
-<!-- p: 16-02 | draft -->
-The oldest member is a set of rules written by hand. Someone decides exactly what the program should do in each case, and it does that, every time. A chess program that searches through moves, or an old spam filter that bins anything with certain words in the subject: plenty of what was once called AI worked like this. Nothing is learnt. If the rules are wrong, it's wrong the same way forever.
+<!-- p: 16-02 | agreed 2026-12-07 -->
+The oldest member is a set of rules written by hand. Someone decides exactly what the program should do in each case, and it does that, every time. A chess program that searches through moves, or an old spam filter that bins anything with certain words in the subject: plenty of what was once called AI worked like this. Nothing is learnt. If the rules are wrong, the program is wrong the same way forever.
 <!-- src: general knowledge (rule-based systems); fact-check at SB-17 -->
 
 <!-- p: 16-14 | draft -->
