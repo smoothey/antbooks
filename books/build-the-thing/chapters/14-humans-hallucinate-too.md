@@ -36,9 +36,9 @@ The recording told the story. Our servers answered everything they received, wit
 Then came the part nobody had told us. The client had had an outage, switched over to a backup connection, and was still running on it. Nobody had passed that on: not to me, not to our support team, not to the network specialists who looked after them. Just like an AI without the right context, all of us were troubleshooting with one hand tied behind our backs. It's chapter 4's question again, turned round: were we being stupid, or had nobody given us the right context?
 <!-- src: Ant, 29 Nov 02:19 ("they'd failed over to a backup connection after an outage and were still running on it - this context hadn't been provided to me, nor our Cloud Support Team, nor our Networking SMEs that supported the client. Just like AI it severely hampered our ability to effectively troubleshoot"); chapter 4, 04-01 (agreed) -->
 
-<!-- p: 14-09 | draft -->
+<!-- p: 14-09 | agreed 2026-12-07 -->
 Because the scripts had been built for exactly that one problem, I had evidence, not a hunch. So I could go to the client and say it flatly: something has changed, and it isn't our service. What changed around the time this started?
-<!-- src: Ant, 29 Nov 02:19 ("by being able to approach and evidence with the scripts AI had built -specific to this exactly one problem, I was able to approach the customer and flatly say - something must have changed and it wasn't the PKI conflict - what changes have occured in the timeframe of this issue"); "PKI conflict" read as "our service". Ant to confirm -->
+<!-- src: Ant, 29 Nov 02:19 ("by being able to approach and evidence with the scripts AI had built -specific to this exactly one problem, I was able to approach the customer and flatly say - something must have changed and it wasn't the PKI conflict - what changes have occured in the timeframe of this issue"); "PKI conflict" read as "our service": confirmed by Ant, 7 Dec -->
 
 <!-- p: 14-10 | draft -->
 The AI did more than gather the evidence. It turned raw network logs, which almost nobody can read, into diagrams and plain explanations. It helped me draft the emails, and it suggested checks the network specialists could run to test what we thought was happening. Without it, I'd have spent weeks going back and forth, gathering the evidence and writing the scripts by hand.
