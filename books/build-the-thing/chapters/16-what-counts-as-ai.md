@@ -89,8 +89,8 @@ Which brings me back to chapter 14. Hallucinations don't care where they come fr
 <!-- src: Ant, 29 Nov 21:46 ("a wry point on people mistakingly accepting hallucinations regardless of whether they come from a human or AI is the only reason Trump is still in power at the time of publishing"). Ant's opinion, in his voice. Check at publish time that it's still true (SB-17) -->
 <!-- Moved from ch 14 (was 14-14) to sit beside 16-11, so both Trump points are together (Ant, 7 Dec 15:17). Political point stays (Ant, 29 Nov 21:48) -->
 
-<!-- p: 16-23 | draft -->
-The best test I've found comes from the lawmakers. The EU and the OECD, a group of mostly wealthy countries, define an AI system in much the same way: one that works out, from what it's given, how to produce its output. Not whether it's clever. Not what it's called. Did it work out its own rules, or did a person write them? That's a better question than "is it AI?", and it's one you can actually answer.
+<!-- p: 16-23 | agreed 2026-12-07 -->
+The best test I've found comes from the people who write the rules. The EU and the OECD, a group of mostly wealthy countries, define an AI system in much the same way: one that works out, from what it's given, how to produce its output. Not whether it's clever. Not what it's called. Did it work out its own rules, or did a person write them? That's a better question than "is it AI?", and it's one you can actually answer.
 <!-- src: EU AI Act, Regulation (EU) 2024/1689, Article 3(1): a system that "infers, from the input it receives, how to generate outputs" (wording read at artificialintelligenceact.eu; cite EUR-Lex before print); OECD.AI, 29 Nov 2023 (revised definition; aims to "foster broad alignment") -->
 
 <!-- p: 16-10 | draft -->
