@@ -45,7 +45,7 @@ The same goes further out. We're training models of our own on my photos, which 
 Does it stick? I'm honestly not sure yet. I can ask for a closed skin and know what I'll get. I couldn't build one by hand. Maybe that doesn't matter. Most of what I learnt in my career, I learnt the same way, by needing it for a job. The difference is that the job used to have to be one I was paid for. Now it can be anything I'm curious about.
 <!-- src: drafter's reading; chapter 1 (agreed: learning on the job across a career). Agreed as his view (Ant, 7 Dec) -->
 
-<!-- p: 21-08 | draft 2026-11-27 -->
+<!-- p: 21-08 | agreed 2026-12-07 -->
 That's the ceiling again, from a different side. Every word I learn widens what I can ask for, and every new thing I can ask for is a new thing I can build. Nothing I learnt was wasted, even the parts that looked like messing about. All knowledge and experience have value. You just have to learn to recognise it. And some of the deepest learning comes from play.
-<!-- src: store notes/interviews/build-the-thing/2026-11-27-learning-by-building-and-dan.md (Ant, 17:43: "All knowledge and experience have value, you just have to learn to recognise it, and seriously deep learning can come from play"); chapter 1 (agreed: "where is the ceiling, really?"). "Nothing I learnt was wasted, even the parts that looked like messing about" is the drafter's: Ant to agree. Watch for overlap with 31-12 -->
+<!-- src: store notes/interviews/build-the-thing/2026-11-27-learning-by-building-and-dan.md (Ant, 17:43: "All knowledge and experience have value, you just have to learn to recognise it, and seriously deep learning can come from play"); chapter 1 (agreed: "where is the ceiling, really?"). "Nothing I learnt was wasted, even the parts that looked like messing about" agreed (Ant, 7 Dec). Overlap with 31-12 checked: different angle -->
 
