@@ -33,9 +33,9 @@ Sometimes the moment needs boldness. Before Charlie's site was revealed, I decid
 Sometimes it needs measure. Chapter 15 told why I still hold some access back, even though it slows me down, and why night work goes to a pull request I merge myself. The keys to money, merges and my own Azure stay with me. Those are the places where a mistake is hard to take back.
 <!-- src: chapter 15 (draft: holding back on access; night work goes to a pull request); chapter 8 (agreed: brokers for merges, spend and infrastructure). Last clause dropped (Ant, 7 Dec) -->
 
-<!-- p: 19-07 | draft 2026-11-27 -->
-That's the part I find most useful. Knowing I'm at times under-cautious, I don't have to rely on catching myself in the moment. I can build the measure into the system, once, while I'm thinking clearly. A broker that asks for my face before a risky merge. A never list. A rule that a run doesn't put anything live on its own. The system supplies the caution on the nights I'd skip it.
-<!-- src: chapter 8 (agreed: brokers, Face ID for the riskiest merges); chapter 9 (draft: never lists); chapter 15 (draft: a run doesn't push to main). Drafter's synthesis: Ant to agree it's how he sees it -->
+<!-- p: 19-07 | agreed 2026-12-07 -->
+What I find most useful is this. Knowing I'm at times under-cautious, I don't have to rely on catching myself in the moment. I can build the measure into the system, once, while I'm thinking clearly. A broker that asks for my face before a risky merge. A never list. A rule that a run doesn't put anything live on its own. The system supplies the caution on the nights I'd skip it.
+<!-- src: chapter 8 (agreed: brokers, Face ID for the riskiest merges); chapter 9 (draft: never lists); chapter 15 (draft: a run doesn't push to main). Agreed as his view (Ant, 7 Dec) -->
 
 <!-- p: 19-08 | draft 2026-11-27 -->
 And when something does go wrong, it gets written down. Chapter 10 is about why writing it down isn't enough on its own. But it's where the joint learning starts: the AI and I both know what happened, and the next run reads it before it begins.
