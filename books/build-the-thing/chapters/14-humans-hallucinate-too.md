@@ -28,7 +28,7 @@ The clearest time I did this was for a client of a company I used to work for. M
 Before pointing anywhere else, we checked our own work. With me steering, the AI wrote discovery scripts to see whether anything in our setup had drifted from how we'd built it. Nothing had. We checked the settings and the logs. Then it wrote the scripts that recorded the network traffic as it reached our servers.
 <!-- src: Ant, 29 Nov 02:19 ("One of the first things we did is run scripts to see if there was any config drift- there wasn't. I steered the AI to generate the scripts, we checked both the configuration and the logs. The AI made the scripts we used to capture the network logs.") -->
 
-<!-- p: 14-07 | draft -->
+<!-- p: 14-07 | agreed 2026-12-07 -->
 The recording told the story. Our servers answered everything they received, within milliseconds. Every sign-in stopped at the same step: the moment the device sends its certificate. That message was too big to travel in one piece, and the pieces never arrived. Not one. Our servers weren't dropping it. Something on the way was.
 <!-- src: store note (capture: every attempt stops before the client's certificate packet, about 1,936 bytes, needing fragmentation; zero fragments in the capture; the server answers everything it receives within milliseconds) -->
 
