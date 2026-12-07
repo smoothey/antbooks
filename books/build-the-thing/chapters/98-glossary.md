@@ -4,6 +4,12 @@
 Plain meanings of the technical words in the book, one or two lines each. Add a word when a chapter first uses it; polish the whole list with the rest of the book.
 -->
 
+**Architecture decision record (ADR)**: a short note of a decision, what was decided and why, so it isn't argued over again by accident. (Chapters 11 and 20.)
+<!-- added 7 Dec 2026 on Ant's word, from the chapter 20 polish -->
+
+**Blender**: a free program for making and animating 3D models. (Chapters 12 and 20.)
+<!-- added 7 Dec 2026 on Ant's word, from the chapter 20 polish -->
+
 **Branch**: a separate working copy of a project's code, where changes are made and tried before they're merged into the main version. (Chapters 15 and 18.)
 <!-- added 7 Dec 2026 on Ant's word, from the chapter 18 polish -->
 
@@ -11,6 +17,9 @@ Plain meanings of the technical words in the book, one or two lines each. Add a 
 
 **Checks**: automatic tests that run by themselves on every pull request, before anyone merges it. (Chapter 18.)
 <!-- added 7 Dec 2026 on Ant's word, from the chapter 18 polish -->
+
+**Claude**: the AI, made by Anthropic, that I do most of this work with. (Chapter 2 onwards.)
+<!-- added 7 Dec 2026 on Ant's word, from the chapter 20 polish -->
 
 **Context**: everything an AI can see when it answers: your message, the conversation so far, and any files, notes or instructions it has been given. It starts empty in each new chat, and it has a limit, so older details drop out of a long piece of work. (Chapter 4.)
 
@@ -32,6 +41,9 @@ Plain meanings of the technical words in the book, one or two lines each. Add a 
 **Freeze**: a set point, before a launch or a big day, after which nothing changes unless there's good reason. (Chapters 4 and 19.)
 <!-- added 7 Dec 2026 on Ant's word, from the chapter 19 polish -->
 
+**Gemini**: Google's AI, which I use for drawing pictures, including the cover of this book. (Chapter 20.)
+<!-- added 7 Dec 2026 on Ant's word, from the chapter 20 polish -->
+
 **Hallucinate**: when an AI makes something up and states it as fact, sounding just as sure as when it's right. People do it too. (Chapters 14 and 16.)
 <!-- added 7 Dec 2026 on Ant's word, from the chapter 14 polish -->
 
@@ -40,6 +52,9 @@ Plain meanings of the technical words in the book, one or two lines each. Add a 
 
 **Meat puppet**: the person who does the physical steps an AI can't do for itself: signing in, clicking the button, running the script, approving the merge. (Chapter 18.)
 <!-- added 7 Dec 2026 on Ant's word, from the chapter 18 polish -->
+
+**Meshy**: an AI tool that builds 3D models from pictures. (Chapter 20.)
+<!-- added 7 Dec 2026 on Ant's word, from the chapter 20 polish -->
 
 **Open model**: an AI model whose makers publish it for anyone to download and run on their own computer, so nothing you give it has to leave the house. (Chapter 30.)
 <!-- draft 2026-11-25: added with chapter 30 -->

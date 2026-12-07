@@ -2,6 +2,7 @@
 
 <!--
 Opening only (draft 25 Nov). The rest of the chapter waits for the Meshy outcome on JM-491 (briefs.md ch 12; Ant, 23 Nov 20:14: "wait for the Meshy outcome before drafting the end"). It must match 13-18 (agreed): Meshy came from a newsletter and an advert and "rescued" 3D Jimmy.
+Note (Ant, 7 Dec, from the ch 20 polish): square 13-18 (Meshy "rescued" 3D Jimmy) with 20-04 (the Meshy-built version eight was never built to move): Meshy rescued the look; the base couldn't bend. If this chapter names Meshy, Gemini or Blender first, move their explanations here from 20-06.
 Still to write: Meshy (19:55 onwards), the side-by-side, the plan that keeps the best of both, the ending, and the message. Figure fig12-3d-jimmy-two-routes is captured late (SB-12).
 -->
 
