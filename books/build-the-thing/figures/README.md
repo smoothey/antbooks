@@ -20,7 +20,7 @@ Made by `charts.py` and `diagrams.py` (SVG and PNG). The admin renders come from
 | fig07-needs-you | 7 | The Needs you list | mock-up: example items in the style of the real list |
 | fig08-privacy-rings | 8 | Rings 0 to 3 | ADR 0003 |
 | fig10-lesson-seven-times | 10 | The one-off reminder lesson, logged 19, 23, 27, 31 Oct, 12, 19, 21 Nov | r2jimmy lesson records |
-| fig11-best-practice-by-accident | 11 | What I did against its formal name | DRAFT until chapter 11 is agreed |
+| fig11-best-practice-by-accident | 11 | What I did against its formal name | Rows agreed by Ant, 7 Dec 2026 |
 | fig16-production-line | 28 (A production line, end to end) | Idea to published, one approval | Ultra Transcenders process, never named in print |
 
 ## Editions (Ant, 30 Nov 2026; [SB-20](https://hub.smoothey.co.uk/dashboard#ref/SB-20))

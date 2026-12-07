@@ -20,9 +20,9 @@ That isn't how it's normally done. The textbook way is to pick a method first, s
 It isn't new for me, either. Earlier chapters have already shown it three times. In chapter 1 I built an audit tool that listed everything we ran, before I'd heard of a configuration management database. In chapter 3 I built a stopgap for a crash and pushed for the real fix, which IT calls problem management. And in chapter 8 the brokers ended up as separation of duties, which I didn't set out to copy. Each time I solved the problem in front of me, and found the textbook name afterwards.
 <!-- src: chapter 1, 01 audit tool paragraph (agreed: "before I'd even heard of ITIL or a configuration management database"); chapter 3, 03-05b and 03-05c (agreed: the Jade stopgap); chapter 8, 08-12 (agreed: "In IT this is called separation of duties. I didn't set out to copy it."); briefs.md ch 11 (refer back, don't retell) -->
 
-<!-- p: 11-05 | draft 2026-11-25 -->
+<!-- p: 11-05 | agreed 2026-12-07 -->
 Here's what that list looks like now, set against the names the textbooks use.
-<!-- figure: fig11-best-practice-by-accident goes after this paragraph. Its rows are a draft: agree them with Ant with this chapter (figures/README.md) -->
+<!-- figure: fig11-best-practice-by-accident goes after this paragraph. Rows agreed by Ant as they are, 7 Dec, decision-records row kept -->
 
 <!-- p: 11-06 | draft 2026-11-25 -->
 Two of the habits I value most came from the firewall work, before Jimmy existed. The first is to pull before you build. Twice, a request arrived for a change the client had already half made themselves, in parallel, without telling anyone. Because the AI always read what was live before designing anything, the work got smaller instead of colliding. The night runs follow the same rule today. A run starts by taking stock, and it fetches the latest copy of anything it depends on before it pushes a change.

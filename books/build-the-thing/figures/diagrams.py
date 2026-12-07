@@ -61,7 +61,6 @@ for i,(a,b) in enumerate(rows):
     ax.text(0.15,y,a,va='center',fontsize=11.5,fontweight='bold' if bold else 'normal',color=INK)
     ax.text(5.9,y,b,va='center',fontsize=11.5,fontweight='bold' if bold else 'normal',color=ACC if not bold else INK)
     if i>0: ax.plot([0,10],[y-0.5,y-0.5],color=LIGHT,lw=0.8)
-ax.text(0.15,-0.45,'DRAFT: the list is agreed with Ant when chapter 11 is written',fontsize=9,color=MID)
 save(fig,'fig11-best-practice-by-accident')
 
 # fig16 a production line
