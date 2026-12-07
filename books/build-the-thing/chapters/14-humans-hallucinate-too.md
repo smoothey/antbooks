@@ -24,8 +24,8 @@ What AI has changed is the cost of checking. It used to take time, so it was tem
 The clearest time I did this was for a client of a company I used to work for. My team had built them a service that checks sign-ins to their network: two servers in the cloud that let each device prove who it is with a certificate, a kind of digital ID card. It worked. Then it stopped. First the servers lost their way out to the internet, then sign-ins started failing. A colleague suspected our servers.
 <!-- src: store note 2026-11-29-check-your-own-work.md (Ant's own notes from the time, Aug to Sept 2026: RADIUS servers in Azure, certificate sign-in, outbound loss, then failing sign-ins, a colleague suspected the servers). Anonymised -->
 
-<!-- p: 14-06 | draft -->
-Before pointing anywhere else, we checked our own work. With me steering, the AI wrote scripts to see whether anything in our setup had drifted from how we'd built it. Nothing had. We checked the settings and the logs. Then it wrote the scripts that recorded the network traffic as it reached our servers.
+<!-- p: 14-06 | agreed 2026-12-07 -->
+Before pointing anywhere else, we checked our own work. With me steering, the AI wrote discovery scripts to see whether anything in our setup had drifted from how we'd built it. Nothing had. We checked the settings and the logs. Then it wrote the scripts that recorded the network traffic as it reached our servers.
 <!-- src: Ant, 29 Nov 02:19 ("One of the first things we did is run scripts to see if there was any config drift- there wasn't. I steered the AI to generate the scripts, we checked both the configuration and the logs. The AI made the scripts we used to capture the network logs.") -->
 
 <!-- p: 14-07 | draft -->
