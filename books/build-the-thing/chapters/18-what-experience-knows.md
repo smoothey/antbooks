@@ -4,9 +4,9 @@
 First draft, 27 Nov 2026 (Ant's pick from the content brainstorm, 17:25; working title). Sources: store r2antbooks notes/source-material/build-the-thing/2026-11-27-deploy-without-pull.md, 2026-11-25-pushing-to-merged-branches.md, 2026-11-27-draft-prs-and-version-9.md, 2026-11-26-key-off-disk.md (the key story is told in ch 15, 15-13; point to it here).
 -->
 
-<!-- p: 18-01 | draft 2026-11-27 -->
+<!-- p: 18-01 | agreed 2026-12-07 -->
 Some of the AI's mistakes aren't about what it knows. They're about what it doesn't do. An experienced person carries dozens of small habits that never get written down, because nobody thinks to. You just do them. The AI has read everything that was written down, so it has every rule and none of those habits. And it copies the silence perfectly.
-<!-- src: deploy-without-pull note ("The gap between the two is a step a senior person does without thinking, so nobody writes it down, and the AI copies that silence"). Drafter's framing: Ant to agree -->
+<!-- src: deploy-without-pull note ("The gap between the two is a step a senior person does without thinking, so nobody writes it down, and the AI copies that silence"). Drafter's framing: agreed by Ant, 7 Dec -->
 
 <!-- p: 18-02 | draft 2026-11-27 -->
 Here's the one that caught me most recently. On the night of 26 November, we were fixing the merge page, the one I use to approve changes from my phone. Four fixes went in over about three hours, late at night. Each one ended the same way: merge it, then run the deploy script. Not one of them said to fetch the latest code first. Just after midnight, I reported that the page still wasn't working. It turned out the live page was running the fix from two changes earlier. The bug I was looking at had already been fixed, twenty-two minutes before.
