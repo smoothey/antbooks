@@ -29,6 +29,9 @@ Plain meanings of the technical words in the book, one or two lines each. Add a 
 **Failover**: switching over to backup systems when the main ones fail or are overloaded, meant to keep things running. (Chapter 18.)
 <!-- added 7 Dec 2026 on Ant's word, from the chapter 18 polish -->
 
+**Freeze**: a set point, before a launch or a big day, after which nothing changes unless there's good reason. (Chapters 4 and 19.)
+<!-- added 7 Dec 2026 on Ant's word, from the chapter 19 polish -->
+
 **Hallucinate**: when an AI makes something up and states it as fact, sounding just as sure as when it's right. People do it too. (Chapters 14 and 16.)
 <!-- added 7 Dec 2026 on Ant's word, from the chapter 14 polish -->
 
