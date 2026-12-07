@@ -11,9 +11,9 @@ Gap: a moment Ant was fooled into treating the AI as a person (17-11, answer lat
 It's very easy to forget what you're talking to. The AI writes like a person. It says "I think". It apologises when it gets something wrong, makes the odd joke, and thanks me for a good idea. It has learnt from an enormous amount of human writing, so of course it sounds human. That's what makes it so pleasant to work with. It's also what makes it so easy to misjudge. One of the most useful things I've learnt is to keep three words apart: language model, intelligence and sentience.
 <!-- src: theme note (Ant, 27 Nov 18:11: "AI mimics human traits so closely, it is easy to be fooled that you are dealing with a human"). The examples of human manner are the drafter's: agreed by Ant, 7 Dec -->
 
-<!-- p: 17-02 | draft 2026-11-27 -->
+<!-- p: 17-02 | agreed 2026-12-07 -->
 A large language model is the thing itself. It has been trained on a vast amount of text to predict, again and again, what comes next. That sounds too simple to matter. But done at enormous scale, it turns into something that can explain, reason through a problem, write code and hold a conversation. Nothing in that description says it remembers you, knows what day it is, or wants anything.
-<!-- src: general background (not from the store), kept deliberately plain: Ant to check the wording before print. Theme note (Ant: "LLMs, Inteligence and Sentience and the distinctions") -->
+<!-- src: general background (not from the store), kept deliberately plain; agreed by Ant, 7 Dec, as is (repeats 16-05/16-19 on purpose, for readers who skip around). Theme note (Ant: "LLMs, Inteligence and Sentience and the distinctions") -->
 
 <!-- p: 17-03 | draft 2026-11-27 -->
 Intelligence is a harder word, and I've stopped arguing about it. Whatever you call it, the AI does things that would look intelligent in a person. In chapter 15 it noticed backups nobody had looked at for seventeen months. But its intelligence is uneven in a way no colleague's would be. The same AI that can untangle three stacked causes of a fault will forget to tell me to fetch the latest code before I deploy, as chapter 18 showed. So I judge it by the result, task by task, not by the word.
