@@ -21,6 +21,9 @@ Plain meanings of the technical words in the book, one or two lines each. Add a 
 **Claude**: the AI, made by Anthropic, that I do most of this work with. (Chapter 2 onwards.)
 <!-- added 7 Dec 2026 on Ant's word, from the chapter 20 polish -->
 
+**Cockpit**: the one place I'm building to blend the two ways I run things: the dashboard I look at and the chat I talk to. (Chapter 2.)
+<!-- added 7 Dec 2026 on Ant's word, from the chapter 21 polish -->
+
 **Context**: everything an AI can see when it answers: your message, the conversation so far, and any files, notes or instructions it has been given. It starts empty in each new chat, and it has a limit, so older details drop out of a long piece of work. (Chapter 4.)
 
 **Context ceiling**: my name for the point, well before the context window is full, where things start to slip: early instructions get less weight and settled details get buried. (Chapter 17.)
@@ -47,8 +50,14 @@ Plain meanings of the technical words in the book, one or two lines each. Add a 
 **Hallucinate**: when an AI makes something up and states it as fact, sounding just as sure as when it's right. People do it too. (Chapters 14 and 16.)
 <!-- added 7 Dec 2026 on Ant's word, from the chapter 14 polish -->
 
+**Hub**: the home page of my store, where I see every project's progress and the short list of things only I can decide. (Chapter 2.)
+<!-- added 7 Dec 2026 on Ant's word, from the chapter 21 polish -->
+
 **Loop**: a job that runs on a schedule without you, does one piece of work, and writes down what it did. My night runs are loops. (Chapters 5, 26 and 27.)
 <!-- draft 2026-11-25: added with chapter 26 (briefs.md: "loop" needs a glossary entry) -->
+
+**MCP server**: a standard way for an AI to use outside tools and programs, such as my store or a 3D program, directly. (Chapters 2 and 21.)
+<!-- added 7 Dec 2026 on Ant's word, from the chapter 21 polish -->
 
 **Meat puppet**: the person who does the physical steps an AI can't do for itself: signing in, clicking the button, running the script, approving the merge. (Chapter 18.)
 <!-- added 7 Dec 2026 on Ant's word, from the chapter 18 polish -->
@@ -65,6 +74,9 @@ Plain meanings of the technical words in the book, one or two lines each. Add a 
 
 **Pull request**: a proposed change to a project's code, waiting for someone to look at it and accept it. Accepting it is called merging. (Chapter 5.)
 
+**Rig**: the bones and controls that move a 3D model. (Chapter 21.)
+<!-- added 7 Dec 2026 on Ant's word, from the chapter 21 polish -->
+
 **Ring**: how private a part of the store is. Ring 0 is me alone; ring 1 is me and people I name; ring 2 is a project's people; ring 3 is the public. The store checks the ring on every request, whatever the AI has been told. (Chapters 4 and 8.)
 
 **Script**: a small program that does a job you'd otherwise do by hand, step by step, the same way every time. (Chapters 1 and 18.)
@@ -72,6 +84,12 @@ Plain meanings of the technical words in the book, one or two lines each. Add a 
 
 **Sentience**: whether there is anything it feels like to be something. For AI, nobody knows for certain. (Chapter 17.)
 <!-- added 7 Dec 2026 on Ant's word, from the chapter 17 polish -->
+
+**The Wall**: the Hub's page that shows everything that's going on, as space: each project a planet, each computer a satellite. (Chapters 7 and 21.)
+<!-- added 7 Dec 2026 on Ant's word, from the chapter 21 polish -->
+
+**Token**: a piece of text an AI reads or writes, a word or part of a word. AI use is counted and charged in tokens. (Chapter 16.)
+<!-- added 7 Dec 2026 on Ant's word, from the chapter 21 polish -->
 
 **User story**: one line, in a user's own words, saying what they want and why: "I want to..., so that...". Usually written before the work; on Charlie's site we wrote them afterwards, as a check. (Chapter 11.)
 <!-- draft 2026-11-25: added with chapter 11 -->
