@@ -5,7 +5,7 @@ First draft, 27 Nov 2026 (Ant's pick from the content brainstorm, 17:25). Source
 Gaps for Ant at 21-07.
 -->
 
-<!-- p: 21-01 | draft 2026-11-27 -->
+<!-- p: 21-01 | agreed 2026-12-07 -->
 Some of the deepest learning I've done in the last two months started as play. The graphics on the Hub's Wall began as a bit of whimsy. They were also an excuse: a reason to learn more, and to explore areas I'd never explored properly. Late one night in November, deep in another round of them, I noticed I was enjoying it for a reason I hadn't expected. It wasn't only the result. It was what I was picking up on the way.
 <!-- src: store notes/interviews/build-the-thing/2026-11-27-learning-by-building-and-dan.md (Ant, 17:43: "The Wall's space graphics started a bit of whimsey and a premise to learn more and explore areas I hadn't explored as fully"; "seriously deep learning can come from play"); Ant, Jimmy project chat, 26 Nov late (enjoying learning through the Wall graphics work). Replaces the drafter's "more new things in the last two months than in the five years before" -->
 
