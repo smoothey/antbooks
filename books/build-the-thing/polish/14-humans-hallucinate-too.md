@@ -1,4 +1,4 @@
-# Polish: Chapter 14 (applied 7 Dec 2026: Ant agreed all six; the two Needs Ant points are still open)
+# Polish: Chapter 14 (applied 7 Dec 2026: Ant agreed all six; and the two Needs Ant points: 14-11 keeps "the outage"; "hallucinate" added to the glossary)
 Summary: The chapter reads well. It is plain, in Ant's voice, and the story is easy to follow: check your own work first, use AI to make that cheap, and bring evidence rather than a hunch. The client story stays anonymised, and nothing here adds a name, place or date. The biggest gap is the title: "hallucinate", in the AI sense, appears nowhere else in the book, so the reader is never told what it means. The rest are small: one unexplained term ("logs"), one unclear "it", two team names that shift between paragraphs, and one repeated "now". Certificates, discovery scripts and the echo chamber are already explained, here or earlier. Numbers already follow the house style. The chapter uses neither "learnt" nor "learned".
 
 ## Proposed changes
