@@ -2,8 +2,8 @@
 
 <!-- Drafted 29 Nov 2026 from Ant's idea (29 Nov 21:27; placement agreed 21:30). Store: notes/interviews/build-the-thing/2026-11-29-what-is-ai-and-ethics.md. Ant will expand after this first draft ("I have a lot to say myself"). General-knowledge explanations to be fact-checked at the consistency pass (SB-17). -->
 
-<!-- p: 16-01 | draft -->
-Most of this book uses one kind of AI. But the word covers a whole family, and most of the family has nothing to do with chatbots. Before the next chapter looks at what you're actually talking to in a chat, it's worth a step back to see the rest of the family.
+<!-- p: 16-01 | agreed 2026-12-07 -->
+Most of this book uses one kind of AI. But the word covers a whole family, and most of the family has nothing to do with chatbots. Before the next chapter looks at what you're actually talking to in a chat, it's worth a step back to see the rest of it.
 <!-- src: Ant, 29 Nov 21:27 ("A discussion about what is AI (LLMs, machine learning, genetic algorithms are overdue some attention)"); ch 17 (draft) -->
 
 <!-- p: 16-12 | draft -->
