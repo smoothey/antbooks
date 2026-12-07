@@ -29,9 +29,9 @@ With Jimmy, I'm the client, and the AI is the consultant. So which way does it l
 Sometimes the moment needs boldness. Before Charlie's site was revealed, I decided its changes would go straight to the live site, every night, right up to a freeze, a point after which nothing changes, before the big day. No waiting on a test copy. And I set a standing rule for every freeze since: if something can be done before the freeze at the pace we're going, it should be. Doing it after needs evidence. I was tired of being asked "before or after?" every time.
 <!-- src: r2jimmy decisions build-to-live-until-freeze (22 Oct: "Charlie Doll: build straight to live until the look freeze (31 Oct)") and freeze-default-before (24 Oct: "Before the freeze by default; after a freeze needs evidence (all freezes)"); Ant, 25 Oct (standing rule for all freezes; "tired of being asked 'before or after the freeze'") -->
 
-<!-- p: 19-06 | draft 2026-11-27 -->
-Sometimes it needs measure. Chapter 15 told why I still hold some access back, even though it slows me down, and why night work goes to a pull request I merge myself. The keys to money, merges and my own Azure stay with me. Those are the places where a mistake is hard to take back, and where my own boldness is the thing I'd least want to rely on.
-<!-- src: chapter 15 (draft: holding back on access; night work goes to a pull request); chapter 8 (agreed: brokers for merges, spend and infrastructure). The last clause is the drafter's: Ant to agree -->
+<!-- p: 19-06 | agreed 2026-12-07 -->
+Sometimes it needs measure. Chapter 15 told why I still hold some access back, even though it slows me down, and why night work goes to a pull request I merge myself. The keys to money, merges and my own Azure stay with me. Those are the places where a mistake is hard to take back.
+<!-- src: chapter 15 (draft: holding back on access; night work goes to a pull request); chapter 8 (agreed: brokers for merges, spend and infrastructure). Last clause dropped (Ant, 7 Dec) -->
 
 <!-- p: 19-07 | draft 2026-11-27 -->
 That's the part I find most useful. Knowing I'm at times under-cautious, I don't have to rely on catching myself in the moment. I can build the measure into the system, once, while I'm thinking clearly. A broker that asks for my face before a risky merge. A never list. A rule that a run doesn't put anything live on its own. The system supplies the caution on the nights I'd skip it.
