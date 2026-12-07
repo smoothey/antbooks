@@ -4,7 +4,13 @@
 Plain meanings of the technical words in the book, one or two lines each. Add a word when a chapter first uses it; polish the whole list with the rest of the book.
 -->
 
+**Branch**: a separate working copy of a project's code, where changes are made and tried before they're merged into the main version. (Chapters 15 and 18.)
+<!-- added 7 Dec 2026 on Ant's word, from the chapter 18 polish -->
+
 **Broker**: a small, separate program that holds one dangerous power, such as accepting code or changing the cloud services, and uses it only when I approve, on its own page. Keeping each power in its own broker means breaking into one thing never gives you everything. (Chapter 8.)
+
+**Checks**: automatic tests that run by themselves on every pull request, before anyone merges it. (Chapter 18.)
+<!-- added 7 Dec 2026 on Ant's word, from the chapter 18 polish -->
 
 **Context**: everything an AI can see when it answers: your message, the conversation so far, and any files, notes or instructions it has been given. It starts empty in each new chat, and it has a limit, so older details drop out of a long piece of work. (Chapter 4.)
 
@@ -17,11 +23,20 @@ Plain meanings of the technical words in the book, one or two lines each. Add a 
 **Deploy**: put a new version of something live, where people use it. (Chapters 17 and 18.)
 <!-- added 7 Dec 2026 on Ant's word, from the chapter 17 polish -->
 
+**Draft pull request**: a pull request marked as not ready to be looked at yet. The checks skip it until it's ready. (Chapter 18.)
+<!-- added 7 Dec 2026 on Ant's word, from the chapter 18 polish -->
+
+**Failover**: switching over to backup systems when the main ones fail or are overloaded, meant to keep things running. (Chapter 18.)
+<!-- added 7 Dec 2026 on Ant's word, from the chapter 18 polish -->
+
 **Hallucinate**: when an AI makes something up and states it as fact, sounding just as sure as when it's right. People do it too. (Chapters 14 and 16.)
 <!-- added 7 Dec 2026 on Ant's word, from the chapter 14 polish -->
 
 **Loop**: a job that runs on a schedule without you, does one piece of work, and writes down what it did. My night runs are loops. (Chapters 5, 26 and 27.)
 <!-- draft 2026-11-25: added with chapter 26 (briefs.md: "loop" needs a glossary entry) -->
+
+**Meat puppet**: the person who does the physical steps an AI can't do for itself: signing in, clicking the button, running the script, approving the merge. (Chapter 18.)
+<!-- added 7 Dec 2026 on Ant's word, from the chapter 18 polish -->
 
 **Open model**: an AI model whose makers publish it for anyone to download and run on their own computer, so nothing you give it has to leave the house. (Chapter 30.)
 <!-- draft 2026-11-25: added with chapter 30 -->
@@ -33,6 +48,9 @@ Plain meanings of the technical words in the book, one or two lines each. Add a 
 **Pull request**: a proposed change to a project's code, waiting for someone to look at it and accept it. Accepting it is called merging. (Chapter 5.)
 
 **Ring**: how private a part of the store is. Ring 0 is me alone; ring 1 is me and people I name; ring 2 is a project's people; ring 3 is the public. The store checks the ring on every request, whatever the AI has been told. (Chapters 4 and 8.)
+
+**Script**: a small program that does a job you'd otherwise do by hand, step by step, the same way every time. (Chapters 1 and 18.)
+<!-- added 7 Dec 2026 on Ant's word, from the chapter 18 polish -->
 
 **Sentience**: whether there is anything it feels like to be something. For AI, nobody knows for certain. (Chapter 17.)
 <!-- added 7 Dec 2026 on Ant's word, from the chapter 17 polish -->
