@@ -63,6 +63,6 @@ It works the same way on my own computer. On 26 November I was putting a new key
 So what stays a human's job? Direction: deciding what we're building and why. Challenging decisions, the AI's and my own, which is chapter 13's motto at work. Designing the processes the machine runs inside. And reviewing what it produces before it goes anywhere that matters. Under all of those sits one rule. If I present something the AI wrote, I answer for it. If I haven't read it, that's on me, not on the machine.
 <!-- src: briefs.md ch 15 (Ant's role: "direction, challenging decisions, designing processes, reviewing pull requests"); chapter 13 (agreed: "Smootheys do things for reasons"; challenge cuts both ways); store 2026-11-27-sb6-answers.md (Ant, 16:33: "You should accept responsibility for any AI outputs you present - if you haven't read it - its on you"). The full telling stays here; 31-11 points back (Ant, 7 Dec) -->
 
-<!-- p: 15-12 | draft 2026-11-27 -->
+<!-- p: 15-12 | agreed 2026-12-07 -->
 When the machine says no, it isn't the system failing. Sometimes the check is right and my rule changes. Sometimes it's right about the risk and I find a cheaper way to say yes. Sometimes the safeguard is the problem and it comes out. Each time, the no is a prompt to decide, and deciding is the part of the work that was always going to be mine.
-<!-- src: drafter's synthesis of 15-01 to 15-11. Ant to agree -->
+<!-- src: drafter's synthesis of 15-01 to 15-11. Agreed by Ant, 7 Dec -->
