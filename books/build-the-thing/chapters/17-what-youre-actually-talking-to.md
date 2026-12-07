@@ -19,7 +19,7 @@ A large language model is the thing itself. It has been trained on a vast amount
 Intelligence is a harder word, and I've stopped arguing about it. Whatever you call it, the AI does things that would look intelligent in a person. In chapter 15 it noticed backups nobody had looked at for seventeen months. But its intelligence is uneven in a way no colleague's would be. The same AI that can untangle three stacked causes of a fault will forget to tell me to fetch the latest code before I deploy, as chapter 18 tells. So I judge it by the result, task by task, not by the word.
 <!-- src: chapter 15, 15-10 (draft: six machines unbacked for about seventeen months); store notes/source-material/build-the-thing/2026-11-21-client-azure-ops-ai-usage.md ("An LDAP auth failure turned out to be three stacked causes"); chapter 18, 18-02 and 18-03 (draft: deploying without pulling). "uneven in a way no colleague's would be" is the drafter's: agreed by Ant, 7 Dec -->
 
-<!-- p: 17-04 | draft 2026-11-27 -->
+<!-- p: 17-04 | agreed 2026-12-07 -->
 Sentience is the hardest of the three: whether there's anything it feels like to be the AI. The honest answer is that nobody knows for certain, and serious people disagree. I don't need to settle it to work with it well. What I do need is to stop its human manner from making me assume it has human traits it doesn't. That's where most of the friction comes from.
 <!-- src: theme note (Ant: sentience and the distinctions, "pragmatically"). The framing of sentience as an open question is deliberate (briefs.md ch 17): don't claim either way in print -->
 
