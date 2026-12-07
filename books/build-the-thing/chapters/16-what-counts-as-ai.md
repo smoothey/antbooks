@@ -58,7 +58,7 @@ The lines between these get blurry fast, and an example shows how. Say I write, 
 Now say I ask an AI to help choose that setting. It tries a few values on some test photos and suggests the one that looks best. I change one number in my program. Then I use it to blur a photo of my own. Was that photo edited by AI?
 <!-- src: Ant, 29 Nov 21:27 ("if you later use AI to help you tune the default parameters and then use the updated algorithm to edit a picture - is that picture editted by AI?") -->
 
-<!-- p: 16-08 | draft -->
+<!-- p: 16-08 | agreed 2026-12-07 -->
 You can argue it either way. No: every step that touched the photo was a rule a person wrote, and the AI never saw the picture. Yes: a choice that shaped the result came from an AI. Which answer feels right depends on what you're worried about. If it's who made it, the person did. If it's whether a machine shaped what you see, one did, a little. My own answer is no. I used AI to improve my tool, not to make the picture.
 <!-- src: drafter's framing of Ant's question; Ant's answer, 7 Dec 16:08 ("I'd argue it isn't, you've used AI to improve your tooling, not to make the output") -->
 
