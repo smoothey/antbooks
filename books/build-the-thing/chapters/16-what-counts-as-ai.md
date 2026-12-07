@@ -46,8 +46,8 @@ Researchers at DeepMind, Google's AI lab, call the general problem specification
 Large language models are the newest branch, and the one this book runs on. They're machine learning trained on a huge amount of text to do one thing: predict what comes next. Do that well enough, at a big enough scale, and it can write code, draft a chapter or plan a night's work.
 <!-- src: general knowledge (LLMs as next-token predictors); ch 17 (draft) -->
 
-<!-- p: 16-19 | draft -->
-Underneath, it's the same learning as before, only about words. Text is chopped into pieces called tokens. Given some text, the model gives each possible next token a chance of coming next. In training, it compares its guess with the real next word and nudges its numbers to do better next time. Those numbers are called parameters, and the big models have billions of them. Nobody wrote them, just as nobody wrote the cat detector's. Chapter 17 is about what that means in practice.
+<!-- p: 16-19 | agreed 2026-12-07 -->
+Underneath, it's the same learning as before, only about words. Text is chopped into pieces called tokens, a word or part of a word each. Given some text, the model gives each possible next token a chance of coming next. In training, it compares its guess with the real next token and nudges its numbers to do better next time. Those numbers are called parameters, and the big models have billions of them. Nobody wrote them, just as nobody wrote the cat detector's. Chapter 17 is about what that means in practice.
 <!-- src: Burtell and Toner, CSET Georgetown, 8 Mar 2024, "The Surprising Power of Next Word Prediction" (cset.georgetown.edu/article/the-surprising-power-of-next-word-prediction-large-language-models-explained-part-1/): "words are chunked into parts, called tokens"; "the model generates probabilities for possible next words"; training "adjusts the numbers inside the model". "Billions": general knowledge, fact-check at SB-17 -->
 
 <!-- p: 16-06 | draft -->
