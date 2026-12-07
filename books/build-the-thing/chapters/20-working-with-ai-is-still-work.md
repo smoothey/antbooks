@@ -51,9 +51,9 @@ That raises a fair worry. If every decision can be reopened, how is it different
 This book is written the same way. An agreed paragraph stays set, unless new information changes what it says or a review reopens it. The final polish can change the wording, but never the meaning. The intent is protected, and the detail can move. It's the same rule as the decision records, in a different place, and it's why I trust a book that's been revised so many times.
 <!-- src: PROCESS.md steps 4 and 5 (agreed paragraphs stay set unless new context or a review; the polish reviewer may change wording, never intent); theme note 2026-11-27-theme-adrs-revised.md (Claude's link to PROCESS.md). Link and "it's why I trust a book" agreed (Ant, 7 Dec) -->
 
-<!-- p: 20-12 | draft 2026-11-27 -->
+<!-- p: 20-12 | agreed 2026-12-07 -->
 None of this feels like a grind, because each try is cheap now. A version of Jimmy that once would have taken me a week of evenings takes an afternoon. A decision record takes minutes to change. That's the real gift of AI to persistence. It doesn't keep going for you. It makes going round again so cheap that you can afford to do it as many times as it takes.
-<!-- src: drafter's synthesis. "a week of evenings" against "an afternoon" is an illustration, not a measure: Ant to give a real comparison or cut. Ties to chapter 3 (agreed: what compounds) -->
+<!-- src: drafter's synthesis. "a week of evenings" against "an afternoon" agreed as Ant's own estimate (Ant, 7 Dec: "leave as is"). Ties to chapter 3 (agreed: what compounds) -->
 
 <!-- p: 20-13 | draft 2026-11-27 -->
 So yes, the machine does a great deal of the work. But the loop is still mine: the guess, the test, the honest look, and the choice to go round again or to start from somewhere better. That's the work that's left. It's also the part I enjoy most. And as the next chapter shows, it isn't the only cost.
