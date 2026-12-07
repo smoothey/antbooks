@@ -24,8 +24,8 @@ It isn't new for me, either. Earlier chapters have already shown it three times.
 Here's what that list looks like now, set against the names the textbooks use.
 <!-- figure: fig11-best-practice-by-accident goes after this paragraph. Rows agreed by Ant as they are, 7 Dec, decision-records row kept -->
 
-<!-- p: 11-06 | draft 2026-11-25 -->
-Two of the habits I value most came from the firewall work, before Jimmy existed. The first is to pull before you build. Twice, a request arrived for a change the client had already half made themselves, in parallel, without telling anyone. Because the AI always read what was live before designing anything, the work got smaller instead of colliding. The night runs follow the same rule today. A run starts by taking stock, and it fetches the latest copy of anything it depends on before it pushes a change.
+<!-- p: 11-06 | agreed 2026-12-07 -->
+Two of the habits I value most came from the firewall work, before Jimmy existed. The first is to pull before you build: check what's already there before you change anything. Twice, a request arrived for a change the client had already half made themselves, in parallel, without telling anyone. Because the AI always read what was live before designing anything, the work got smaller instead of colliding. The night runs follow the same rule today. A run starts by taking stock, and it fetches the latest copy of anything it depends on before it pushes a change.
 <!-- src: notes/source-material/build-the-thing/2026-11-21-client-azure-ops-ai-usage.md ("Pull before building. Twice the client had already built half of a request in parallel. Reading current state first made the work smaller."); interview 1b ("Step 2 was checking what already existed before designing anything. Requests were often half done already."); chapter 5, 05-05 (agreed); smoothey/jimmy governance/loops/CONTRACT.md ("Before any push, check the clock and fetch the branches you depend on") -->
 
 <!-- p: 11-07 | draft 2026-11-25 -->
