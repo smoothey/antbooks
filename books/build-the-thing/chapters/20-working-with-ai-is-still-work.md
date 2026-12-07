@@ -5,9 +5,9 @@ First draft, 27 Nov 2026. Ant's title and theme (27 Nov 16:01): persistence, an 
 Point back to ch 12 (the first 3D Jimmy evening); don't retell it. The ending of the Jimmy 8 story waits on how version 9 turns out (20-06).
 -->
 
-<!-- p: 20-01 | draft 2026-11-27 -->
-People sometimes talk about AI as if it does the work for you. A lot of the time it does. It writes the code, drafts the page, runs the night. But working with AI is still work. It's just a different kind. Less typing, more trying. You have an idea of what will work, you try it, you look honestly at what came back, and you change the idea. Then you do it again.
-<!-- src: Ant, 27 Nov 16:01 (title: "Working with AI is still work"); theme note 2026-11-27-theme-persistence-experiment.md ("persistence, an experimental mindset, it's also a callback to the scientific method"). Wording is the drafter's: Ant to agree -->
+<!-- p: 20-01 | agreed 2026-12-07 -->
+People sometimes talk about AI as if it does the work for you. A lot of the time it does. It writes the code, drafts the page, runs the night's work. But working with AI is still work. It's just a different kind. Less typing, more trying. You have an idea of what will work, you try it, you look honestly at what came back, and you change the idea. Then you do it again.
+<!-- src: Ant, 27 Nov 16:01 (title: "Working with AI is still work"); theme note 2026-11-27-theme-persistence-experiment.md ("persistence, an experimental mindset, it's also a callback to the scientific method"). Wording agreed (Ant, 7 Dec) -->
 
 <!-- p: 20-02 | draft 2026-11-27 -->
 That loop has a name, and it's an old one. It's the scientific method. You make a guess, you test it, you look at the result, and you let the result change the guess. In chapter 13, the scientist's habit was scepticism: not believing something just because it agrees with you. This is the other half of the same habit. The AI makes each test fast and cheap. It doesn't decide what the test should be, and it won't tell you when to stop believing your guess. That part is still yours. So is the persistence to go round again when the result says no.
