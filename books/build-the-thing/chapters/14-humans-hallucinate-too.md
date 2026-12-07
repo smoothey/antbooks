@@ -6,7 +6,7 @@
 Chapter 13 was about the AI agreeing with you too easily. This chapter is the other half of that. You can be just as wrong, and you're harder to catch, because you believe yourself. My rule of thumb is blunt: other people's bullshit is dangerous, but believing your own is deadly. This is where that comes from.
 <!-- src: Ant, 23 Nov ("other peoples bullshit is dangerous, believing your own is deadly"); Ant, 28 Nov ("bullshit" can go in, the line to be expanded on); Ant, 29 Nov 02:19 (chapter idea: "Don't believe your own bullshit - humans can hallicinate too!"). Overlap: the closing chapter's c-05 also uses the rule; keep it in full here and let c-05 point back -->
 
-<!-- p: 14-02 | draft -->
+<!-- p: 14-02 | agreed 2026-12-07 -->
 When something breaks, the first question I ask isn't whose fault it is. It's whether it was mine. Check your own work before you blame someone else's. That goes for people, and it goes for the AI. When an answer comes back wrong, I ask whether the AI got it wrong, or whether I asked the wrong question, or didn't give it enough to go on.
 <!-- src: Ant, 29 Nov 02:06 ("check your own work before you blame someone elses - it applies to AI too. Is it the AI's mistake or is it yours. Also in Human to Human interaction") -->
 
