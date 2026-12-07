@@ -41,10 +41,9 @@ Sometimes I build the tool before I've learnt the craft at all. The camera coach
 The same goes further out. We're training models of our own on my photos, which is a field I'd never have touched in my spare time, and chapter 31 says why. And a craft business I run is next in line for a website with a shop. That means learning how an online shop takes payments properly, which I've never had to know.
 <!-- src: r2jimmy decision own-photo-models-2026-11-21; chapter 31, 31-09 (draft: why own photo models); Ant's notes on the craft business (Nov 2026: one of its first asks is a new website; an online shop on his Azure; would prefer Square for payments). Named only as "a craft business I run" (Ant, 27 Nov). Last sentence agreed (Ant, 7 Dec) -->
 
-<!-- p: 21-07 | draft 2026-11-27 -->
+<!-- p: 21-07 | agreed 2026-12-07 -->
 Does it stick? I'm honestly not sure yet. I can ask for a closed skin and know what I'll get. I couldn't build one by hand. Maybe that doesn't matter. Most of what I learnt in my career, I learnt the same way, by needing it for a job. The difference is that the job used to have to be one I was paid for. Now it can be anything I'm curious about.
-<!-- src: drafter's reading; chapter 1 (agreed: learning on the job across a career). The whole paragraph needs Ant's view: see q -->
-<!-- q: SB-6 21-07: does learning this way stick for you? Is there something you've learnt through building with AI that you could now do yourself, without it? -->
+<!-- src: drafter's reading; chapter 1 (agreed: learning on the job across a career). Agreed as his view (Ant, 7 Dec) -->
 
 <!-- p: 21-08 | draft 2026-11-27 -->
 That's the ceiling again, from a different side. Every word I learn widens what I can ask for, and every new thing I can ask for is a new thing I can build. Nothing I learnt was wasted, even the parts that looked like messing about. All knowledge and experience have value. You just have to learn to recognise it. And some of the deepest learning comes from play.
