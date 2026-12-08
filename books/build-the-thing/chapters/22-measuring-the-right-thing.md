@@ -5,7 +5,7 @@ First draft, 27 Nov 2026. Ant's theme (27 Nov 17:56), agreed as a chapter before
 The quantum gravity preprint (22-06) is outside news: cite the paper itself before print, and check its title and arXiv number (news reports differ on the title).
 -->
 
-<!-- p: 22-01 | draft 2026-11-27 -->
+<!-- p: 22-01 | agreed 2026-12-08 -->
 Once you start building a machine like this, numbers turn up everywhere. A night is four hundred and eighty minutes. Work is sized as a share of one. The Wall counts the lines written to date. A chart counts changes saved each week. This book keeps a ledger of the words I've typed against the words that ended up in it. The home models have pass marks. There's a brake on the weekly plan. I didn't set out to measure all of this. Each number arrived to answer a question. The hard part has been remembering which question each one answers.
 <!-- src: theme-measurement note, survey (share of a night, decision sizing-night-share; minutes used out of 480, decision night-utilisation; lines to date, state/output-stats and the Wall; changes per week, fig03b; words ledger, PROCESS.md; the local model's bars, decisions local-model-route-2026-11-20 and shadow-safe-share-2026-11-27; the 85% plan brake, decision model-lanes-2026-11-26); Ant, 27 Nov 17:56 ("there are so many places where we are adding metrics") -->
 
