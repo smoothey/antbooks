@@ -4,7 +4,7 @@
 THINKING DRAFT, 28 Nov 2026 01:20. Ant asked for a draft closing "based on the content so far (approved or otherwise) ... so it can stimulate ideas". Not for review yet: expect it to be rewritten once the book settles. Paragraph ids c-nn are provisional.
 Briefs.md, Closing chapter: the words-in, words-out ledger (final totals from r2antbooks state/words-ledger-build-the-thing; so far chapter 1 only); the Wall screenshot "The story so far" as the final picture, taken at the files and proof step (SB-12), with a line saying it's a rough activity count, not a measure of value.
 Themes folded in: Ant's outlook (find the ceiling by exploring the new; anchor AI and its memories of you on the desire to grow; "other peoples bullshit is dangerous, believing your own is deadly"; store memory, Ant 23 Nov); the human out of the loop (theme note 2026-11-28); client consent (theme note 2026-11-28, generic only); what a sprint should be, as a rhetorical question for the reader, not answered (theme note 2026-11-28; Ant 01:15).
-Ch 31 already ends on the ceiling and on "if I present something I haven't read, that's on me": don't repeat either. Ch 22 (22-11) already uses chapter 1's ledger: here, only the whole-book totals.
+Ch 31 already ends on the ceiling and on "if I present something I haven't read, that's on me": don't repeat either. Ch 22 (22-09) already uses chapter 1's ledger: here, only the whole-book totals.
 -->
 
 <!-- p: c-01 | draft 2026-11-28 -->

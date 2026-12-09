@@ -49,6 +49,6 @@ Value needs a person. For this book, the most honest number is the ledger. For c
 And every measure goes stale. Chapter 12 showed how changing the way you work changes what you should measure. Chapter 24 tells of a check that never failed, so its green light only ever meant "it ran". A number that was right last month can be quietly wrong today. So every so often I ask of each one: what is this actually telling me now?
 <!-- src: chapter 12, 12-06 (draft: changing the method changes the metric); chapter 24, 24-16 (draft: a check that never fails stops being a check). The habit in the last sentence confirmed (Ant, 9 Dec) -->
 
-<!-- p: 22-11 | draft 2026-11-27 -->
+<!-- p: 22-11 | agreed 2026-12-09 -->
 Count whatever helps you see the pace. Trust only a few numbers to tell you about value, and expect a person to be behind most of them. And never let a measure of how fast you're going become the thing you're aiming for.
-<!-- src: drafter's closing from 22-01 to 22-10. Ant to agree -->
+<!-- src: drafter's closing from 22-01 to 22-10. Agreed (Ant, 9 Dec) -->
