@@ -73,7 +73,7 @@ Inside each of the four, the obvious dial isn't always the cheapest. What the AI
 The output can be managed as well as the input. I don't need a page when a line will do, so I ask for the short version. Reviewing a paragraph at a time keeps every turn small: one paragraph and a few numbered options on the screen, one word back. And a question with suggested answers gets a reply in seconds, where an open one could take a page from either of us.
 <!-- src: chapter 27 (draft: a paragraph at a time, with the one before and after; two suggested answers and "answer later"); PROCESS.md step 3; matched to the review method from 7 Dec. Drafter's paragraph agreed (Ant, 9 Dec) -->
 
-<!-- p: 23-15 | draft 2026-11-28 -->
+<!-- p: 23-15 | agreed 2026-12-09 -->
 And if all that fails, there's the brake. When the week's use passes eighty-five per cent of my plan's limit, the night runs take only light work. I'd rather never reach it. The habits in this chapter are what keep me below it, and the brake is there for the weeks they don't.
 <!-- src: chapter 5, 05-14 (agreed: the 85% brake); r2jimmy decision model-lanes-2026-11-26. The wrong 90% reading is told in ch 22 (22-12): don't retell -->
 
