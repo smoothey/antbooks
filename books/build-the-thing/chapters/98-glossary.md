@@ -13,7 +13,13 @@ Plain meanings of the technical words in the book, one or two lines each. Add a 
 **Branch**: a separate working copy of a project's code, where changes are made and tried before they're merged into the main version. (Chapters 15 and 18.)
 <!-- added 7 Dec 2026 on Ant's word, from the chapter 18 polish -->
 
+**Brake**: a rule that holds the night runs to light work once the week's use of my plan passes eighty-five per cent, leaving room for my own chats. (Chapters 5 and 22.)
+<!-- added 9 Dec 2026 on Ant's word, from the chapter 22 polish -->
+
 **Broker**: a small, separate program that holds one dangerous power, such as accepting code or changing the cloud services, and uses it only when I approve, on its own page. Keeping each power in its own broker means breaking into one thing never gives you everything. (Chapter 8.)
+
+**Cache**: a copy the AI keeps of text it has just seen. Reading from it is much cheaper than sending the text fresh. (Chapters 22 and 23.)
+<!-- added 9 Dec 2026 on Ant's word, from the chapter 22 polish -->
 
 **Checks**: automatic tests that run by themselves on every pull request, before anyone merges it. (Chapter 18.)
 <!-- added 7 Dec 2026 on Ant's word, from the chapter 18 polish -->
@@ -50,8 +56,14 @@ Plain meanings of the technical words in the book, one or two lines each. Add a 
 **Hallucinate**: when an AI makes something up and states it as fact, sounding just as sure as when it's right. People do it too. (Chapters 14 and 16.)
 <!-- added 7 Dec 2026 on Ant's word, from the chapter 14 polish -->
 
+**Home models**: the smaller AI models that run on my own computers, rather than in someone else's data centre. (Chapters 13 and 30.)
+<!-- added 9 Dec 2026 on Ant's word, from the chapter 22 polish -->
+
 **Hub**: the home page of my store, where I see every project's progress and the short list of things only I can decide. (Chapter 2.)
 <!-- added 7 Dec 2026 on Ant's word, from the chapter 21 polish -->
+
+**Lane**: a label on each piece of work saying which model should build it, and how hard it should think. (Chapter 5.)
+<!-- added 9 Dec 2026 on Ant's word, from the chapter 22 polish -->
 
 **Loop**: a job that runs on a schedule without you, does one piece of work, and writes down what it did. My night runs are loops. (Chapters 5, 26 and 27.)
 <!-- draft 2026-11-25: added with chapter 26 (briefs.md: "loop" needs a glossary entry) -->
@@ -65,8 +77,14 @@ Plain meanings of the technical words in the book, one or two lines each. Add a 
 **Meshy**: an AI tool that builds 3D models from pictures. (Chapter 20.)
 <!-- added 7 Dec 2026 on Ant's word, from the chapter 20 polish -->
 
+**Night shift**: one stretch of a night run, working through the agreed list of work while I sleep. (Chapter 5.)
+<!-- added 9 Dec 2026 on Ant's word, from the chapter 22 polish -->
+
 **Open model**: an AI model whose makers publish it for anyone to download and run on their own computer, so nothing you give it has to leave the house. (Chapter 30.)
 <!-- draft 2026-11-25: added with chapter 30 -->
+
+**Plan**: my flat monthly Claude subscription. It has a weekly limit, which my own chats and the night runs share. (Chapters 5 and 23.)
+<!-- added 9 Dec 2026 on Ant's word, from the chapter 22 polish -->
 
 **Prompt**: the message or instructions you give an AI. "Prompt engineering" is the craft of wording them just so. (Introduction, chapter 4.)
 
