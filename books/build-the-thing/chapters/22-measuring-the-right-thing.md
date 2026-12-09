@@ -45,9 +45,9 @@ A measure that acts by itself needs its inputs watched. On the night of 26 Novem
 Value needs a person. For this book, the most honest number is the ledger. For chapter one, I typed about two thousand and eighty words, and the agreed chapter came to about two thousand two hundred. Roughly one to one. The AI didn't multiply my words. What it gave me was time, structure and a second pair of eyes, and only I can judge whether that made the book better.
 <!-- src: briefs.md, Closing chapter (Ant, 22 Nov: chapter 1, "about 2,080 words typed by Ant, about 2,220 in the approved chapter, about 3.5 hours. The honest reading so far: about one to one on words; the leverage is time, quality and scaffolding"); PROCESS.md, Words in, words out. The closing chapter plans to use the final ledger: keep these two from repeating each other. Figure kept as at agreement, 22 Nov (2,318 words on 9 Dec after polish) (Ant, 9 Dec) -->
 
-<!-- p: 22-10 | draft 2026-11-27 -->
-And every measure goes stale. Chapter 12 showed how changing the way you work changes what you should measure. Chapter 24 has a check that never failed, so its green light only ever meant "it ran". A number that was right last month can be quietly wrong today. So every so often I ask of each one: what is this actually telling me now?
-<!-- src: chapter 12, 12-06 (draft: changing the method changes the metric); chapter 24, 24-16 (draft: a check that never fails stops being a check). The habit in the last sentence is the drafter's: Ant to confirm he does this, or cut -->
+<!-- p: 22-10 | agreed 2026-12-09 -->
+And every measure goes stale. Chapter 12 showed how changing the way you work changes what you should measure. Chapter 24 tells of a check that never failed, so its green light only ever meant "it ran". A number that was right last month can be quietly wrong today. So every so often I ask of each one: what is this actually telling me now?
+<!-- src: chapter 12, 12-06 (draft: changing the method changes the metric); chapter 24, 24-16 (draft: a check that never fails stops being a check). The habit in the last sentence confirmed (Ant, 9 Dec) -->
 
 <!-- p: 22-11 | draft 2026-11-27 -->
 Count whatever helps you see the pace. Trust only a few numbers to tell you about value, and expect a person to be behind most of them. And never let a measure of how fast you're going become the thing you're aiming for.
