@@ -36,9 +36,9 @@ There's a fashion for this, and it has a name: caveman prompting. The idea is to
 I like that test, because it's chapter 22 in miniature: a striking number that didn't hold up once someone measured it on real work. And it points at the bigger truth. My short messages save a little, but that isn't the main reason I write them. They save my time, and a little of the AI's too. The tokens that matter are somewhere else.
 <!-- src: chapter 22 (draft: measure on real work; pace against value); drafter's framing from Ant's 23:47 theme: Ant, 9 Dec: both, time first -->
 
-<!-- p: 23-07 | draft 2026-11-28 -->
+<!-- p: 23-07 | agreed 2026-12-09 -->
 Here's where they go. Each time I send a message, the AI doesn't just get my message. It gets everything again: its instructions, the tools it can use, the files it has read, and the whole conversation so far. My "approve" might be one token. What goes with it might be a hundred thousand. So the length of my message barely matters. The length of the conversation, and how much is loaded into it, matters a lot.
-<!-- src: Anthropic prompt caching documentation (a request carries tools, system and messages, in that order; input counted as cache reads, cache writes and uncached input). "A hundred thousand" is illustrative, not a measured figure: Ant to agree, or swap for a real one from the console -->
+<!-- src: Anthropic prompt caching documentation (a request carries tools, system and messages, in that order; input counted as cache reads, cache writes and uncached input). "A hundred thousand" is illustrative ("might be"), kept as is (Ant, 9 Dec) -->
 
 <!-- p: 23-08 | draft 2026-11-28 -->
 That would be ruinous if it were sent fresh every time. It isn't, because of prompt caching. When a request starts exactly the same way as one sent a few minutes earlier, the service can keep that opening part and read it back instead of working through it again. Reading it back costs about a tenth of sending it fresh, and less than that on some models. The first time costs a little more, to store it. The cache lasts five minutes by default, and each use resets the clock. There's an hour-long option too, which costs more to store.
