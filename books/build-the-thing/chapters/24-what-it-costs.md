@@ -1,8 +1,8 @@
 # Chapter 24: What it costs
 
-<!-- p: 24-01 | draft 2026-11-25 -->
-People ask what all this costs, and they mean money. That's a fair question, and I'm not going to answer it with figures. My budgets have always been on the cautious side, and I've never minded going over them. I just want every pound to do as much as it can. The cost that actually hurt was a different one. It was waking up expecting work to be done, and finding it hadn't happened.
-<!-- src: interview 3, Q1 ("His budgets have been conservative. He's never minded overrunning them; he just wants to be as cost efficient as possible"; "My biggest frustration has been expecting work to be done overnight and it not happening"). No money figures (CLAUDE.md never list) -->
+<!-- p: 24-01 | agreed 2026-12-09 -->
+People ask what all this costs, and they mean money. That's a fair question, and beyond the plans in chapter 23, I'm not going to answer it with figures. My budgets have always been on the cautious side, and I've never minded going over them. I just want every pound to do as much as it can. The cost that actually hurt was a different one. It was waking up expecting work to be done, and finding it hadn't happened.
+<!-- src: interview 3, Q1 ("His budgets have been conservative. He's never minded overrunning them; he just wants to be as cost efficient as possible"; "My biggest frustration has been expecting work to be done overnight and it not happening"). No money figures (CLAUDE.md never list); squared with 23-23's plan figures (Ant, 9 Dec) -->
 
 <!-- p: 24-02 | draft 2026-11-25 -->
 That's the cost this chapter is about: work not done. It comes in a few shapes. A night that stopped early with minutes still in hand. A run that stalled and never said so. A limit somewhere I hadn't known was there. And the slowest one of all, which isn't in any report: the pull to keep improving the machine instead of the things it's meant to build.

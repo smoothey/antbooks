@@ -111,8 +111,9 @@ That was when I was most glad of a habit I'd already picked up: getting AI to wr
 <!-- src: Ant, 1 Dec 14:48 ("one of the reasons I like getting AI to make me scripts rather than just doing is the scripts continue to work with or without AI, so it's not that I lacked automation full stop"). Last sentence is the drafter's; Ant: keep (1 Dec 14:52). Echoes ch 26 (the is-it-worth-automating test): point back at the consistency pass. Store note r2antbooks notes/interviews/build-the-thing/2026-12-01-out-of-credit-no-ai.md -->
 
 <!-- p: 23-27 | agreed 2026-12-01 -->
-Both times pushed me the same way. Pace what you have. Cut what each job costs. And think ahead: one day I may outgrow the biggest plan there is. If that happens, I'd rather already know where the extra will come from than find out the night it runs dry.
+Both times pushed me to think ahead: one day I may outgrow the biggest plan there is. If that happens, I'd rather already know where the extra will come from than find out the night it runs dry.
 <!-- src: Ant, 1 Dec 14:48 ("Pacing, optimise costs usage, and thinking about where the growth might come from if I truly outgrow the maximum plan available"). The last sentence is the drafter's; Ant: keep (1 Dec 14:52). Store note r2antbooks notes/interviews/build-the-thing/2026-12-01-out-of-credit-no-ai.md -->
+<!-- trimmed (Ant, 9 Dec, from the ch 23 polish): "Pace what you have. Cut what each job costs." cut, as 23-16 lists them -->
 <!-- q: SB-6 23-27: where growth beyond the biggest plan comes from. Ant is researching first (1 Dec 14:52): a second plan is simplest, but he wants to be sure it doesn't break Anthropic's policies or get flagged. May add a line here once he knows -->
 
 <!-- p: 23-16 | agreed 2026-12-09 -->
