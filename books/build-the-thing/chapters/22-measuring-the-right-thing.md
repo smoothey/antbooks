@@ -33,9 +33,9 @@ In the week I wrote this, a physicist posted an eighty-three-page paper proposin
 I'd guess he didn't have my caching rate, either. Eighty-eight per cent of what my runs sent that week was read back from a cache, a copy the AI keeps of text it has just seen, which is much cheaper than sending it fresh. That's exactly the trouble with token counts. The same number can mean very different amounts of spend, and very different amounts of work.
 <!-- src: theme-measurement note (Ant: "I doubt they had our cacheing rate"; console: prompt caching 88% hit rate, last 7 days). Caching explanation agreed (Ant, 8 Dec). No money figures -->
 
-<!-- p: 22-08 | draft 2026-11-27 -->
+<!-- p: 22-08 | agreed 2026-12-09 -->
 So I use tokens for what they're good at. They're a measure of spend, and of pace. When the week's use passes eighty-five per cent of my plan's limit, a brake comes on and the night runs ease off. Each piece of work is given a lane, so the expensive models only get the work that needs them. Those are decisions about how fast to go and what it costs. None of them is a claim about value.
-<!-- src: theme-measurement note (Ant: "tokens are a better measure of expenditure (and again pacing) than of value"); r2jimmy decision model-lanes-2026-11-26 ("Model lanes per item, and a weekly plan brake at 85%"). "the night runs ease off" is the drafter's reading of the brake: check the decision's wording -->
+<!-- src: theme-measurement note (Ant: "tokens are a better measure of expenditure (and again pacing) than of value"); r2jimmy decision model-lanes-2026-11-26 ("Model lanes per item, and a weekly plan brake at 85%"). "the night runs ease off" kept as is (Ant, 9 Dec); the decision says night shifts take light items only at or over 85% -->
 
 <!-- p: 22-12 | draft 2026-11-27 -->
 A measure that acts by itself needs its inputs watched. On the night of 26 November, the brake came on for the first shifts, because it read my week's plan use as ninety per cent. The real figure was thirty-six. Nothing was wrong with the rule. The number going into it was wrong, so for the first part of the night it slowed the work down for no reason at all. The more a number is trusted to make decisions on its own, the more it matters that someone can see what it's reading.
