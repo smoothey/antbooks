@@ -86,7 +86,7 @@ A flat fee changes the question. On the plan, a token doesn't cost money; it cos
 <!-- src: Jimmy Hub project doc claude/night-utilisation-plan.md, "Burn-the-plan night, 24 to 25 Nov" (about 50% of the weekly plan left, reset about 14:40 on 25 Nov; four of five options picked, five one-off tasks; the unblock pack: "200 items in about 13 minutes, 104 to agree, 32 recs"; own-name book drafting); r2jimmy decision burn-plan-2026-11-24; claude/model-lanes.md (recent runs beating 90%) -->
 <!-- agreed as is, no line on how it felt (Ant, 9 Dec) -->
 
-<!-- p: 23-19 | draft 2026-11-30 -->
+<!-- p: 23-19 | agreed 2026-12-09 -->
 The credit works the other way round. It's paid by the run, so I pace it evenly through the month and it never runs dry before the next lot arrives. It's spent in full every day by design, so the saving isn't money back. It's more finished work for the same day's allowance. The two pots also suit different work. Long, deep sessions on my biggest projects go on the plan, at night. The small projects and daytime jobs go on the credit. Before I split them like that, some small projects were running out of work part way through their night slot, and the rest of the slot was wasted.
 <!-- src: Jimmy Hub project doc claude/credit-plan-balance.md (paced "at about $6 a day", spent in full; "Credit takes the small projects and daytime work. The plan takes long, deep work at night"; small projects' second shifts "stopped on empty (Togmatic 8 minutes, Robyn's Roblox 4)"; those shifts turned off 22 Nov); r2jimmy decision credit-plan-balance-2026-11-22. Daily figure left out (money) -->
 
