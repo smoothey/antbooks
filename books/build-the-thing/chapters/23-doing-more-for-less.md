@@ -8,8 +8,8 @@ Ch 22 already has the 88% caching rate and "tokens measure spend, not value"; ch
 Outside sources (cite the originals, not news write-ups): Anthropic's prompt caching documentation (platform.claude.com/docs/en/build-with-claude/prompt-caching, read 28 Nov 2026); JetBrains AI blog, Denis Shiryaev, "Does Speaking to Agents Like Cavemen Really Save 65% of Tokens? We Test" (July 2026, blog.jetbrains.com/ai/2026/07/speak-to-ai-agents-like-cavemen-tosave-tokens/). Check both again before print.
 -->
 
-<!-- p: 23-01 | draft 2026-11-28 -->
-Chapter 22 said that tokens measure spend, not value. This chapter is about spending them well. A token is a piece of a word, and it's how an AI counts its work: every word you send it, and every word it sends back, is counted in tokens. Plans and price lists are set in them, and so are the limits. So it's worth knowing where they go, and which habits waste them.
+<!-- p: 23-01 | agreed 2026-12-09 -->
+Chapter 22 said that tokens measure spend, not value. This chapter is about spending them well. As chapter 16 said, a token is a piece of a word, and it's how an AI counts its work: every word you send it, and every word it sends back, is counted in tokens. Plans and price lists are set in them, and so are the limits. So it's worth knowing where they go, and which habits waste them.
 <!-- src: chapter 22, 22-05 and 22-08 (draft: tokens measure spend and pace, not value); Ant, 27 Nov 23:47 (the theme). Definition of a token: general; Anthropic's documentation counts input, output and cache use in tokens -->
 
 <!-- p: 23-17 | draft 2026-11-30 -->
