@@ -9,6 +9,7 @@ Ch 31 already ends on the ceiling and on "if I present something I haven't read,
 
 <!-- p: c-01 | draft 2026-11-28 -->
 I'll finish with an honest number. All through this book, I've kept a ledger: the words I typed, against the words that ended up on the page. Chapter 22 gave the first chapter's figures, about one to one. For the whole book, I typed about [TOTAL TYPED] words, and you've just read about [TOTAL FINAL]. [READING OF THE FINAL RATIO.] The AI didn't write the book for me, and it didn't multiply my words. What it multiplied was everything around them: the time, the structure, the research, the checking, and a second pair of eyes on every paragraph.
+<!-- review note (Ant, 9 Dec, from the ch 22 polish): this repeats "didn't multiply my words" and "a second pair of eyes" from 22-09 (agreed). Reword here when this paragraph is reviewed -->
 <!-- src: r2antbooks state/words-ledger-build-the-thing (method; chapter 1: antWords 2,080, finalWords 2,220; "AI multiplies quality and speed, not volume"); chapter 22, 22-11 (draft: chapter 1's ledger). Placeholders: fill from the ledger's final totals at the proof step -->
 
 <!-- p: c-02 | draft 2026-11-28 -->
