@@ -1,0 +1,35 @@
+/* Print (6 x 9 inch paperback) styles for tools/build_book.py, rendered by Chromium.
+   Margins meet KDP's no-bleed minimums for any page count up to 828 (inside 0.875 in). */
+@page { size: 6in 9in; margin: 0.75in 0.625in 0.85in 0.875in;
+  @bottom-center { content: counter(page); font: 9pt "Liberation Sans", sans-serif; color: #666; } }
+@page :left  { margin-left: 0.625in; margin-right: 0.875in; }
+@page :right { margin-left: 0.875in; margin-right: 0.625in; }
+@page :first { @bottom-center { content: none; } }
+@page :blank { @bottom-center { content: none; } }
+@page bare { @bottom-center { content: none; } }
+html { font: 10.5pt/1.45 "Liberation Serif", "DejaVu Serif", serif; color: #111; }
+body { margin: 0; max-width: none; padding: 0; hyphens: auto; }
+.titlepage { page: bare; text-align: center; padding-top: 2in; break-after: page; }
+.titlepage p { text-indent: 0; text-align: center; }
+.titlepage .title { font: bold 22pt/1.2 "Liberation Sans", sans-serif; margin: 0; }
+.titlepage .subtitle { font: 12pt/1.3 "Liberation Sans", sans-serif; color: #444; margin: 0.25in 0 0; }
+.titlepage .author { font: 11pt "Liberation Sans", sans-serif; letter-spacing: 0.15em; text-transform: uppercase; margin-top: 0.8in; }
+.copyright { page: bare; break-after: page; padding-top: 6in; }
+.copyright p { text-indent: 0; font-size: 8.5pt; }
+nav#TOC { page: bare; break-before: right; break-after: page; }
+nav#TOC::before { content: "Contents"; display: block; font: bold 16pt "Liberation Sans", sans-serif; margin-bottom: 0.2in; }
+nav#TOC ul { list-style: none; padding: 0; margin: 0; }
+nav#TOC li { margin: 0.03in 0; }
+nav#TOC a { color: #111; text-decoration: none; }
+h1 { font: bold 17pt/1.2 "Liberation Sans", sans-serif; break-before: right; margin: 1.1in 0 0.35in; }
+h1.part { page: bare; text-align: center; margin-top: 2.6in; break-after: page; }
+h1[data-label]::before { content: attr(data-label); display: block; margin-bottom: 0.08in;  font: 8.5pt "Liberation Sans", sans-serif; letter-spacing: 0.1em; text-transform: uppercase; color: #c8701f; margin: 0; }
+p { margin: 0; text-indent: 1.4em; text-align: justify; orphans: 2; widows: 2; }
+h1 + p, figure + p, ul + p, ol + p, pre + p, h2 + p { text-indent: 0; }
+figure { margin: 0.18in 0; text-align: center; break-inside: avoid; }
+figure img { max-width: 100%; max-height: 4.3in; }
+figcaption { font: italic 8pt "Liberation Sans", sans-serif; color: #555; margin-top: 0.05in; }
+ul, ol { margin: 0.08in 0 0.08in 0.25in; padding-left: 0.1in; }
+pre, code { font: 8.5pt "DejaVu Sans Mono", monospace; }
+pre { white-space: pre-wrap; margin: 0.1in 0; }
+h2 { font: bold 11pt "Liberation Sans", sans-serif; margin: 0.2in 0 0.08in; color: #c8701f; }

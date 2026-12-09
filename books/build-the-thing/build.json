@@ -1,0 +1,28 @@
+{
+  "about": "What tools/build_book.py puts in the Kindle and print files, and in what order. Chapter files are named without .md. Figures go after the paragraph with that id. Edit this when the outline changes (outline.md is the authority).",
+  "copyright": "Copyright © Ant Smoothey 2026. All rights reserved.",
+  "parts": [
+    { "part": null, "chapters": ["00-introduction"] },
+    { "part": "Part 1: The shift", "chapters": ["01-doing-the-work", "02-build-the-thing", "03-incremental-against-compound"] },
+    { "part": "Part 2: The machine", "chapters": ["04-one-place-for-the-truth", "05-work-while-you-sleep", "06-a-night-in-the-life", "07-only-real-asks-reach-you", "08-rings-and-brokers", "09-the-people-around-you"] },
+    { "part": "Part 3: What it teaches you", "chapters": ["10-logging-a-lesson", "11-best-practice-by-accident", "12-driving-or-being-driven", "13-the-echo-chamber", "14-humans-hallucinate-too", "15-when-the-machine-says-no", "16-what-counts-as-ai", "17-what-youre-actually-talking-to", "18-what-experience-knows", "19-risk-measure-and-boldness", "20-working-with-ai-is-still-work", "21-learning-by-building", "22-measuring-the-right-thing", "23-doing-more-for-less", "24-what-it-costs", "25-the-ethics-of-it"] },
+    { "part": "Part 4: Your turn", "chapters": ["26-start-small", "27-ways-of-working-with-ai", "28-many-projects-from-one-hub", "29-a-production-line", "30-the-right-tool-for-each-job", "31-what-comes-next"] },
+    { "part": null, "back": true, "chapters": ["31-closing", "90-appendix-starter-kit", "98-glossary", "99-notes"] }
+  ],
+  "alwaysInclude": ["98-glossary", "99-notes"],
+  "figures": [
+    { "after": "02-04", "file": "fig02a-admin-grew.png", "caption": "Charlie's admin area on 13, 16 and 25 October, as it grew." },
+    { "after": "02-09", "file": "fig02b-how-it-grew.png", "caption": "One problem at a time: how the system grew." },
+    { "after": "03-03", "file": "fig03a-incremental-vs-compound.png", "caption": "Incremental is capped. Compound keeps climbing." },
+    { "after": "03-10", "file": "fig03c-share-of-a-night.png", "caption": "Sizing work as a share of a night." },
+    { "after": "03-14", "file": "fig03b-changes-per-week.png", "caption": "Changes saved per week across six projects." },
+    { "after": "04-07", "file": "fig04-one-truth-three-doors.png", "caption": "One place for the truth, with three front doors." },
+    { "after": "05-09", "file": "fig05a-minutes-per-night.png", "caption": "Minutes used per night, out of 480." },
+    { "after": "06-06", "file": "fig06-a-night-hour-by-hour.png", "caption": "The night of 18 November, hour by hour." },
+    { "after": "07-08", "file": "fig07-needs-you.png", "caption": "The Needs you list (an illustration in the style of the real one)." },
+    { "after": "08-02", "file": "fig08-privacy-rings.png", "caption": "The privacy rings." },
+    { "after": "11-05", "file": "fig11-best-practice-by-accident.png", "caption": "What I did, against its formal name." },
+    { "after": "29-03", "file": "fig16-production-line.png", "caption": "From idea to published, with one approval." }
+  ],
+  "captionNote": "Captions for 02 to 08 are the ones used in the 24 Nov review copy. Captions for fig11 and fig16 are placeholders written by the Saturday build run (5 Dec): Ant to agree them with those chapters."
+}
