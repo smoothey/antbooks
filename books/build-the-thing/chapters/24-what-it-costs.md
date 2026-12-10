@@ -64,9 +64,9 @@ The last shape is the hardest to count: the pull to keep improving the machine i
 That sounds like the trap, and it could become one. The test is whether the machine is still making the things go faster. If time spent on Jimmy stopped showing up as progress on Charlie's site, the camera app or this book, it would have turned into building for its own sake. I don't have to guess at that. Every morning the brief shows where the night went, project by project, and what each one got done.
 <!-- src: drafter's reasoning from 24-12; chapter 5 (agreed: the morning brief reports each run and its minutes). Replaces the earlier draft about Jimmy's fixed share of the night, which no longer matches Ant's answer (27 Nov). Agreed as his test (Ant, 10 Dec) -->
 
-<!-- p: 24-14 | draft 2026-11-25 -->
+<!-- p: 24-14 | agreed 2026-12-10 -->
 There's one more cost, and it's my own time. In chapter 1 the price of building tools was my evenings. That price hasn't gone, but it's changed shape. I spend minutes rather than hours, mostly either side of sleep, and mostly deciding rather than doing. The work I can't hand over is the judgement: what matters, what's good enough, what to leave alone.
-<!-- src: chapter 1 (agreed: personal-time cost); chapter 5, 05-13 (agreed: "Twenty minutes either side of sleep, against a night of building"). Ant's own minutes a day before and after are still open on SB-4: add a figure here if one is agreed -->
+<!-- src: chapter 1 (agreed: personal-time cost); chapter 5, 05-13 (agreed: "Twenty minutes either side of sleep, against a night of building"). Ant's own minutes a day before and after are still open on SB-4: add a figure here if one is agreed. "Minutes rather than hours" agreed as true of a typical week (Ant, 10 Dec) -->
 
 <!-- p: 24-19 | agreed 2026-11-30 -->
 Putting a price on my own time isn't new, and it has nothing to do with AI. Lots of people undervalue theirs. My test is simple. If I could work an hour at McDonald's and pay someone less than that to do the job for me, I should probably pay someone, or something, to do it instead. And if an extra hour of my own work earns more than McDonald's would, the argument only gets stronger. AI has just made the "something" a lot cheaper than it used to be.
