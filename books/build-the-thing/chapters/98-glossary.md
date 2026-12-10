@@ -92,6 +92,9 @@ Plain meanings of the technical words in the book, one or two lines each. Add a 
 
 **Pull request**: a proposed change to a project's code, waiting for someone to look at it and accept it. Accepting it is called merging. (Chapter 5.)
 
+**Push**: to send your saved changes up to the shared copy of the code, where others, and the checks, can see them. (Chapter 24.)
+<!-- added 10 Dec 2026 on Ant's word, from the chapter 24 polish -->
+
 **Rig**: the bones and controls that move a 3D model. (Chapter 21.)
 <!-- added 7 Dec 2026 on Ant's word, from the chapter 21 polish -->
 
