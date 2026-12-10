@@ -73,6 +73,6 @@ Putting a price on my own time isn't new, and it has nothing to do with AI. Lots
 <!-- src: Ant, 30 Nov 10:54 ("even in the pre-AI world putting a price on your own time is important. Lots of people undervalue it - my take is if I could work at McDonalds for an hour and pay someone to do it for less then you should probably pay someone/something to do it instead. If you can work at something for an extra hour and get paid even more than McDonalds job, it only strengthens the argument."). Store note 2026-11-30-price-on-your-time.md. The last sentence is the drafter's; Ant: "love it" (30 Nov 10:55). Ties to 23-23 (the plan paying for itself) -->
 <!-- placement: ch 24, Ant 30 Nov 10:55 -->
 
-<!-- p: 24-15 | draft 2026-11-25 -->
+<!-- p: 24-15 | agreed 2026-12-10 -->
 So when someone asks me what it costs, the honest answer is this. The money is a choice, and you can keep it as small as you like. The real cost is attention: noticing the unused night, the silent stall, the limit you didn't know about. When I changed how the work was done, I had to change what I counted as waste. An overspent budget isn't waste. An idle night is.
 <!-- src: interview 3, Q1 and threads ("Overrunning a budget is fine; an idle night isn't"); theme note 2026-11-24-theme-method-changes-metric ("Possible light touches elsewhere: ch 24 (which costs you count changes with the method)") -->
