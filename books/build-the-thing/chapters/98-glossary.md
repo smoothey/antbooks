@@ -97,6 +97,9 @@ Plain meanings of the technical words in the book, one or two lines each. Add a 
 
 **Ring**: how private a part of the store is. Ring 0 is me alone; ring 1 is me and people I name; ring 2 is a project's people; ring 3 is the public. The store checks the ring on every request, whatever the AI has been told. (Chapters 4 and 8.)
 
+**Rubber duck**: a programmer's trick. Explain a problem out loud, step by step, to a toy duck on your desk, and you often spot the answer yourself, because explaining makes you think. (Chapter 27.)
+<!-- draft 10 Dec 2026, from Ant's "we may have to explain rubber ducking" (9 Dec 23:59); Ant to agree -->
+
 **Script**: a small program that does a job you'd otherwise do by hand, step by step, the same way every time. (Chapters 1 and 18.)
 <!-- added 7 Dec 2026 on Ant's word, from the chapter 18 polish -->
 
