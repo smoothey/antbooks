@@ -12,6 +12,6 @@ Each line: paragraph id [state]: what the book says, what's true now, a suggeste
 - 20-05: the 15 Dec list said version eight was still the everyday Jimmy. That stopped being true on 16 Dec.
 
 ## Still open, checked again tonight
-- 08-07, 08-12 and 08-13 [agreed], nothing merges without Ant's tap: still true. Since 13 Dec, 54 merges on smoothey/jimmy's main carry "Approved-by: Ant" and none carries the rule's mark. The rule is on in the code, but its live test is still to do; as of 14 Dec it waited on Ant's Deploy press ([JM-1519](https://hub.smoothey.co.uk/dashboard#ref/JM-1519)).
+- 08-07, 08-12 and 08-13 [agreed], nothing merges without Ant's tap: still true. Since the start of 13 Dec, 62 merges on smoothey/jimmy's main carry "Approved-by: Ant" and none carries the rule's mark. The rule is on in the code, but its live test is still to do; as of 14 Dec it waited on Ant's Deploy press ([JM-1519](https://hub.smoothey.co.uk/dashboard#ref/JM-1519)).
 - 31-13 [draft], the other dates: the daily driver milestone is tomorrow, 18 Dec. Ant's Cockpit-only day was planned for today and has no result recorded yet ([JM-1584](https://hub.smoothey.co.uk/dashboard#ref/JM-1584)). No laptop steps is still 23 Dec.
 - The December changes to the nights (15 Dec list, section 1) stand. Last night's budget was again 960 minutes.
