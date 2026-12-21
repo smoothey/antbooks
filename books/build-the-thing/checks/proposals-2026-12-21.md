@@ -7,7 +7,7 @@ Say "agree P1 to P5", or name the ones to change. An agreed one goes into its ch
 ## Before upload
 
 ### P1. Ch 9 (09-05): match what the book prints about Charlie's name
-- **Decided (Ant, 21 Dec 23:59):** "Doll is not her real surname, it's her modelling name so is fine". Charlie Doll stays in the book. Chapters 2 and 28, 09-01 and 09-09 don't change.
+- **Decided (Ant, 21 Dec 23:59):** "Doll is not her real surname, it's her modelling name so is fine". Charlie Doll stays in the book. Chapters 2 and 28, 09-01 and 09-09 don't change. Ant also confirmed that she's happy for her modelling name and her day job to appear together (21 Dec, 23:59).
 - **Still to agree, one phrase in 09-05.** Before: "Charlie said yes, as long as it's her first name only." After: "Charlie said yes, as long as her real surname stays out of it."
 - **Why:** the book prints her modelling name, so "first name only" isn't quite what it does.
 
