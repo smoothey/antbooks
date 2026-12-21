@@ -6,11 +6,10 @@ Say "agree P1 to P5", or name the ones to change. An agreed one goes into its ch
 
 ## Before upload
 
-### P1. Ch 9 (09-05), ch 2 (02-02): Charlie's name
-- **Problem:** 09-05 says she agreed "as long as it's her first name only". 02-02 prints "Charlie models as Charlie Doll". 09-09 prints her day job. 09-01 and 28-04 print that there is a surname we never use. Put together, a reader can link her modelling name, her day job and Ant's name.
-- **Option A (recommended until she says otherwise), 02-02:** "Charlie is a model, and she needed somewhere to show her work." Then 09-01 and 28-04: "never Charlie's real surname" becomes "never anyone's surname".
-- **Option B:** she reads those five paragraphs and says yes to them together. Then 09-05 changes to "Charlie said yes, as long as it's never her real surname."
-- **Why:** the book makes her a promise in print and breaks it seven chapters earlier.
+### P1. Ch 9 (09-05): match what the book prints about Charlie's name
+- **Decided (Ant, 21 Dec 23:59):** "Doll is not her real surname, it's her modelling name so is fine". Charlie Doll stays in the book. Chapters 2 and 28, 09-01 and 09-09 don't change.
+- **Still to agree, one phrase in 09-05.** Before: "Charlie said yes, as long as it's her first name only." After: "Charlie said yes, as long as her real surname stays out of it."
+- **Why:** the book prints her modelling name, so "first name only" isn't quite what it does.
 
 ### P2. Ch 9 (09-05), ch 1 (01-07 to 01-09, 01-23), ch 23 (23-23): "Before anyone living appears in it, they're asked"
 - **Problem:** I found no record that the former partner in the Ophelia story, or Ant's former wife (01-23, and the divorce in 23-23), have been asked. [SB-15](https://hub.smoothey.co.uk/dashboard#ref/SB-15) was due on 20 Dec and is still open.
