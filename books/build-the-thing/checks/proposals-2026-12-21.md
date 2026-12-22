@@ -1,6 +1,6 @@
 # Build the Thing: proposed changes to agreed paragraphs (21 Dec 2026)
 
-From the full review by Opus 5.6 (`review-2026-12-21.md`). **Only P1 is in the chapters (agreed 22 Dec).** Each of the others needs Ant's yes. They are kept here because the trial build leaves out any chapter that holds a draft paragraph, so putting them in place would drop agreed chapters from it.
+From the full review by Opus 5.6 (`review-2026-12-21.md`). **Only P1 and half of P2 are in the chapters (agreed 22 Dec).** Each of the others needs Ant's yes. They are kept here because the trial build leaves out any chapter that holds a draft paragraph, so putting them in place would drop agreed chapters from it.
 
 Say "agree P1 to P5", or name the ones to change. An agreed one goes into its chapter with its source.
 
@@ -11,9 +11,10 @@ Say "agree P1 to P5", or name the ones to change. An agreed one goes into its ch
 - **Done: 09-05 changed, agreed by Ant, 22 Dec 00:00.** Before: "Charlie said yes, as long as it's her first name only." After: "Charlie said yes, as long as her real surname stays out of it."
 - **Why:** the book prints her modelling name, so "first name only" isn't quite what it does.
 
-### P2. Ch 9 (09-05), ch 1 (01-07 to 01-09, 01-23), ch 23 (23-23): "Before anyone living appears in it, they're asked"
-- **Problem:** I found no record that the former partner in the Ophelia story, or Ant's former wife (01-23, and the divorce in 23-23), have been asked. [SB-15](https://hub.smoothey.co.uk/dashboard#ref/SB-15) was due on 20 Dec and is still open.
-- **Change, if either can't be asked in time:** cut the person, not the story. 01-07: "someone close to me". 23-23: "for help getting through a hard year" in place of "my divorce".
+### P2. Introduction (00-08): match chapter 9's promise
+- **Decided (Ant, 22 Dec 00:06):** "everyone living and named is asked fixes SB-15 and is true". 09-05 now says "Everyone living and named in it has been asked."
+- **Still to agree, the last sentence of 00-08.** Before: "Some people in these pages are close to me; they appear only in ways they've agreed to." After: "Some people in these pages are close to me. Everyone living and named has been asked."
+- **Why:** the introduction promises more than chapter 9 now does. It covers people who appear without a name.
 
 ### P3. Ch 9 (09-06): "he's thanked by name at the back"
 - **Problem:** he is unnamed for now (Ant, 7 Dec), and there are no acknowledgements yet.
@@ -49,7 +50,7 @@ Say "agree P1 to P5", or name the ones to change. An agreed one goes into its ch
 - **13-18, last lines:** "The tool that gave my 3D Jimmy his look in chapter 12 didn't come from the AI at all. It came from a newsletter and an advert."
 - **New after 20-06 (20-14):** "Version nine never got as far as its test. By December it had been overtaken by version ten, built on a new body the same way: Meshy for the shape, Gemini to do the work in Blender, and Claude to write the instructions and check what came back. That's the one that went live. I don't count nine as a waste. It's where we wrote the test."
 - **20-10:** "The goal for Jimmy in 3D has hardly moved since the first evening: a cat you'd know as Jimmy at a glance, who can do everything the flat one can."
-- **21-03:** "because version nine has to pass one" becomes "because no version goes live until it's been through one". **Check first:** I haven't confirmed version ten went through a full range-of-motion test.
+- **21-03:** "because version nine has to pass one" becomes "because version ten had to pass one". Version nine never reached its pose test. Version ten did: its new body went through the pose test before the head and the moves were finished (project doc `claude/jimmy-10-new-body.md`).
 - **Check before agreeing:** "It's where we wrote the test" is the drafter's reading.
 
 ### P10. Ch 15 (15-08): wrong pointer
@@ -66,7 +67,7 @@ Say "agree P1 to P5", or name the ones to change. An agreed one goes into its ch
 - **Why:** the chapter tells readers to trust only a few numbers about value, then gives one example, the word count. This is the best evidence in the whole project that the machine's work is good, and it isn't in the book.
 - **New (22-13):** "There's one number from the machine itself that I do trust a little. In early December we counted what happened to the work the runs handed me. Over a month they'd opened nine hundred and thirty-four pull requests. I'd accepted nine hundred and six of them exactly as they were, about ninety-seven in every hundred, and not one had been undone afterwards. That could mean the work is good. It could also mean I'd stopped looking. The number can't tell me which. So we did two things with it. Where my review was adding nothing, on tests and written notes, we started planning for it not to need me. And where it matters, we made it harder for me to say yes without reading."
 - **Source:** [JM-1522](https://hub.smoothey.co.uk/dashboard#ref/JM-1522), r2jimmy state `less-ant-merge-stats`, measured 8 Dec for 9 Nov onwards: 934 opened, 906 merged as left, 0 reverted. Its own caveats: a revert made under another title wouldn't show, and some of the runs' branches may be Ant's own. "Not one had been undone" needs "that we could find" if Ant wants it exact.
-- **Links to:** 27-23 (new draft), the tick boxes story.
+- **Links to:** 27-24 (new draft), the tick boxes story.
 
 ### P13. Ch 23: the Azure story, two paragraphs after 23-22
 - **Why:** 23-22 ends "None of these fixes came from a hunch". December showed one that did. An honest second half makes the chapter stronger ([SB-23](https://hub.smoothey.co.uk/dashboard#ref/SB-23)).
