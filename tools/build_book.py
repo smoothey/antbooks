@@ -28,7 +28,7 @@ import argparse, html, json, re, shutil, subprocess, sys, zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-MARK = re.compile(r'<!--\s*p:\s*(\d+[a-z]?-\d+[a-z]?)\s*\|\s*(\w+)')
+MARK = re.compile(r'<!--\s*p:\s*([0-9a-z]+-\d+[a-z]?)\s*\|\s*(\w+)')
 PLACEHOLDER = re.compile(r'\[(?:[A-Z][A-Z .,\'-]{3,}|FIGURE[^\]]*)\]|TO EXPAND|\bTODO\b|\bTBC\b')
 
 # KDP paperback inside-margin minimums by page count (no bleed), in inches.
