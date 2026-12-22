@@ -1,6 +1,6 @@
 # Build the Thing: proposed changes to agreed paragraphs (21 Dec 2026)
 
-From the full review by Opus 5.6 (`review-2026-12-21.md`). **None of these is in the chapters.** Each needs Ant's yes. They are kept here because the trial build leaves out any chapter that holds a draft paragraph, so putting them in place would drop agreed chapters from it.
+From the full review by Opus 5.6 (`review-2026-12-21.md`). **Only P1 is in the chapters (agreed 22 Dec).** Each of the others needs Ant's yes. They are kept here because the trial build leaves out any chapter that holds a draft paragraph, so putting them in place would drop agreed chapters from it.
 
 Say "agree P1 to P5", or name the ones to change. An agreed one goes into its chapter with its source.
 
@@ -8,7 +8,7 @@ Say "agree P1 to P5", or name the ones to change. An agreed one goes into its ch
 
 ### P1. Ch 9 (09-05): match what the book prints about Charlie's name
 - **Decided (Ant, 21 Dec 23:59):** "Doll is not her real surname, it's her modelling name so is fine". Charlie Doll stays in the book. Chapters 2 and 28, 09-01 and 09-09 don't change. Ant also confirmed that she's happy for her modelling name and her day job to appear together (21 Dec, 23:59).
-- **Still to agree, one phrase in 09-05.** Before: "Charlie said yes, as long as it's her first name only." After: "Charlie said yes, as long as her real surname stays out of it."
+- **Done: 09-05 changed, agreed by Ant, 22 Dec 00:00.** Before: "Charlie said yes, as long as it's her first name only." After: "Charlie said yes, as long as her real surname stays out of it."
 - **Why:** the book prints her modelling name, so "first name only" isn't quite what it does.
 
 ### P2. Ch 9 (09-05), ch 1 (01-07 to 01-09, 01-23), ch 23 (23-23): "Before anyone living appears in it, they're asked"
