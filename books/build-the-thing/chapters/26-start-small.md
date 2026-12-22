@@ -4,9 +4,10 @@
 Written fresh for the reader (outline). Ant's own advice to someone starting is still a gap (briefs.md ch 26; SB-6): see the q markers. The appendix (starter kit) holds the templates; this chapter says what to do with them, and in what order.
 -->
 
-<!-- p: 26-01 | draft 2026-11-25 -->
-If you've read this far, you may be thinking that this is all very well for someone with seven projects, a hub, two brokers and a cat. It didn't start like that. The first night run lasted less than an hour. Everything else in this book was added one piece at a time, each piece because the last one had shown a need for it. You can start the same way, this week, with three things: one record, one loop and one rule.
+<!-- p: 26-01 | draft 2026-12-21 -->
+If you've read this far, you may be thinking that this is all very well for someone with seven projects, a hub, three brokers and a cat. It didn't start like that. The first night run lasted less than an hour. Everything else in this book was added one piece at a time, each piece because the last one had shown a need for it. You can start the same way, this week, with three things: one record, one loop and one rule.
 <!-- src: chapter 5, 05-01 (agreed: "The first night run, on 18 October, lasted less than an hour"; seven projects); chapter 11 (draft: layered on as the need shows); chapter 8 (agreed: two brokers) -->
+<!-- rev: 2026-12-21, Opus 5.6 review: count from the 10 Dec consistency check; confirm the number at the final pass or say "a few brokers" -->
 
 <!-- p: 26-02 | draft 2026-11-25 -->
 The record comes first, because everything else depends on it. It's a place, outside any chat, where the truth about your work lives: what you want done, why, and where each piece stands. It can be a plain text file. It doesn't need to be clever. What matters is that it isn't the AI's memory, which you can't fully see, and it isn't a chat, which starts empty next time. Chapter 4 is the long version of why.
@@ -24,9 +25,10 @@ How do you pick which job to hand over first? I've used the same test since long
 There's a fourth reason I don't always admit to: it's fun. I started out as a programmer, and programming is really just making something happen without a person doing every step. That's not a bad definition of automation, either. Pressing a button and watching it all happen gives me the same pleasure as watching a line of dominoes fall, each one setting off the next until the pattern is complete.
 <!-- src: Ant, 29 Nov 02:33 (a: "It's actually fun for me, I started out as a programmer and fundamentally that is making something that happens where a human doesn't have to do all the steps, which I'd also argue is a pretty good definition of automation. Things happening after clicking a button is a very similar satisfaction as seeing a dominoe get knocked over spawning chain reactions that create beautiful patterns" ... "we defo need to polish this wording"). Wording polished as asked; Ant to agree -->
 
-<!-- p: 26-04 | draft 2026-11-25 -->
-The loop comes second. A loop is a job that runs on a schedule without you, does one thing, and writes down what it did. Make your first one modest. It could read your record each evening, pick the top item that it can safely do alone, do it, and write a short report. Or it could do no building at all, and simply read the record each morning and tell you what's stuck. My first useful loop was exactly that: a morning brief that read the night's reports and wrote me one page.
+<!-- p: 26-04 | draft 2026-12-21 -->
+The loop comes second. A loop is a job that runs on a schedule without you, does one thing, and writes down what it did. Make your first one modest. It could read your record each evening, pick the top item that it can safely do alone, do it, and write a short report. Or it could do no building at all, and simply read the record each morning and tell you what's stuck. One of my own earliest loops does exactly that: a morning brief that reads the night's reports and writes me one page.
 <!-- src: chapter 2, 02-11 (agreed: the first morning brief, 06:14, one page); glossary needs "loop" (briefs.md ch 1 polish note: "loop" needs a glossary entry; added with this chapter). "My first useful loop" is the drafter's framing: the brief wasn't the very first loop (nightly loops existed before 18 Oct, jimmy-hub-first-chats note). Ant to check -->
+<!-- rev: 2026-12-21, Opus 5.6 review: the night runs came before the brief, so "first" was wrong -->
 
 <!-- p: 26-05 | draft 2026-11-25 -->
 However small it is, set it up so that it proposes and you accept. If it writes code, its work goes on a pull request. If it writes anything else, it goes somewhere you'll look before it reaches anyone else. Then read every report it writes for the first week, all the way through. That's how you learn what it does when you're not watching, and it's cheaper to learn it now than later.

@@ -113,6 +113,39 @@ AND NEVER, WITHOUT ME
 - Change who can see or do what.
 ```
 
+<!-- p: 90-11 | draft 2026-12-21 -->
+**The kit, filled in.** Blank templates are easy to nod at and hard to start, so here's one filled in. It's made up, and it has nothing to do with code on purpose. Say you run a small walking group. Every week you answer the same questions, chase who's coming, and write the same kind of message about Sunday's walk. This is all you'd need for a first week.
+<!-- src: invented example (no real person or group). Reason: every worked example in the book is about software, 3D or publishing; the 21 Dec review found nothing a reader who doesn't program can copy as it stands -->
+
+```
+RECORD
+CODE:     WG-3
+TITLE:    Draft the message for Sunday's walk
+WHY:      It takes me an hour every Friday, and I forget things
+STATUS:   next
+SIZE:     small (I'll find out)
+NEEDS ME: no, to draft it. Yes, to send it.
+DONE WHEN: it says where, when, how far, how hard, where to
+          park, and what to bring, in under 150 words
+
+NIGHT RUN: walking group
+WHEN:        Thursday, 21:00
+WHAT TO DO:  read walks.txt and the weather for Sunday.
+             Draft the message. Save it in "for me to read".
+STOP WHEN:   the draft is saved, or anything is missing
+REPORT:      what you used, what you couldn't find,
+             and anything you had to guess
+
+NEVER
+- Send anything to anyone. I send it.
+- Put a member's phone number, address or health in a draft.
+- Guess the start time. If it's missing, say so.
+```
+
+<!-- p: 90-12 | draft 2026-12-21 -->
+Then the first lesson arrives by itself. Say week one's draft sends everyone to a car park that shuts at four. Nothing crashed. The run did what it was told. So you don't write "be more careful". You add one line to walks.txt, "check the closing time of the car park", and one line to DONE WHEN. Week two is a little better than week one, and you didn't have to remember why. That's the whole book, on a very small scale.
+<!-- src: invented example; chapter 10 (a lesson isn't learnt until it changes what the next run meets). Last sentence is the drafter's -->
+
 <!-- p: 90-10 | draft 2026-11-27 -->
 That's all of it: a contract, a record, a lesson, a night run and a never list. Start with one project and one run, as chapter 26 says, and add the rest when something tells you it's needed.
 <!-- src: chapter 26 (draft: start small: one loop, one record, one rule) -->

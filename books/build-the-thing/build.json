@@ -7,7 +7,7 @@
     { "part": "Part 2: The machine", "chapters": ["04-one-place-for-the-truth", "05-work-while-you-sleep", "06-a-night-in-the-life", "07-only-real-asks-reach-you", "08-rings-and-brokers", "09-the-people-around-you"] },
     { "part": "Part 3: What it teaches you", "chapters": ["10-logging-a-lesson", "11-best-practice-by-accident", "12-driving-or-being-driven", "13-the-echo-chamber", "14-humans-hallucinate-too", "15-when-the-machine-says-no", "16-what-counts-as-ai", "17-what-youre-actually-talking-to", "18-what-experience-knows", "19-risk-measure-and-boldness", "20-working-with-ai-is-still-work", "21-learning-by-building", "22-measuring-the-right-thing", "23-doing-more-for-less", "24-what-it-costs", "25-the-ethics-of-it"] },
     { "part": "Part 4: Your turn", "chapters": ["26-start-small", "27-ways-of-working-with-ai", "28-many-projects-from-one-hub", "29-a-production-line", "30-the-right-tool-for-each-job", "31-what-comes-next"] },
-    { "part": null, "back": true, "chapters": ["31-closing", "90-appendix-starter-kit", "98-glossary", "99-notes"] }
+    { "part": null, "back": true, "chapters": ["31-closing", "90-appendix-starter-kit", "91-how-this-book-was-made", "98-glossary", "99-notes"] }
   ],
   "alwaysInclude": ["98-glossary", "99-notes"],
   "figures": [
