@@ -1,6 +1,6 @@
 # Build the Thing: proposed changes to agreed paragraphs (21 Dec 2026)
 
-From the full review by Opus 5.6 (`review-2026-12-21.md`). **Only P1 and half of P2 are in the chapters (agreed 22 Dec).** Each of the others needs Ant's yes. They are kept here because the trial build leaves out any chapter that holds a draft paragraph, so putting them in place would drop agreed chapters from it.
+From the full review by Opus 5.6 (`review-2026-12-21.md`). **Only P1 and P2 are in the chapters (agreed 22 Dec).** Each of the others needs Ant's yes. They are kept here because the trial build leaves out any chapter that holds a draft paragraph, so putting them in place would drop agreed chapters from it.
 
 Say "agree P1 to P5", or name the ones to change. An agreed one goes into its chapter with its source.
 
@@ -11,10 +11,8 @@ Say "agree P1 to P5", or name the ones to change. An agreed one goes into its ch
 - **Done: 09-05 changed, agreed by Ant, 22 Dec 00:00.** Before: "Charlie said yes, as long as it's her first name only." After: "Charlie said yes, as long as her real surname stays out of it."
 - **Why:** the book prints her modelling name, so "first name only" isn't quite what it does.
 
-### P2. Introduction (00-08): match chapter 9's promise
-- **Decided (Ant, 22 Dec 00:06):** "everyone living and named is asked fixes SB-15 and is true". 09-05 now says "Everyone living and named in it has been asked."
-- **Still to agree, the last sentence of 00-08.** Before: "Some people in these pages are close to me; they appear only in ways they've agreed to." After: "Some people in these pages are close to me. Everyone living and named has been asked."
-- **Why:** the introduction promises more than chapter 9 now does. It covers people who appear without a name.
+### P2. Chapter 9 and the introduction: who was asked (done)
+- **Agreed (Ant, 22 Dec 00:06 and 00:09) and made.** 09-05: "Everyone living and named in it has been asked." 00-08: "Some people in these pages are close to me. Everyone living and named has been asked."
 
 ### P3. Ch 9 (09-06): "he's thanked by name at the back"
 - **Problem:** he is unnamed for now (Ant, 7 Dec), and there are no acknowledgements yet.
