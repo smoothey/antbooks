@@ -167,5 +167,8 @@ Polish the whole section once the book is finished.
 
 ## Chapter 27: Ways of working with AI
 
+**"a pair of neural networks"**: Ian Goodfellow and others, "Generative Adversarial Nets", 2014, arXiv 1406.2661. The counterfeiters and the police are the paper's own comparison.
+<!-- checked 23 Dec against the paper's text (ar5iv copy of arXiv 1406.2661); entry wording is the drafter's, Ant to agree -->
+
 **"the pre-mortem"**: Gary Klein, "Performing a Project Premortem", *Harvard Business Review*, September 2007.
 <!-- found 21 Dec (copies of the article; hbr.org itself not opened) -->
