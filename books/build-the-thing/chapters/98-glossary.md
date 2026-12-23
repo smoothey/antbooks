@@ -50,6 +50,9 @@ Plain meanings of the technical words in the book, one or two lines each. Add a 
 **Freeze**: a set point, before a launch or a big day, after which nothing changes unless there's good reason. (Chapters 4 and 19.)
 <!-- added 7 Dec 2026 on Ant's word, from the chapter 19 polish -->
 
+**GAN (generative adversarial network)**: two AI programs trained against each other. One makes fakes, the other tries to spot them, and each gets better because the other does. (Chapter 27.)
+<!-- drafted 23 Dec 2026 with 27-28; entry wording is the drafter's, Ant to agree -->
+
 **Gemini**: Google's AI, which I use for drawing pictures, including the cover of this book. (Chapter 20.)
 <!-- added 7 Dec 2026 on Ant's word, from the chapter 20 polish -->
 
