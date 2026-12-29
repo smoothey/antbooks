@@ -1,6 +1,6 @@
 # Build the Thing: proposed changes to agreed paragraphs (21 Dec 2026)
 
-From the full review by Opus 5.6 (`review-2026-12-21.md`). **P1 and P2 are in the chapters (agreed 22 Dec), and so are P3 to P12 (agreed 29 Dec; P5 is paragraph 05-15, because 05-14 was taken, and P12 says "that we could find").** P13 is agreed in principle, and its reworded text waits for Ant's yes. They are kept here because the trial build leaves out any chapter that holds a draft paragraph, so putting them in place would drop agreed chapters from it.
+From the full review by Opus 5.6 (`review-2026-12-21.md`). **P1 and P2 are in the chapters (agreed 22 Dec), and so are P3 to P13 (agreed 29 Dec; P5 is paragraph 05-15, because 05-14 was taken, and P12 says "that we could find").** P13 went in with new wording: the smaller Hub was later put back. They are kept here because the trial build leaves out any chapter that holds a draft paragraph, so putting them in place would drop agreed chapters from it.
 
 Say "agree P1 to P5", or name the ones to change. An agreed one goes into its chapter with its source.
 
